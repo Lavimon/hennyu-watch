@@ -1,0 +1,205 @@
+{
+  "settings": {
+    "keywords": ["3年次編入学", "編入学", "第3年次", "第3学年", "募集要項", "出願期間", "国費", "令和10年", "2028年", "令和10(2028)"],
+    "connect_timeout_seconds": 10,
+    "read_timeout_seconds": 30,
+    "retries": 3,
+    "delay_between_requests_seconds": 2,
+    "page_title": { "en": "Transfer exams", "ja": "編入学試験" },
+    "intake_label": { "en": "April 2028", "ja": "2028年4月" },
+    "author": { "en": "Ye Yint Tun", "ja": "イェイィトゥン" },
+    "intake_keywords": ["令和10年", "2028年", "令和10(2028)"],
+    "intake_ignore_patterns": ["令和10年度に?実施"],
+    "stale_after_hours": 14,
+    "intake_year": 2028
+  },
+  "targets": [
+    {
+      "id": "tohoku-eng",
+      "name": "東北大学 工学部 (Tohoku University, Engineering)",
+      "url": "https://www.eng.tohoku.ac.jp/admission/ugrad/adm-hen.html",
+      "selectors": ["section#main"],
+      "watch_pdf_files": true,
+      "notes": "The guideline is always published as hen1.pdf, so a new edition keeps the same URL. watch_pdf_files catches that.",
+      "guideline": "/hen1\\.pdf",
+      "last_posted": {
+        "date": "2026-01-21",
+        "text": {
+          "en": "The 2027 guideline was already out by 21 January 2026.",
+          "ja": "2027年度の募集要項は、2026年1月21日の時点ですでに公開されていました。"
+        }
+      }
+    },
+    {
+      "id": "science-tokyo",
+      "name": "東京科学大学 理工学系 (Institute of Science Tokyo)",
+      "url": "https://admissions.isct.ac.jp/ja/013/undergraduate/entrance-examination/se-transfer",
+      "selectors": ["main.main .contentArea", "main.main"],
+      "notes": "PDFs are served as component_download_file.php?...key=xxxx.pdf, so '.pdf' is in the query string, not the path.",
+      "last_posted": {
+        "date": "2026-04-13"
+      }
+    },
+    {
+      "id": "science-tokyo-guideline",
+      "part_of": "science-tokyo",
+      "name": "東京科学大学 学士課程編入学 募集要項 (Institute of Science Tokyo, guideline)",
+      "link_text": { "en": "Open guideline page", "ja": "募集要項のページを開く" },
+      "url": "https://admissions.isct.ac.jp/ja/013/undergraduate/guideline",
+      "selectors": ["main.main tr:-soup-contains(\"学士課程編入学募集要項\")"],
+      "guideline": "学士課程編入学募集要項",
+      "notes": "The guideline PDF is posted here, not on the transfer exam page. Both pages share one card."
+    },
+    {
+      "id": "tsukuba",
+      "name": "筑波大学 理工学群 工学システム学類 (University of Tsukuba)",
+      "url": "https://ac.tsukuba.ac.jp/apply/application-guidelines/",
+      "requested_url": "https://ac.tsukuba.ac.jp/examination/transfer/",
+      "selectors": [
+        "li.accordion:has(#hennyu)",
+        "li.accordion:-soup-contains(\"学群編入学試験\")"
+      ],
+      "notes": "requested_url returned HTTP 404 on 2026-12-16. This page covers every Tsukuba exam; the selector keeps only the 学群編入学試験 section.",
+      "guideline": "学群編入学学生募集要項(?!.*社会学類)",
+      "last_posted": {
+        "date": "2026-04-13"
+      }
+    },
+    {
+      "id": "osaka-eng",
+      "name": "大阪大学 工学部 (Osaka University, Engineering)",
+      "url": "https://www.eng.osaka-u.ac.jp/ja/entrance/ug_admissions_other/",
+      "selectors": ["main.l-content section.l-section", "main.l-content"],
+      "exclude_selectors": [
+        "section.l-section section.l-section:-soup-contains(\"研究生制度\")",
+        "section.l-section section.l-section:-soup-contains(\"科目等履修生制度\")"
+      ],
+      "watch_pdf_files": true,
+      "notes": "The page also covers 研究生 and 科目等履修生. Those two sections are excluded.",
+      "guideline": "3年次編入学 ?学生募集要項",
+      "last_posted": {
+        "date": "2026-03-16",
+        "text": {
+          "en": "Last year's guideline came out around 16 March 2026.",
+          "ja": "昨年の募集要項は、2026年3月16日ごろに公開されました。"
+        }
+      }
+    },
+    {
+      "id": "tuat-eng",
+      "name": "東京農工大学 工学部 (TUAT, Engineering)",
+      "url": "https://www.tuat.ac.jp/admission/nyushi_hennyu/youkou/",
+      "selectors": ["main article", "main"],
+      "watch_pdf_files": true,
+      "guideline": "_t_hen_youkou"
+    },
+    {
+      "id": "uec",
+      "name": "電気通信大学 情報理工学域 (UEC)",
+      "url": "https://www.uec.ac.jp/education/undergraduate/admission/senbatsu_type.html",
+      "requested_url": "https://www.uec.ac.jp/admission/transfer/",
+      "selectors": ["div.content-wrap"],
+      "exclude_selectors": ["ul.breadcrumb"],
+      "watch_pdf_files": true,
+      "notes": "requested_url returned HTTP 404 on 2026-12-16. UEC calls this exam 特別編入学. The page lists guidelines for all exam types, so some alerts will be about other exams.",
+      "guideline": "special-transfer/pdf/\\d{4}hennyu\\.pdf",
+      "last_posted": {
+        "date": "2026-05-01",
+        "text": {
+          "en": "Last year's guideline came out in early May 2026.",
+          "ja": "昨年の募集要項は、2026年5月上旬に公開されました。"
+        }
+      }
+    },
+    {
+      "id": "ynu",
+      "name": "横浜国立大学 理工学部 (Yokohama National University, Engineering Science)",
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/",
+      "selectors": [
+        "#contentInner h2, #contentInner p:has(a[href*=yokoku]), #contentInner tr:has(a[href*=hennyu]), #contentInner tr:-soup-contains(\"編入学試験\")",
+        "#contentInner"
+      ],
+      "intake_keywords": ["2028_rikou_hennyu"],
+      "watch_pdf_files": true,
+      "notes": "The page lists every exam type. The selector keeps the headings, the notice of changes and the transfer exam rows. The notice (2028yokoku.pdf) is updated under the same URL. intake_keywords is needed because the link text is only 理工学部.",
+      "guideline": "rikou_hennyu",
+      "last_posted": {
+        "date": "2026-04-03",
+        "text": {
+          "en": "Last year's guideline came out around 3 April 2026.",
+          "ja": "昨年の募集要項は、2026年4月3日ごろに公開されました。"
+        }
+      }
+    },
+    {
+      "id": "tut",
+      "name": "豊橋技術科学大学 工学部 (Toyohashi University of Technology)",
+      "link_text": { "en": "Open guideline page", "ja": "募集要項のページを開く" },
+      "url": "https://www.tut.ac.jp/exam/entrance/collect.html",
+      "selectors": [
+        "#sub-container h2#anc01, #sub-container h4:-soup-contains(\"第3年次学生募集要項\"), #sub-container h4:-soup-contains(\"第3年次学生募集要項\") + table, #sub-container h4:-soup-contains(\"連携教育プログラム\"), #sub-container h4:-soup-contains(\"連携教育プログラム\") + table"
+      ],
+      "watch_pdf_files": true,
+      "notes": "This university calls the exam 第3年次入学. The page covers every exam; the selector keeps the year heading and the 第3年次 tables. File names have the year of the exam, so 2027 means 2028 entry.",
+      "guideline": "yoko_b3(?!.*ren)",
+      "intake_keywords": ["yoko_b3_2027"],
+      "last_posted": {
+        "date": "2026-03-30",
+        "text": {
+          "en": "Last year's guideline probably came out between 19 February and 30 March 2026.",
+          "ja": "昨年の募集要項は、2026年2月19日から3月30日の間に公開されたとみられます。"
+        }
+      }
+    },
+    {
+      "id": "tut-news",
+      "part_of": "tut",
+      "name": "豊橋技術科学大学 最新の入試情報 (Toyohashi University of Technology, news)",
+      "link_text": { "en": "Open admissions news", "ja": "最新の入試情報を開く" },
+      "url": "https://www.tut.ac.jp/exam/entrance/news.html",
+      "selectors": [
+        "h1#title, #sub-container h5, #sub-container li:-soup-contains(\"3年次\", \"３年次\", \"組織再編\")"
+      ],
+      "notes": "Keeps only the news about 第3年次 and the reorganization of the university (組織再編)."
+    },
+    {
+      "id": "nut",
+      "name": "長岡技術科学大学 工学部 (Nagaoka University of Technology)",
+      "link_text": { "en": "Open guideline page", "ja": "募集要項のページを開く" },
+      "url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor3/docs/index.html",
+      "selectors": [".p-column-body__content .p-page", ".p-column-body__content"],
+      "exclude_selectors": [".p-contact", ".p-icomoon-file-pdf", ".p-icomoon-file-word", ".p-material-symbols-outlined"],
+      "watch_pdf_files": true,
+      "notes": "This university calls the exam 第3学年入学.",
+      "guideline": "募集要項.*推薦入試",
+      "last_posted": { "date": "2026-03-16" }
+    },
+    {
+      "id": "nut-changes",
+      "part_of": "nut",
+      "name": "長岡技術科学大学 入学者選抜における変更点 (Nagaoka University of Technology, changes)",
+      "link_text": { "en": "Open list of exam changes", "ja": "入試の変更点を開く" },
+      "url": "https://www.nagaokaut.ac.jp/news/admissions/change-bachelor3/",
+      "selectors": ["h1.p-page-header__title, .p-news-list__date, .p-news-list__title"],
+      "notes": "Notices of changes to future 第3学年 exams. They give the entry year and the year the exam is held (実施), which is why intake_ignore_patterns exists."
+    },
+    {
+      "id": "mext",
+      "name": "文部科学省 奨学金支給期間の延長 (MEXT scholarship extension)",
+      "link_text": { "en": "Open MEXT's list of notices", "ja": "文部科学省の通知一覧を開く" },
+      "url": "https://www.mext.go.jp/a_menu/koutou/ryugaku/06032818.htm",
+      "selectors": [
+        "#contentsMain h1, #contentsMain li:-soup-contains(\"高等専門学校留学生\"):-soup-contains(\"延長\")",
+        "#contentsMain"
+      ],
+      "last_posted": {
+        "date": "2026-12-03",
+        "text": {
+          "en": "The notice for 2027 entry came out on 3 December 2026. Yours should follow in December 2027.",
+          "ja": "2027年度進学者向けの通知は、2026年12月3日付で出ました。2028年度進学者向けは、2027年12月ごろの見込みです。"
+        }
+      },
+      "notes": "The selector keeps only the page title and the extension notices for KOSEN students. The notices are web pages, not PDFs."
+    }
+  ]
+}

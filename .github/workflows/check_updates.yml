@@ -1,0 +1,84 @@
+name: Check admission pages
+
+on:
+  schedule:
+    # GitHub cron is UTC: this is 09:00, 15:00, 21:00 and 03:00 in Japan.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit state.json
+  pages: write # publish the page
+  id-token: write # required by deploy-pages
+
+# Never let two runs touch state.json at the same time.
+concurrency:
+  group: admission-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check pages
+        run: python monitor.py
+
+      # The steps below also run when every page failed (exit code 1), so the
+      # published page can say so.
+      - name: Commit state.json if it changed
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ ! -f state.json ]; then
+            echo "No state.json yet, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if git diff --cached --quiet; then
+            echo "state.json is unchanged."
+            exit 0
+          fi
+          git commit -m "Update state.json ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${BRANCH}"; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} was rejected, rebasing and retrying."
+            sleep $((attempt * 5))
+            if ! git pull --rebase origin "${BRANCH}"; then
+              git rebase --abort || true
+              echo "::error::state.json was also changed on ${BRANCH}; could not rebase."
+              exit 1
+            fi
+          done
+          echo "::error::Could not push state.json after 3 attempts."
+          exit 1
+
+      - name: Package the page
+        if: ${{ !cancelled() && hashFiles('_site/index.html') != '' }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Publish the page
+        id: deploy
+        if: ${{ !cancelled() && hashFiles('_site/index.html') != '' }}
+        uses: actions/deploy-pages@v5

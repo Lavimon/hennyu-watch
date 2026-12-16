@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<!-- Template for the status page. monitor.py fills in the data and writes _site/index.html. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Transfer exams</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23215443'/%3E%3Crect x='4' y='3' width='8' height='10' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
+<style>
+/* A campus notice board: green felt, white paper, vermilion stamp ink. */
+:root {
+  --felt: #215443;
+  --felt-deep: #184034;
+  --on-felt: #e3eee8;
+  --paper: #ffffff;
+  --ground: #eef1f0;
+  --ink: #17231e;
+  --muted: #53635b;
+  --rule: #cdd6d1;
+  --stamp: #c22e1b;
+  --link: #175c8c;
+  --added: #e2f1e8;
+  --removed: #f6e6e3;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --felt: #1a4436;
+    --felt-deep: #13342a;
+    --on-felt: #d4e3dc;
+    --paper: #222b27;
+    --ground: #141a17;
+    --ink: #e7eeea;
+    --muted: #a0afa7;
+    --rule: #3a4741;
+    --stamp: #ff8d78;
+    --link: #8cc6f0;
+    --added: #1f3d30;
+    --removed: #45291f;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; border-radius: 0; }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1rem/1.65 "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Noto Sans CJK JP", sans-serif;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul { margin: 0; }
+[hidden] { display: none !important; }
+ul { padding: 0; list-style: none; }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--stamp); outline-offset: 2px; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+
+/* Board */
+.board { background: var(--felt); color: var(--on-felt); padding: 2.25rem 0 2.5rem; border-bottom: 6px solid var(--felt-deep); }
+.board h1 { color: #fff; font-size: clamp(1.75rem, 5vw, 2.6rem); line-height: 1.2; font-weight: 700; text-wrap: balance; }
+:lang(ja) h1 { line-height: 1.35; }
+:lang(ja) :is(h1, strong) { word-break: auto-phrase; }
+.checked { margin-top: .6rem; }
+.stale { margin-top: 1rem; padding: .75rem 1rem; background: var(--paper); color: var(--ink); border-left: 6px solid var(--stamp); }
+.slips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
+.slip { padding: 1.1rem 1.15rem 1.2rem; }
+.slip h2 { font-size: 1.1rem; line-height: 1.4; font-weight: 700; }
+.slip .en { font-size: .875rem; line-height: 1.5; }
+.slip .body { margin-top: .75rem; }
+.slip li + li, .slip .body > * + * { margin-top: .5rem; }
+.slip .source { margin-top: .8rem; font-size: .875rem; }
+.posted { background: var(--paper); color: var(--ink); box-shadow: 0 2px 0 var(--felt-deep); }
+.posted .en { color: var(--muted); }
+.posted strong { color: var(--stamp); }
+/* No paper on the board yet: only the empty place where it will go. */
+.waiting { border: 1px solid rgb(255 255 255 / .42); color: var(--on-felt); }
+.waiting h2 { color: #fff; }
+.waiting a { color: #fff; }
+.trouble { background: var(--paper); color: var(--ink); border-left: 6px solid var(--stamp); }
+.trouble .en { color: var(--muted); }
+.slip .fine { margin-top: .35rem; }
+.waiting .fine, .waiting summary { color: var(--on-felt); }
+.late { color: var(--stamp); font-weight: 700; }
+.waiting .late { color: #fff; border-left: 4px solid #fff; padding-left: .6rem; }
+.slip summary { font-size: .9375rem; }
+.dates { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: .3rem .6rem; margin: .5rem 0 0; }
+.dates dt { color: inherit; opacity: .8; }
+.dates dd { margin: 0; }
+.dates a { white-space: nowrap; }
+.slip .dates li + li { margin-top: .1rem; }
+.dates .fine { margin: 0; white-space: nowrap; }
+
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem 2rem; }
+.language { flex: none; display: flex; border: 1px solid rgb(255 255 255 / .6); }
+.language button { min-height: 2.25rem; padding: .25rem .8rem; cursor: pointer; font: inherit; font-size: .9375rem; line-height: 1.4; color: #fff; background: transparent; border: 0; }
+.language button[aria-pressed="true"] { color: #17231e; background: #fff; }
+.language button:focus-visible { outline-color: #fff; }
+
+/* Dropdown that selects the universities to show */
+.picker { position: relative; width: min(24rem, 100%); margin-top: 1.1rem; }
+.picker > button {
+  display: flex; align-items: center; justify-content: space-between; gap: .75rem;
+  width: 100%; min-height: 2.75rem; padding: .4rem .9rem; cursor: pointer;
+  font: inherit; line-height: 1.4; text-align: left;
+  color: #17231e; background: #fff; border: 0;
+}
+.picker > button::after { content: ""; flex: none; border: .35rem solid transparent; border-top: .45rem solid currentColor; border-bottom: 0; }
+.picker > button[aria-expanded="true"]::after { transform: rotate(180deg); }
+.picker :focus-visible { outline-color: #fff; }
+.options {
+  position: absolute; z-index: 1; inset: calc(100% + 2px) 0 auto; margin: 0; padding: .35rem 0;
+  max-height: min(36rem, 75vh); overflow-y: auto;
+  color: var(--ink); background: var(--paper); border: 1px solid var(--felt-deep); box-shadow: 0 6px 18px rgb(0 0 0 / .3);
+}
+.options label { display: flex; align-items: center; gap: .7rem; min-height: 2.6rem; padding: .3rem .9rem; cursor: pointer; line-height: 1.4; }
+.options label:hover, .options label:focus-within { background: var(--ground); }
+.options label:first-of-type { border-bottom: 1px solid var(--rule); }
+/* Drawn here, because the browser's own checkbox has rounded corners. */
+.options input { appearance: none; flex: none; display: grid; place-items: center; width: 1.15rem; height: 1.15rem; margin: 0; cursor: pointer; border: 2px solid var(--muted); }
+.options input:checked { background: #215443; border-color: #215443; }
+.options input:checked::after { content: ""; width: .32rem; height: .6rem; margin-top: -.15rem; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+@media (forced-colors: active) { .options input { appearance: auto; } }
+.options input:focus-visible { outline-color: var(--stamp); }
+.options small { font-size: .8125rem; color: var(--muted); }
+
+/* Changes */
+section { margin-top: 2.75rem; }
+section > h2 { font-size: 1.4rem; line-height: 1.3; }
+.lead { color: var(--muted); margin-top: .3rem; max-width: 46rem; }
+.change { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--rule); }
+.changes { margin-top: 1rem; border-bottom: 1px solid var(--rule); }
+.change time { color: var(--muted); font-size: .9375rem; }
+.change h3 { font-size: 1.0625rem; line-height: 1.5; }
+.new { display: inline-block; margin-right: .5rem; padding: 0 .45rem; border: 2px solid var(--stamp); color: var(--stamp); font-size: .8125rem; line-height: 1.5; vertical-align: .08em; }
+.change .what { margin-top: .5rem; }
+.change .what b { display: block; }
+.diff { margin-top: .6rem; font-size: .9375rem; line-height: 1.6; }
+.diff ins, .diff del { display: block; padding: .2rem .6rem; text-decoration: none; }
+.diff ins { background: var(--added); }
+.diff del { background: var(--removed); color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.diff > * + * { margin-top: 2px; }
+.fine { margin-top: .5rem; font-size: .875rem; color: var(--muted); }
+summary { cursor: pointer; }
+.change summary { margin-top: .5rem; color: var(--link); font-size: .9375rem; }
+
+/* Documents */
+.docs { margin-top: 1rem; border-bottom: 1px solid var(--rule); }
+.docs details { border-top: 1px solid var(--rule); }
+.docs summary { padding: .8rem 0; font-weight: 700; }
+.docs summary span { font-weight: 400; color: var(--muted); margin-left: .5rem; }
+.docs ul { padding: 0 0 1.1rem 1.1rem; columns: 2; column-gap: 2rem; }
+.docs li { break-inside: avoid; padding-bottom: .45rem; line-height: 1.5; }
+
+footer { margin: 2.5rem 0 3rem; color: var(--muted); font-size: .875rem; }
+.author { margin-top: .6rem; }
+
+@media (max-width: 56rem) { .slips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 38rem) {
+  .board { padding: 1.5rem 0 1.75rem; }
+  .head { flex-direction: column-reverse; gap: .9rem; }
+  .language { align-self: flex-end; }
+  .language button { min-height: 2.5rem; }
+  .options label { min-height: 2.75rem; }
+  .slips { grid-template-columns: 1fr; gap: .7rem; }
+  .change { grid-template-columns: 1fr; gap: .15rem; }
+  .docs ul { columns: 1; }
+  .docs a { display: inline-block; padding: .15rem 0; }
+}
+</style>
+</head>
+<body>
+<header class="board"><div class="wrap">
+  <div class="head">
+    <h1 id="title"></h1>
+    <div class="language" id="language" role="group" aria-label="Language / 言語">
+      <button type="button" lang="en" data-language="en">English</button>
+      <button type="button" lang="ja" data-language="ja">日本語</button>
+    </div>
+  </div>
+  <p class="checked" id="checked"></p>
+  <p class="stale" id="stale" role="status" hidden></p>
+  <div class="picker" id="picker">
+    <button type="button" id="picker-button" aria-expanded="false" aria-controls="options"></button>
+    <fieldset class="options" id="options" hidden></fieldset>
+  </div>
+  <div class="slips" id="slips"></div>
+</div></header>
+<main class="wrap">
+  <section>
+    <h2 id="changes-title"></h2>
+    <p class="lead" id="changes-lead"></p>
+    <div class="changes" id="changes"></div>
+    <details id="older" hidden><summary></summary><div class="changes"></div></details>
+  </section>
+  <section>
+    <h2 id="docs-title"></h2>
+    <div class="docs" id="docs"></div>
+  </section>
+  <footer id="footer"></footer>
+</main>
+<noscript><p class="wrap">This page needs JavaScript. / このページの表示にはJavaScriptが必要です。</p></noscript>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const RECENT = 15;
+const RELOAD_MS = 5 * 60 * 1000;
+
+/* Builds elements with textContent only: the text comes from other websites. */
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children.filter((c) => c != null));
+  return node;
+}
+function link(url, text) {
+  if (!/^https?:\/\//i.test(url)) return el("span", {}, text);
+  return el("a", { href: url, target: "_blank", rel: "noopener" }, text);
+}
+const pdfList = (pdfs) =>
+  el("ul", {}, ...Object.entries(pdfs).map(([url, title]) => el("li", {}, link(url, title))));
+
+const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
+
+/* Every text on the page, in both languages. Titles and lines from the watched sites stay as they are. */
+const TEXT = {
+  en: {
+    locale: "en-GB",
+    month: "short",
+    gap: " ",
+    title: (title, intake) => (intake ? `${title} for ${intake} entry` : title),
+    yourYear: "your year",
+    checked: (time) => `Last checked ${time}`,
+    stale: (hours) => `No check has finished for ${plural(hours, "hour")}, so this page may be out of date.`,
+    staleLink: "See what went wrong on GitHub",
+    staleHint: "Check the Actions tab on GitHub.",
+    pick: "Universities to show",
+    all: "All universities",
+    picked: (n, total) => `${n} of ${total} selected`,
+    changes: "Changes",
+    docs: "All PDFs on these pages",
+    footer: "All times are Japan time. This page can miss things, such as a date changed inside a PDF. Check the official pages before each application period.",
+    unreadable: (time) => `Can't be read since ${time}.`,
+    unreadableHint: "It may be down, or it may have moved.",
+    unreadableLink: "Open it to check",
+    guidelineOut: (intake) => `Guideline for ${intake} is out`,
+    notice: (intake) => `Notice for ${intake}`,
+    mention: (intake) => `Mentions ${intake}`,
+    nothing: (intake) => `Nothing for ${intake} yet`,
+    nothingThen: (intake) => `Nothing for ${intake} when it was last read`,
+    notOut: "The guideline is not out yet.",
+    lastYear: (date) => `Last year's guideline came out on ${date}.`,
+    late: "It is later than that this year, so open the page to check.",
+    kinds: { apply: "Apply", exam: "Exam", result: "Results" },
+    page: (n) => `page ${n}`,
+    datesIn: (year) => `Dates in the ${year} guideline`,
+    noDates: "No dates could be read from this PDF. Open it to find them.",
+    rules: "TOEIC and 国費 rules",
+    readByMachine: "Read automatically. Check the PDF page before you rely on a date.",
+    open: "Open admissions page",
+    fresh: "New",
+    redesigned: "The page was redesigned, so more of it is watched now. Some of these items may be old. Update its selector in targets.json.",
+    newPdfs: (n) => plural(n, "new PDF"),
+    replaced: "File replaced, same link",
+    removed: "PDF links removed",
+    text: "Text on the page",
+    added: (line) => `Added: ${line}`,
+    deleted: (line) => `Removed: ${line}`,
+    moreLines: (n) => `Show ${plural(n, "more line")}`,
+    omitted: (n) => `${plural(n, "more line")} not shown. Open the page to see everything.`,
+    keywords: (list) => `Mentions ${list}`,
+    changedSince: (date, partial) => `Everything that changed ${partial ? "at the selected universities " : ""}since ${date}, newest first.`,
+    noChange: (date, partial) => partial ? `Nothing has changed at the selected universities since ${date}.`
+      : `Nothing has changed since monitoring started on ${date}. New PDFs and edited text will appear here.`,
+    hidden: (n, fresh) => `Hidden: ${plural(n, "change")} at other universities${fresh ? ` (${fresh} new)` : ""}.`,
+    older: (n) => `Show ${plural(n, "older change")}`,
+    pdfCount: (n) => plural(n, "PDF"),
+    error: (message) => message,
+  },
+  ja: {
+    locale: "ja-JP",
+    month: "long",
+    gap: "",
+    title: (title, intake) => (intake ? `${intake}入学 ${title}` : title),
+    yourYear: "対象年度",
+    checked: (time) => `最終確認：${time}`,
+    stale: (hours) => `${hours}時間以上、確認が完了していません。情報が古い可能性があります。`,
+    staleLink: "GitHubで原因を確認する",
+    staleHint: "GitHubの「Actions」タブを確認してください。",
+    pick: "表示する大学",
+    all: "すべての大学",
+    picked: (n, total) => `${total}件中${n}件を選択中`,
+    changes: "更新履歴",
+    docs: "掲載中のPDF一覧",
+    footer: "時刻はすべて日本時間です。PDF内の日付の変更など、検出できない更新もあります。出願の前に、必ず公式ページを確認してください。",
+    unreadable: (time) => `${time}から読み込めていません。`,
+    unreadableHint: "サイトが停止しているか、ページが移動した可能性があります。",
+    unreadableLink: "ページを開いて確認する",
+    guidelineOut: (intake) => `${intake}入学の募集要項が公開されています`,
+    notice: (intake) => `${intake}入学に関するお知らせ`,
+    mention: (intake) => `${intake}入学に関する記載があります`,
+    nothing: (intake) => `${intake}入学の情報はまだありません`,
+    nothingThen: (intake) => `最後に読み込んだ時点では、${intake}入学の情報はありませんでした`,
+    notOut: "募集要項はまだ公開されていません。",
+    lastYear: (date) => `昨年の募集要項は、${date}に公開されました。`,
+    late: "今年はそれより遅れています。ページを開いて確認してください。",
+    kinds: { apply: "出願", exam: "試験", result: "合格発表" },
+    page: (n) => `${n}ページ`,
+    datesIn: (year) => `${year}年度募集要項の日程`,
+    noDates: "このPDFからは日程を読み取れませんでした。PDFを開いて確認してください。",
+    rules: "TOEIC・国費に関する記載",
+    readByMachine: "自動で読み取った日程です。必ずPDFの該当ページで確認してください。",
+    open: "入試ページを開く",
+    fresh: "新着",
+    redesigned: "ページの構成が変わったため、確認する範囲を広げています。以前からあった内容も含まれている可能性があります。targets.jsonのselectorsを更新してください。",
+    newPdfs: (n) => `新しいPDF（${n}件）`,
+    replaced: "差し替えられたPDF（リンクは同じ）",
+    removed: "削除されたPDFリンク",
+    text: "ページ本文の変更",
+    added: (line) => `追加：${line}`,
+    deleted: (line) => `削除：${line}`,
+    moreLines: (n) => `残り${n}行を表示`,
+    omitted: (n) => `ほか${n}行は省略しています。ページを開いて確認してください。`,
+    keywords: (list) => `含まれるキーワード：${list}`,
+    changedSince: (date, partial) => `${partial ? "選択した大学の、" : ""}${date}以降の更新です（新しい順）。`,
+    noChange: (date, partial) => partial ? `選択した大学では、${date}以降の更新はありません。`
+      : `${date}の監視開始以降、更新はありません。新しいPDFや本文の変更があると、ここに表示されます。`,
+    hidden: (n, fresh) => `選択していない大学の更新が${n}件あります${fresh ? `（うち新着${fresh}件）` : ""}。`,
+    older: (n) => `以前の更新${n}件を表示`,
+    pdfCount: (n) => `${n}件`,
+    /* Messages written by monitor.py. Anything unknown, such as "HTTP 404", stays as it is. */
+    error: (message) => [
+      [/^the page has almost no text.*/, "ページに文章がほとんどありません（JavaScriptが必要なページの可能性があります）。"],
+      [/^redirected to the site's home page/, "サイトのトップページに転送されました"],
+      [/^the page looks like an error page/, "エラーページのようです"],
+      [/^the configured selector no longer matches$/, "設定したセレクタに一致する部分がなくなりました。"],
+      [/^expected HTML, got/, "HTML以外のファイルが返されました："],
+      [/^The PDF has no readable text.*/, "PDFに読み取れる文字がありません。スキャン画像の可能性があります。"],
+      [/^This PDF could not be read automatically\.$/, "このPDFは自動で読み取れませんでした。"],
+    ].reduce((text, [pattern, japanese]) => text.replace(pattern, japanese), message),
+  },
+};
+let language = null;
+try { language = localStorage.getItem("language"); } catch {}
+if (!Object.hasOwn(TEXT, language ?? "")) language = /^ja\b/i.test(navigator.language) ? "ja" : "en";
+let t = TEXT[language];
+/* Texts in targets.json are either one string or { "en": ..., "ja": ... }. */
+const local = (text) => (text && typeof text === "object" ? text[language] ?? text.en ?? Object.values(text)[0] : text) ?? "";
+
+const formatter = (zone, options) => new Intl.DateTimeFormat(t.locale, { timeZone: zone, ...options });
+const dateParts = () => ({ day: "numeric", month: t.month, year: "numeric" });
+const day = (iso) => formatter("Asia/Tokyo", dateParts()).format(new Date(iso));
+const clock = (iso) => formatter("Asia/Tokyo", { hour: "2-digit", minute: "2-digit" }).format(new Date(iso));
+const dayTime = (iso) => `${day(iso)}${language === "en" ? "," : ""} ${clock(iso)}`;
+const plainDay = (date) => formatter("UTC", dateParts()).format(new Date(date));
+
+function splitName(name) {
+  const parts = name.match(/^(.*?)\s*\(([^()]*)\)$/);
+  return parts ? [parts[1], parts[2]] : [name, ""];
+}
+
+/* Remembers the newest change seen in this browser, to mark later ones as new. */
+let seen = null;
+try { seen = localStorage.getItem("newest-seen"); } catch {}
+function rememberNewest(data) {
+  const newest = data.history[0]?.time ?? data.started_at ?? "";
+  try { localStorage.setItem("newest-seen", newest); } catch {}
+  if (seen === null) seen = newest; // first visit: nothing counts as new
+}
+const isNew = (change) => seen !== null && Date.parse(change.time) > (Date.parse(seen) || 0);
+
+/* Universities to show. An empty choice means all of them. */
+let chosen = [];
+try { chosen = JSON.parse(localStorage.getItem("shown-universities")) ?? []; } catch {}
+if (!Array.isArray(chosen)) chosen = [];
+function choose(id) {
+  const ids = data.universities.map((u) => u.id);
+  const now = chosen.filter((x) => ids.includes(x));
+  chosen = id === null ? [] : now.includes(id) ? now.filter((x) => x !== id) : [...now, id];
+  if (chosen.length === ids.length) chosen = [];
+  try { localStorage.setItem("shown-universities", JSON.stringify(chosen)); } catch {}
+  render(data);
+}
+function drawPicker(universities, shown) {
+  const all = shown.length === universities.length;
+  const short = (u) => splitName(u.name)[0].split(" ")[0];
+  $("picker-button").textContent = all ? t.all
+    : shown.length <= 2 ? shown.map(short).join("、") : t.picked(shown.length, universities.length);
+
+  // Keep the same checkboxes, so that the keyboard focus stays.
+  const list = $("options"), ids = JSON.stringify([language, ...universities.map((u) => [u.id, u.name])]);
+  list.ariaLabel = t.pick;
+  if (list.dataset.ids !== ids) {
+    list.dataset.ids = ids;
+    const row = (id, ...text) => {
+      const box = el("input", { type: "checkbox", onchange: () => choose(id) });
+      box.dataset.id = id ?? "";
+      return el("label", {}, box, el("span", {}, ...text));
+    };
+    list.replaceChildren(row(null, t.all), ...universities.map((u) => {
+      const english = language === "en" && splitName(u.name)[1];
+      return row(u.id, short(u), english ? el("br") : null, english ? el("small", {}, english) : null);
+    }));
+  }
+  for (const box of list.querySelectorAll("input"))
+    box.checked = box.dataset.id ? !all && shown.some((u) => u.id === box.dataset.id) : all;
+}
+$("language").addEventListener("click", (e) => {
+  const choice = e.target.dataset.language;
+  if (!choice || choice === language) return;
+  language = choice;
+  t = TEXT[language];
+  try { localStorage.setItem("language", language); } catch {}
+  render(data);
+});
+function openPicker(open) {
+  $("options").hidden = !open;
+  $("picker-button").setAttribute("aria-expanded", open);
+}
+$("picker-button").addEventListener("click", () => openPicker($("options").hidden));
+document.addEventListener("pointerdown", (e) => { if (!$("picker").contains(e.target)) openPicker(false); });
+document.addEventListener("focusin", (e) => { if (!$("picker").contains(e.target)) openPicker(false); });
+$("picker").addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !$("options").hidden) { openPicker(false); $("picker-button").focus(); }
+});
+
+function span(d) {
+  if (d.start === d.end) return plainDay(d.start);
+  if (language === "en") return formatter("UTC", dateParts()).formatRange(new Date(d.start), new Date(d.end));
+  // 2027年6月14日～18日: leave out the year and month when they repeat.
+  const [from, to] = [plainDay(d.start), plainDay(d.end)];
+  const same = d.start.slice(0, 7) === d.end.slice(0, 7) ? /^.*月/ : d.start.slice(0, 4) === d.end.slice(0, 4) ? /^.*年/ : /^$/;
+  return `${from}～${to.replace(same, "")}`;
+}
+
+/* Dates found in a PDF. Each one links to the page it was read from. */
+function dateTable(url, dates) {
+  return el("dl", { className: "dates" }, ...Object.entries(t.kinds).flatMap(([kind, label]) => {
+    const list = dates.filter((d) => d.kind === kind);
+    if (!list.length) return [];
+    return [el("dt", {}, label), el("dd", {}, el("ul", {}, ...list.map((d) => {
+      const a = link(`${url}#page=${d.page}`, span(d));
+      a.title = d.text;
+      return el("li", {}, a, el("span", { className: "fine" }, ` ${t.page(d.page)}`));
+    })))];
+  }));
+}
+/* A part that opens. The key keeps it open when the page is drawn again. */
+function section(key, title, ...content) {
+  const details = el("details", {}, el("summary", {}, title), ...content);
+  details.dataset.key = key;
+  return details;
+}
+function guidelineFacts(g) {
+  const out = [];
+  if (g.dates.length) out.push(dateTable(g.url, g.dates));
+  else out.push(el("p", { className: "fine" }, g.error ? t.error(g.error) : t.noDates));
+  if (g.notes.length) out.push(section(`rules ${g.url}`, t.rules,
+    ...g.notes.map((n) => el("p", { className: "fine" }, link(`${g.url}#page=${n.page}`, t.page(n.page)), " ", el("span", { lang: "ja" }, n.text)))));
+  return out;
+}
+
+function slip(u, intake) {
+  const [name, english] = splitName(u.name);
+  const body = el("div", { className: "body" });
+  const pdfs = Object.entries(u.intake_pdfs), found = pdfs.length || u.intake_lines.length;
+  let kind = found ? "posted" : "waiting";
+
+  if (u.failing_since) {
+    kind = "trouble";
+    body.append(el("p", {}, el("strong", {}, t.unreadable(dayTime(u.failing_since))),
+      t.gap, t.unreadableHint, " ", link(u.failing_url, t.unreadableLink)));
+    if (u.error) body.append(el("p", { className: "fine" }, t.error(u.error)));
+  }
+  if (found) {
+    body.append(el("p", {}, el("strong", {}, (u.guideline_posted ? t.guidelineOut : pdfs.length || !u.has_guideline ? t.notice : t.mention)(intake))));
+    if (pdfs.length) body.append(pdfList(u.intake_pdfs));
+    for (const line of u.intake_lines) body.append(el("p", { className: "fine", lang: "ja" }, line));
+  } else if (u.readable) {
+    body.append(el("p", {}, (u.failing_since ? t.nothingThen : t.nothing)(intake)));
+  }
+  if (u.guideline_posted) {
+    for (const g of u.guidelines) body.append(...guidelineFacts(g));
+    if (u.guidelines.some((g) => g.dates.length)) body.append(el("p", { className: "fine" }, t.readByMachine));
+  } else {
+    if (found && u.has_guideline) body.append(el("p", {}, t.notOut));
+    if (u.expected) body.append(el("p", { className: u.expected.late ? "late" : "fine" }, local(u.expected.text) || t.lastYear(plainDay(u.expected.date)), u.expected.late ? t.gap + t.late : ""));
+    for (const g of u.guidelines.filter((x) => x.dates.length)) body.append(section(`dates ${g.url}`, t.datesIn(g.year), dateTable(g.url, g.dates)));
+  }
+  const card = el("article", { className: `slip ${kind}` },
+    el("h2", {}, name), english && language === "en" ? el("p", { className: "en" }, english) : null, body,
+    el("p", { className: "source" }, ...u.links.flatMap((x, n) => [n ? el("br") : null, link(x.url, local(x.text) || t.open)])));
+  card.dataset.id = u.id;
+  return card;
+}
+
+function diffLine(line) {
+  const added = line[0] === "+";
+  return el(added ? "ins" : "del", { lang: "ja", ariaLabel: (added ? t.added : t.deleted)(line.slice(1)) }, line.slice(1));
+}
+
+function changeRow(c, urls) {
+  const [name] = splitName(c.name);
+  const fresh = isNew(c);
+  const body = el("div", {},
+    el("h3", {}, fresh ? el("span", { className: "new" }, t.fresh) : null, urls[c.target] ? link(urls[c.target], name) : name));
+  const part = (label, content) => body.append(el("div", { className: "what" }, el("b", {}, label), content));
+
+  if (c.layout_changed) body.append(el("p", { className: "fine" }, t.redesigned));
+  const added = Object.keys(c.new_pdfs).length;
+  if (added) part(t.newPdfs(added), pdfList(c.new_pdfs));
+  if (Object.keys(c.replaced_pdfs).length) part(t.replaced, pdfList(c.replaced_pdfs));
+  if (Object.keys(c.removed_pdfs).length)
+    part(t.removed, el("ul", {}, ...Object.values(c.removed_pdfs).map((t) => el("li", {}, t))));
+
+  for (const [url, facts] of Object.entries(c.read ?? {})) part(t.datesIn(facts.year), dateTable(url, facts.dates));
+
+  if (c.diff.length) {
+    const lines = c.diff.map(diffLine);
+    const first = el("div", { className: "diff" }, ...lines.slice(0, 6));
+    part(t.text, first);
+    if (lines.length > 6) body.append(el("details", {},
+      el("summary", {}, t.moreLines(lines.length - 6)),
+      el("div", { className: "diff" }, ...lines.slice(6))));
+    if (c.diff_omitted) body.append(el("p", { className: "fine" }, t.omitted(c.diff_omitted)));
+  }
+  if (c.keywords.length) body.append(el("p", { className: "fine" }, t.keywords(c.keywords.join("、"))));
+  return el("article", { className: "change" }, el("time", { dateTime: c.time }, dayTime(c.time)), body);
+}
+
+function showIfStale(data) {
+  const hours = (Date.now() - Date.parse(data.checked_at)) / 3600000;
+  $("stale").hidden = hours < data.stale_after_hours;
+  $("stale").replaceChildren(t.stale(Math.floor(hours)), t.gap,
+    data.actions_url ? link(data.actions_url, t.staleLink) : t.staleHint);
+}
+
+function render(data) {
+  const intakeLabel = local(data.intake), intake = intakeLabel || t.yourYear;
+  document.documentElement.lang = language;
+  for (const button of $("language").children) button.setAttribute("aria-pressed", button.dataset.language === language);
+  $("changes-title").textContent = t.changes;
+  $("docs-title").textContent = t.docs;
+  const author = local(data.author), year = (data.started_at ?? data.checked_at).slice(0, 4);
+  $("footer").replaceChildren(el("p", {}, t.footer), author ? el("p", { className: "author" }, `© ${year} ${author}`) : "");
+  const urls = data.target_urls;
+  // Sections that are open stay open when the page is drawn again.
+  const key = (d) => d.dataset.key;
+  for (const d of document.querySelectorAll("#docs details, #slips details")) d.open ? opened.add(key(d)) : opened.delete(key(d));
+
+  const picked = data.universities.filter((u) => chosen.includes(u.id));
+  const shown = picked.length ? picked : data.universities;
+  const partial = shown.length < data.universities.length;
+  const ids = new Set(shown.flatMap((u) => u.parts));
+  const history = partial ? data.history.filter((c) => ids.has(c.target)) : data.history;
+  drawPicker(data.universities, shown);
+
+  $("title").textContent = t.title(local(data.title), intakeLabel);
+  $("checked").textContent = t.checked(dayTime(data.checked_at));
+  $("slips").replaceChildren(...shown.map((u) => slip(u, intake)));
+
+  showIfStale(data);
+
+  const rows = history.map((c) => changeRow(c, urls));
+  const hidden = data.history.length - history.length;
+  const hiddenNew = data.history.filter(isNew).length - history.filter(isNew).length;
+  const since = day(data.started_at ?? data.history.at(-1)?.time ?? data.checked_at);
+  $("changes-lead").textContent = (rows.length ? t.changedSince : t.noChange)(since, partial) + (hidden ? t.gap + t.hidden(hidden, hiddenNew) : "");
+  $("changes").hidden = !rows.length;
+  $("changes").replaceChildren(...rows.slice(0, RECENT));
+  const older = $("older");
+  older.hidden = rows.length <= RECENT;
+  older.querySelector("summary").textContent = t.older(rows.length - RECENT);
+  older.querySelector("div").replaceChildren(...rows.slice(RECENT));
+
+  $("docs").replaceChildren(...shown.filter((u) => Object.keys(u.pdfs).length).map((u) => {
+    const box = section(`pdfs ${u.id}`, splitName(u.name)[0], pdfList(u.pdfs));
+    box.querySelector("summary").append(el("span", {}, t.pdfCount(Object.keys(u.pdfs).length)));
+    return box;
+  }));
+
+  for (const d of document.querySelectorAll("#docs details, #slips details")) d.open = opened.has(key(d));
+
+  const fresh = history.filter(isNew).length;
+  document.title = (fresh ? `(${fresh}) ` : "") + $("title").textContent;
+}
+
+const opened = new Set();
+let data = JSON.parse($("data").textContent);
+rememberNewest(data);
+render(data);
+
+/* Pick up a newer version while the page stays open. */
+async function refresh() {
+  if (document.hidden || !location.protocol.startsWith("http")) return;
+  try {
+    const response = await fetch("data.json", { cache: "no-store" });
+    if (!response.ok) return;
+    const latest = await response.json();
+    if (latest.checked_at !== data.checked_at) {
+      data = latest;
+      rememberNewest(data);
+      render(data);
+    }
+  } catch { /* offline: keep what is shown */ }
+  showIfStale(data);
+}
+setInterval(refresh, RELOAD_MS);
+document.addEventListener("visibilitychange", refresh);
+</script>
+</body>
+</html>
