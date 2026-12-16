@@ -5,6 +5,7 @@
     "read_timeout_seconds": 30,
     "retries": 3,
     "delay_between_requests_seconds": 2,
+    "site_name": { "en": "Hennyu Watch", "ja": "編入ウォッチ" },
     "page_title": { "en": "Transfer exams", "ja": "編入学試験" },
     "intake_label": { "en": "April 2028", "ja": "2028年4月" },
     "author": { "en": "Ye Yint Tun", "ja": "イェイィトゥン" },

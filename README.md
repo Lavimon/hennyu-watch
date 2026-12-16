@@ -1,4 +1,4 @@
-# Transfer admission monitor
+# Hennyu Watch（編入ウォッチ）
 
 Checks the transfer-admission (3年次編入学) pages of nine universities, and MEXT's scholarship notices, every 6 hours. It publishes what it finds as a web page on GitHub Pages.
 
@@ -62,7 +62,7 @@ Use `--dry-run` for local checks, so that only GitHub Actions writes `state.json
    ```bash
    git init -b main
    git add .
-   git commit -m "Add transfer admission monitor"
+   git commit -m "Add Hennyu Watch"
    git remote add origin https://github.com/YOUR_NAME/YOUR_REPO.git
    git push -u origin main
    ```
@@ -116,8 +116,9 @@ Edit `state.json` on GitHub, delete one line inside a `"pdfs"` block (keep the J
 - `last_posted`: when last year's guideline came out (optional). `date` is used for the warning. `text` replaces the standard sentence.
 - `part_of`: the `id` of another target, to show both pages on one card (optional).
 - `link_text`: text of the link on the card (optional).
+- `site_name` (under `settings`): the name at the top of the page. Leave it empty to use `page_title` as the heading.
 - `author` (under `settings`): the name in the footer, shown as "© 2026 Name". Leave it empty to show none.
-- `page_title`, `intake_label`, `author` (under `settings`), `link_text` and the `text` in `last_posted` can be one string, or one per language: `{ "en": "...", "ja": "..." }`.
+- `site_name`, `page_title`, `intake_label`, `author` (under `settings`), `link_text` and the `text` in `last_posted` can be one string, or one per language: `{ "en": "...", "ja": "..." }`.
 - `intake_ignore_patterns` (under `settings`): regular expressions removed before looking for `intake_keywords`. 令和10年度実施 is the year of the exam, so it means 2029 entry.
 - `requested_url` and `notes` are only for you. The script ignores them.
 

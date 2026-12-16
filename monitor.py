@@ -50,6 +50,7 @@ DEFAULT_SETTINGS = {
     "retries": 3,
     "delay_between_requests_seconds": 2,
     "ignore_line_patterns": [],
+    "site_name": "",
     "page_title": "Transfer exams",
     "intake_label": "",
     "author": "",
@@ -679,6 +680,7 @@ def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str
         )
     repo = os.environ.get("GITHUB_REPOSITORY")
     return {
+        "name": settings["site_name"],
         "title": settings["page_title"],
         "intake": settings["intake_label"],
         "author": settings["author"],

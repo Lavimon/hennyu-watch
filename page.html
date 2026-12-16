@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Transfer exams</title>
+<title>Hennyu Watch</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23215443'/%3E%3Crect x='4' y='3' width='8' height='10' fill='white'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,6 +65,7 @@ a:hover { text-decoration-thickness: 2px; }
 .board h1 { color: #fff; font-size: clamp(1.75rem, 5vw, 2.6rem); line-height: 1.2; font-weight: 700; text-wrap: balance; }
 :lang(ja) h1 { line-height: 1.35; }
 :lang(ja) :is(h1, strong) { word-break: auto-phrase; }
+.subtitle { margin-top: .35rem; color: #fff; font-size: 1.25rem; line-height: 1.45; text-wrap: balance; }
 .checked { margin-top: .6rem; }
 .stale { margin-top: 1rem; padding: .75rem 1rem; background: var(--paper); color: var(--ink); border-left: 6px solid var(--stamp); }
 .slips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
@@ -176,7 +177,10 @@ footer { margin: 2.5rem 0 3rem; color: var(--muted); font-size: .875rem; }
 <body>
 <header class="board"><div class="wrap">
   <div class="head">
-    <h1 id="title"></h1>
+    <div>
+      <h1 id="title"></h1>
+      <p class="subtitle" id="subtitle" hidden></p>
+    </div>
     <div class="language" id="language" role="group" aria-label="Language / 言語">
       <button type="button" lang="en" data-language="en">English</button>
       <button type="button" lang="ja" data-language="ja">日本語</button>
@@ -560,7 +564,11 @@ function render(data) {
   const history = partial ? data.history.filter((c) => ids.has(c.target)) : data.history;
   drawPicker(data.universities, shown);
 
-  $("title").textContent = t.title(local(data.title), intakeLabel);
+  // The site's name, with what the page is about below it.
+  const name = local(data.name), about = t.title(local(data.title), intakeLabel);
+  $("title").textContent = name || about;
+  $("subtitle").textContent = about;
+  $("subtitle").hidden = !name;
   $("checked").textContent = t.checked(dayTime(data.checked_at));
   $("slips").replaceChildren(...shown.map((u) => slip(u, intake)));
 
