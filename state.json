@@ -1,0 +1,1388 @@
+{
+  "history": [],
+  "last_heartbeat": "2026-12-16T14:22:24+00:00",
+  "started_at": "2026-12-16T23:21:10+09:00",
+  "targets": {
+    "mext": {
+      "extraction": "selector",
+      "guidelines": {},
+      "hash": "298e1003a712b2988645300996499a43ff3f90a7b27b72b2c26798da0835b5b5",
+      "last_changed": null,
+      "name": "文部科学省 奨学金支給期間の延長 (MEXT scholarship extension)",
+      "pdf_versions": {},
+      "pdfs": {},
+      "text": [
+        "国費外国人留学生制度について",
+        "2027年度進学に伴う奨学金支給期間の延長を希望する国費外国人留学生(高等専門学校留学生)の取扱いについて",
+        "2027年度進学に伴う奨学金支給期間の延長を希望する国費外国人留学生(高等専門学校留学生)の取扱いについて"
+      ],
+      "url": "https://www.mext.go.jp/a_menu/koutou/ryugaku/06032818.htm"
+    },
+    "nut": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260311135655.pdf": {
+          "dates": [
+            {
+              "end": "2026-05-08",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-04-13",
+              "text": "出願書類受付期間 令和8年4月13日(月)9時から令和8年5月8日(金)"
+            },
+            {
+              "end": "2026-05-08",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-04-20",
+              "text": "出願書類受付期間 令和8年4月20日(月)から令和8年5月8日(金)"
+            },
+            {
+              "end": "2026-06-17",
+              "kind": "apply",
+              "page": 12,
+              "start": "2026-06-12",
+              "text": "出願期間 令和8年6月12日(金)9時から令和8年6月17日(水)"
+            },
+            {
+              "end": "2026-06-27",
+              "kind": "exam",
+              "page": 16,
+              "start": "2026-06-27",
+              "text": "試験の日時 令和8年6月27日(土)"
+            },
+            {
+              "end": "2026-06-28",
+              "kind": "exam",
+              "page": 16,
+              "start": "2026-06-28",
+              "text": "試験の日時 令和8年6月28日(日)"
+            },
+            {
+              "end": "2026-06-11",
+              "kind": "result",
+              "page": 11,
+              "start": "2026-06-11",
+              "text": "合格者の発表 令和8年6月11日(木)午前10時"
+            },
+            {
+              "end": "2026-07-16",
+              "kind": "result",
+              "page": 17,
+              "start": "2026-07-16",
+              "text": "合格者の発表 令和8年7月16日(木)午前10時"
+            }
+          ],
+          "notes": [
+            {
+              "page": 29,
+              "text": ") TOEIC等英語検定試験のスコア◎あり・なし(該当部分を",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 22,
+              "text": "…検定料を免除する事由が発生し、検定料免除の申請を行った場合3検定料を重複して払い込んだ場合4出願後に国費外国人留学生への採用が決定し、本学に入学する場合7出願書類の印刷検定料の支払い完了後に受信する「【長岡技術科学大学】インターネット出願サービス支払完了通知」メールに記載されたURLにアクセスし、必要書類をプリンターで印刷します。",
+              "topic": "国費"
+            },
+            {
+              "page": 28,
+              "text": "国籍日本国政府の国費外国人留学生としての延長申請状況国籍は、外国人留学生のみ選択してください。",
+              "topic": "国費"
+            },
+            {
+              "page": 28,
+              "text": "日本国政府の国費外国人留学生としての延長申請の状況については、本学を進学志望として日本国政府の国費延長申請を予定している場合のみ「申請予定」を選択し、該当しない場合は、「申請しない」を選択してください。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Wed, 11 Mar 2026 04:57:03 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "71d33adf4b4aaae60a2d2121924e9843c29e11d6fff281151a0269171e626f9b",
+      "last_changed": null,
+      "name": "長岡技術科学大学 工学部 (Nagaoka University of Technology)",
+      "pdf_versions": {
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/1.b3_vos_r9.pdf": "Wed, 11 Mar 2026 04:58:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/10.r9b3_tyousyo_form.pdf": "Wed, 11 Mar 2026 05:03:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/2.r9b3_suisen_okurijyo.pdf": "Wed, 11 Mar 2026 05:00:04 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153233.pdf": "Fri, 28 Mar 2025 06:33:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153433.pdf": "Fri, 28 Mar 2025 06:35:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153619.pdf": "Fri, 28 Mar 2025 06:37:04 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153855.pdf": "Fri, 28 Mar 2025 06:39:04 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260311135655.pdf": "Wed, 11 Mar 2026 04:57:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102122.pdf": "Mon, 16 Mar 2026 01:22:04 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102211.pdf": "Mon, 16 Mar 2026 01:23:04 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/4.r9b3_suisen_tyousasyo.pdf": "Wed, 11 Mar 2026 05:01:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/6.r9b3_suisen_form1.pdf": "Wed, 11 Mar 2026 05:01:03 GMT",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/8.r9b3_suisen_form2.pdf": "Wed, 11 Mar 2026 05:02:03 GMT"
+      },
+      "pdfs": {
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/1.b3_vos_r9.pdf": "特待生制度",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/10.r9b3_tyousyo_form.pdf": "志望調書 A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/2.r9b3_suisen_okurijyo.pdf": "送り状 A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153233.pdf": "学習計画書 A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153433.pdf": "調査書 A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153619.pdf": "指導教員所見 A4判(両面印刷)(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153855.pdf": "志望調書:A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260311135655.pdf": "募集要項 令和9年度第3学年推薦入試<日本の高等専門学校を卒業見込みの外国人留学生を含む>、推薦入試<外国の高等専門学校卒業を見込みの者>及び学力入試<社会人入試、外国人留学生入試を含む>",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102122.pdf": "募集要項 令和9年度第3学年高等専門学校専攻科との連携教育プログラム特別選抜入試",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102211.pdf": "入学志願票 A4判(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/4.r9b3_suisen_tyousasyo.pdf": "調査書 A4判(両面印刷)(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/6.r9b3_suisen_form1.pdf": "推薦書(様式1) A4判(両面印刷)(pdf形式)",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/8.r9b3_suisen_form2.pdf": "推薦書[特待生申請者用](様式2) A4判(両面印刷)(pdf形式)"
+      },
+      "text": [
+        "本学の学部第1学年、第3学年入試では、学生募集要項(願書)は冊子媒体では発行しておりません。冊子媒体でご覧になりたい方は、ご自身で印刷してください。",
+        "外国人留学生の受験希望者は、事前に出願資格の確認が必要になりますので、資料請求ページより書類をダウンロードして、出願期間前までに本学入試課まで提出ください。",
+        "インターネット出願",
+        "推薦入試・学力入試",
+        "募集要項 令和9年度第3学年推薦入試<日本の高等専門学校を卒業見込みの外国人留学生を含む>、推薦入試<外国の高等専門学校卒業を見込みの者>及び学力入試<社会人入試、外国人留学生入試を含む>",
+        "令和9年度第3学年の特待生制度については 特待生制度についてをご覧ください。",
+        "特待生制度",
+        "本学所定の様式のうち、送り状、調査書、推薦書及び志望調書については、以下から様式をダウンロードできます。",
+        "作成にあたっては、募集要項の「記入上の注意」を参照してください。",
+        "また、様式中の字句は変更しないでください。",
+        "様式(第3学年用)",
+        "送り状 A4判(pdf形式)",
+        "送り状 A4判(ms word形式)",
+        "調査書 A4判(両面印刷)(pdf形式)",
+        "調査書 A4判(両面印刷)(ms word形式)",
+        "推薦書(様式1) A4判(両面印刷)(pdf形式)",
+        "推薦書(様式1) A4判(両面印刷)(ms word形式)",
+        "推薦書[特待生申請者用](様式2) A4判(両面印刷)(pdf形式)",
+        "推薦書[特待生申請者用](様式2) A4判(両面印刷)(ms word形式)",
+        "志望調書 A4判(pdf形式)",
+        "※記入には黒色ボールペンを用いてください。",
+        "第3学年 連携教育プログラム",
+        "募集要項 令和9年度第3学年高等専門学校専攻科との連携教育プログラム特別選抜入試",
+        "本学所定の様式のうち、学習計画書、調査書、指導教員所見及び志望調書については、以下から様式をダウンロードできます。",
+        "作成にあたっては、募集要項の「記入上の注意」を参照してください。",
+        "また、様式中の字句は変更しないでください。",
+        "様式(第3学年連携教育プログラム用)",
+        "入学志願票 A4判(pdf形式)",
+        "※記入には黒色ボールペンを用いてください。",
+        "学習計画書 A4判(pdf形式)",
+        "学習計画書 A4判(ms word形式)",
+        "調査書 A4判(pdf形式)",
+        "調査書 A4判(ms word形式)",
+        "指導教員所見 A4判(両面印刷)(pdf形式)",
+        "指導教員所見 A4判(両面印刷)(ms word形式)",
+        "志望調書:A4判(pdf形式)",
+        "※記入には黒色ボールペンを用いてください。"
+      ],
+      "url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor3/docs/index.html"
+    },
+    "nut-changes": {
+      "extraction": "selector",
+      "guidelines": {},
+      "hash": "b90a38a7aac48883d68ed63be33315b61711cb091c75d2b82dc45aaebf0353d1",
+      "last_changed": null,
+      "name": "長岡技術科学大学 入学者選抜における変更点 (Nagaoka University of Technology, changes)",
+      "pdf_versions": {},
+      "pdfs": {},
+      "text": [
+        "入学者選抜における変更点(学部3年)",
+        "2026.06.11",
+        "令和11(2029)年度長岡技術科学大学第3学年入学者選抜試験(令和10年度実施)に係る変更点について(予告)"
+      ],
+      "url": "https://www.nagaokaut.ac.jp/news/admissions/change-bachelor3/"
+    },
+    "osaka-eng": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/b9dda4fbf7f4a5dfe65e0ca38e7baff2.pdf": {
+          "dates": [
+            {
+              "end": "2026-06-12",
+              "kind": "apply",
+              "page": 2,
+              "start": "2026-06-08",
+              "text": "出願書類受付期間 2026年6月8日(月)から6月12日(金)"
+            },
+            {
+              "end": "2026-08-08",
+              "kind": "exam",
+              "page": 7,
+              "start": "2026-08-08",
+              "text": "面接試験 2026年8月8日(土)9時30分"
+            },
+            {
+              "end": "2026-08-09",
+              "kind": "exam",
+              "page": 7,
+              "start": "2026-08-09",
+              "text": "面接試験 2026年8月9日(日)9時30分"
+            },
+            {
+              "end": "2026-08-21",
+              "kind": "result",
+              "page": 8,
+              "start": "2026-08-21",
+              "text": "合格者発表 2026年8月21日(金)14時(予定)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 3,
+              "text": "●2024年4月1日以降に受験した、TOEIC®Listening & Reading Test公開テストまたはTOEFL iBT®テストのスコアを以下のとおり提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 3,
+              "text": "■【TOEIC®Listening & Reading Test公開テスト】の場合試験実施団体から紙で発行(郵送)される「公式認定証(Official Score Certificate)」の原本及びコピー(A4・白黒可)を提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 3,
+              "text": "※「デジタル公式認定証(TOEIC®申込サイトからダウンロード可能なPDF)」を印刷したもの(A4・白黒可)も原本として提出可能です。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 3,
+              "text": "※国費外国人留学生(日本政府から奨学金を支給されている者)は、原則として検定料の支払いは不要です。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Mon, 16 Mar 2026 07:28:41 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "904637986769a5e08b7274a95e27e26dadbb7f57a1811b6a4f23af85e4e07403",
+      "last_changed": null,
+      "name": "大阪大学 工学部 (Osaka University, Engineering)",
+      "pdf_versions": {
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/g_admissions/kenteiryo_menjo_202204.pdf": "Tue, 05 Apr 2022 05:17:24 GMT",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/20261126_R11-hennyu-gaku-henkou2nenmae.pdf": "Thu, 26 Nov 2026 07:55:28 GMT",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/R10-hennyu-gaku-henkou2nenmae.pdf": "Mon, 05 Jan 2026 03:52:09 GMT",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/b9dda4fbf7f4a5dfe65e0ca38e7baff2.pdf": "Mon, 16 Mar 2026 07:28:41 GMT"
+      },
+      "pdfs": {
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/g_admissions/kenteiryo_menjo_202204.pdf": "被災された方の学部編入試験検定料の免除について",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/20261126_R11-hennyu-gaku-henkou2nenmae.pdf": "2029年度工学部編入学(学部3年次)試験における変更について",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/R10-hennyu-gaku-henkou2nenmae.pdf": "2028年度工学部編入学(学部3年次)試験における変更について",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/b9dda4fbf7f4a5dfe65e0ca38e7baff2.pdf": "2027年度3年次編入学 学生募集要項[2026年8月実施済み]"
+      },
+      "text": [
+        "編入学(学部3年次)試験",
+        "●2029年度工学部編入学(学部3年次)試験における変更について【2026.11掲載】",
+        "工学部では、2029年度入学者選抜(2029年4月入学)の選抜方法等を一部変更します。以下リンク先からご確認ください。",
+        "2029年度工学部編入学(学部3年次)試験における変更について",
+        "●2028年度工学部編入学(学部3年次)試験における変更について【2026.1掲載】",
+        "工学部では、2028年度入学者選抜(2028年4月入学)の選抜方法(試験科目)を一部変更します。以下リンク先からご確認ください。",
+        "2028年度工学部編入学(学部3年次)試験における変更について",
+        "2027年度3年次編入学 学生募集要項[2026年8月実施済み]",
+        "2027年度3年次編入学 出願書類様式[2026年8月実施済み]",
+        "【募集要項、出願書類について】",
+        "募集要項および出願書類様式については紙媒体の配付はありません。本ページ上部にございます各リ",
+        "ンクよりダウンロードして確認及びご使用願います。また、各出願書類はA4サイズの普通紙に印刷のうえ",
+        "作成ください。指定された様式以外は受理いたしません。",
+        "※高等専門学校ご担当者様へ",
+        "調査書のみWord様式にて配布しております。",
+        "データ上で調査書を作成された場合は、A4用紙両面印刷で印刷してください。",
+        "【過去問題の請求について】",
+        "過去問題は、高等専門学校長から工学部長宛の文書による請求に基づき送付いたします。個人からの請求はできません。",
+        "(既卒の方も、卒業された高等専門学校を通じて請求してください。)",
+        "※高等専門学校ご担当者様へ",
+        "請求の際は、どの年度の問題が必要か明記をお願いします。",
+        "なお請求書面への公印、及び返信用封筒の同封は不要です。",
+        "(請求する年度について、「2027年度編入学試験問題」と記載いただいた場合、【2026年度に実施された、2027年度入学者用の試験問題】をお送りします。)",
+        "被災された方の学部編入試験検定料の免除について"
+      ],
+      "url": "https://www.eng.osaka-u.ac.jp/ja/entrance/ug_admissions_other/"
+    },
+    "science-tokyo": {
+      "extraction": "selector",
+      "guidelines": {},
+      "hash": "42473bad90973323088e0eb9b655f52d8bd1d7ce3ed6ce9607b1a02f5280cf5a",
+      "last_changed": null,
+      "name": "東京科学大学 理工学系 (Institute of Science Tokyo)",
+      "pdf_versions": {},
+      "pdfs": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6181&contentsId=&contentsDataId=&prevId=&key=50151b0075f949bb9f7b6083b8cdb38d.pdf&fileName=%E5%AE%9B%E5%90%8D%E7%A5%A8%E3%80%90%E8%A7%92%EF%BC%92%E5%B0%81%E7%AD%92-%E5%87%BA%E9%A1%98%E6%9B%B8%E9%A1%9E%E9%80%81%E4%BB%98%E7%94%A8%E3%80%91": "宛名票"
+      },
+      "text": [
+        "編入学試験",
+        "英語外部試験スコアの導入について(予告)",
+        "R9(2027)年度学士課程 編入学(一般入試)(R8(2026)年度実施)から、試験科目「英語」については、筆記試験を実施せず、英語外部試験のスコアをもって英語能力を評価します。",
+        "詳細は2025年1月31日公表の下記の資料をご確認ください。",
+        "学士課程編入学(一般入試)における英語外部試験スコアの利用について(予告)",
+        "令和9年度学士課程編入学(一般入試、特別入試)について",
+        "編入学の詳細については、募集要項をご覧ください。",
+        "募集要項",
+        "募集人員",
+        "一般入試",
+        "学院名 | 3年次相当編入学系名 | 2年次相当編入学系名 | 募集人員※1",
+        "理学院 | 化学系 | 数学系、物理学系、地球惑星科学系 | 若干人",
+        "工学院 | 機械系、システム制御系、電気電子系、情報通信系、経営工学系 | - | ※2",
+        "物質理工学院 | 材料系、応用化学系 | - | ※2",
+        "情報理工学院 | 情報工学系 | 数理・計算科学系 | ※2",
+        "環境・社会理工学院 | 土木・環境工学系、融合理工学系 | 建築学系 | ※2",
+        "生命理工学院 | 生命理工学系 | - | ※3",
+        "1 選考の結果によっては、合格者数が募集人員に満たない場合があります。",
+        "2 工学院、物質理工学院、情報理工学院、環境・社会理工学院の4学院で合わせて20人を募集します。",
+        "3 生命理工学院では、編入学試験を一般入試と特別入試の2つに分けて実施します。なお、募集人員は一般入試と特別入試を合わせて10人とします。",
+        "特別入試",
+        "学院名 | 3年次相当編入学系名 | 募集人員",
+        "生命理工学院 | 生命理工学系 | 10人※",
+        "生命理工学院では、編入学試験を一般入試と特別入試の2つに分けて実施します。なお、募集人員は一般入試と特別入試を合わせて10人とします。",
+        "出願資格",
+        "一般入試(理学院、工学院、物理工学院、情報理工学院、生命理工学院、環境・社会理工学院)",
+        "(1)高等専門学校を卒業した者又は2027年3月卒業見込みの者。",
+        "(2)日本の短期大学を卒業した者又は2027年3月卒業見込みの者。",
+        "※高等専門学校及び短期大学は、学校教育法により定められたものを指します。",
+        "特別入試(生命理工学院)",
+        "(1)高等専門学校を卒業した者又は2027年3月卒業見込みの者で、学校長が責任を持って推薦する者。",
+        "(2)日本の短期大学を卒業した者又は2027年3月卒業見込みの者で、学校長が責任を持って推薦する者。",
+        "※高等専門学校及び短期大学は、学校教育法により定められたものを指します。",
+        "出願方法",
+        "出願の際は募集要項に従い、出願期間内にWeb出願サイトでの登録と必要書類の郵送を完了してください。",
+        "Web出願サイト「The Admissions Office」",
+        "宛名票",
+        "特別入試の検定料の支払受付期間は、5月20日(水)から5月29日(金)までです。",
+        "一般入試の検定料の支払受付期間は、7月1日(水)から7月10日(金)までです。",
+        "特別入試のWeb出願サイトでの登録は、5月25日(月)午前9時から可能です。",
+        "一般入試のWeb出願サイトでの登録は、7月6日(月)午前9時から可能です。",
+        "選抜方法",
+        "一般入試",
+        "調査書、学力検査、面接及び英語外部試験のスコアによって行います。",
+        "●試験日:8月26日(水)",
+        "科目等 | 数学 | 休憩 | 物理 | 休憩 | 化学",
+        "時間 | 9:30~11:30 (120分) | (90分) | 13:00~14:30 (90分) | (30分) | 15:00~16:30 (90分)",
+        "●試験日:8月27日(木)",
+        "科目等 | 面接",
+        "時間 | 10:00~※",
+        "開始時刻は、志望する系により異なる場合があります。",
+        "特別入試",
+        "調査書、推薦書、志望理由書、面接及び英語外部試験のスコア(提出がある場合)によって行います。",
+        "●試験日:6月24日(水)",
+        "科目等 | 面接",
+        "時間 | 13:30~",
+        "過去問題",
+        "編入学試験(一般入試)過去問題は、過去3年分を配付しています。",
+        "詳しくは、入試FAQ の「編入学試験について Q.過去問題は配付していますか?」をご覧ください。",
+        "(理工学系)入試課大学入試グループ",
+        "問合せフォーム",
+        "入試制度"
+      ],
+      "url": "https://admissions.isct.ac.jp/ja/013/undergraduate/entrance-examination/se-transfer"
+    },
+    "science-tokyo-guideline": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=7ec5496a08d55ea92abb5483936811a2.pdf&fileName=r09-guideline-hennyu": {
+          "dates": [
+            {
+              "end": "2026-05-29",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-05-27",
+              "text": "出願期間 2026年5月27日(水)~5月29日(金)"
+            },
+            {
+              "end": "2026-07-10",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-07-08",
+              "text": "出願期間 2026年7月8日(水)~10日(金)"
+            },
+            {
+              "end": "2026-06-24",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-06-24",
+              "text": "試験期日 6月24日(水)"
+            },
+            {
+              "end": "2026-08-27",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-08-26",
+              "text": "試験期日 8月26日(水)・27日(木)"
+            },
+            {
+              "end": "2026-07-07",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-07-07",
+              "text": "合格者発表日 7月7日(火)"
+            },
+            {
+              "end": "2026-09-08",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-09-08",
+              "text": "合格者発表日 9月8日(火)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 6,
+              "text": "ウTOEIC L&R又はTOEFL iBT(Home Edition含む)のスコアシートシステムWeb出願サイトの書類提出フォームに、試験日及びスコア等の必要事項を入力した後、2025年4月1日以降に受験した下記いずれかのスコアシートをアップロードしてください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 9,
+              "text": "ウTOEIC L&R又はTOEFL iBT(Home Edition含む)のスコアシート(任意)システム英語外部試験スコア証明書の提出は任意です。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 6,
+              "text": "《TOEIC L&R》Digital Official Score Certificate(QRコード付きのデジタル公式認定証)《TOEFL-iBT・TOEFL iBT Home Edition》Online score report(オンライン上でのスコアレポート)",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 6,
+              "text": "※出願時、国費外国人留学生は入学検定料不要です。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": null,
+          "year": 2027
+        }
+      },
+      "hash": "dc3b8db5c6bb6b4e936ec20860dc2ba43315b26cef30cc6fe8744840d29c44a5",
+      "last_changed": null,
+      "name": "東京科学大学 学士課程編入学 募集要項 (Institute of Science Tokyo, guideline)",
+      "pdf_versions": {},
+      "pdfs": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=7ec5496a08d55ea92abb5483936811a2.pdf&fileName=r09-guideline-hennyu": "学士課程編入学募集要項"
+      },
+      "text": [
+        "学士課程編入学募集要項 | 2026年4月13日公開"
+      ],
+      "url": "https://admissions.isct.ac.jp/ja/013/undergraduate/guideline"
+    },
+    "tohoku-eng": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen1.pdf": {
+          "dates": [
+            {
+              "end": "2026-04-28",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-04-21",
+              "text": "出願受付期間 令和8年(2026年)4月21日(火)~4月28日(火)"
+            },
+            {
+              "end": "2026-07-03",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-06-22",
+              "text": "出願受付期間 令和8年(2026年)6月22日(月)~7月3日(金)"
+            },
+            {
+              "end": "2026-07-03",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-06-29",
+              "text": "出願受付期間 令和8年(2026年)6月29日(月)~7月3日(金)"
+            },
+            {
+              "end": "2026-06-07",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-06-07",
+              "text": "試験 6月7日"
+            },
+            {
+              "end": "2026-08-18",
+              "kind": "exam",
+              "page": 12,
+              "start": "2026-08-18",
+              "text": "試験日 8月18日(火)10:00"
+            },
+            {
+              "end": "2026-08-19",
+              "kind": "exam",
+              "page": 12,
+              "start": "2026-08-19",
+              "text": "試験日 8月19日(水)9:30"
+            },
+            {
+              "end": "2026-06-16",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-06-16",
+              "text": "合格発表 令和8年(2026年)6月16日(火)"
+            },
+            {
+              "end": "2026-08-24",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-08-24",
+              "text": "合格発表 令和8年(2026年)8月24日(月)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 8,
+              "text": "日本国内で実施されたTOEIC®Listening&Reading公開テストのスコア提出については、デジタル公式認定証のみ受け付けます。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 8,
+              "text": "注団体受験用のTOEFL ITP®Test及びTOEIC®IP Testは原則として認めません。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 8,
+              "text": "…ac.jp/admission/ugrad/adm-hen.html  8 TOEFL®Test又はTOEIC®Listening&Reading  Test スコアシート-",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 9,
+              "text": "注国費外国人留学生で、令和8年度(2026年度)中に奨学金支給期間の延長を希望する者は、検定料は不徴収となりますので、入学検定料は振り込まず「国費外国人留学生証明書」(在籍している学校で作成。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Fri, 22 May 2026 07:00:45 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "061f7d281e38459d72e2149af5624691b1f937ee154d5b2bd8484c9c520e5282",
+      "last_changed": null,
+      "name": "東北大学 工学部 (Tohoku University, Engineering)",
+      "pdf_versions": {
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2025.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2026.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2025.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2026.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen1.pdf": "Fri, 22 May 2026 07:00:45 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex2.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex3.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex4.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex5.pdf": "Tue, 14 Apr 2026 23:50:34 GMT"
+      },
+      "pdfs": {
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2025.pdf": "専門関連科目(化学・バイオ工学科):出題意図・試験問題 (Past_exam_Chemistry2025.pdf)",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2026.pdf": "専門関連科目(化学・バイオ工学科):出題意図・試験問題 (Past_exam_Chemistry2026.pdf)",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2025.pdf": "共通科目(数学):出題意図・試験問題 (Past_exam_Mathematics2025.pdf)",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2026.pdf": "共通科目(数学):出題意図・試験問題 (Past_exam_Mathematics2026.pdf)",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen1.pdf": "学生募集要項",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex.pdf": "調査書(高専等関係書類) PDF Word",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex2.pdf": "入学検定料納付確認書 PDF Word",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex3.pdf": "推薦書 PDF Word",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex4.pdf": "志願理由書・活動報告書 PDF Word (hen_ex4.pdf)",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex5.pdf": "志願理由書・活動報告書 PDF Word (hen_ex5.pdf)"
+      },
+      "text": [
+        "HOME",
+        "入学案内",
+        "学部入学案内",
+        "編入学試験",
+        "編入学試験",
+        "入試実施に関するお知らせ(緊急時に随時更新)",
+        "2026年1月21日 学生募集要項に一部修正がありましたのでご確認ください。",
+        "2026年5月22日 学生募集要項に一部修正がありましたのでご確認ください。",
+        "すべて開く すべて閉じる",
+        "出願資格",
+        "出願資格 編入学",
+        "選抜の種類 | 出願資格",
+        "高専等編入学 | 高等専門学校を卒業した者又は卒業見込みの者等",
+        "外国人学生編入学 | 日本国籍を有しない者で、指定する基礎資格を満たしている者",
+        "帰国生徒編入学 | 日本国籍を有する者で、海外において教育を受け、指定する基礎資格を満たしている者",
+        "※ 詳しくは、学生募集要項を確認してください。",
+        "(2026年1月21日:p.6 出願書類【一般選抜】について修正)",
+        "(2026年5月22日:p.7 出願書類等一覧8 TOEFL®Testの留意事項を修正)",
+        "入学者選抜試験日程・募集要項(令和9年(2027年)4月編入学)",
+        "高専等編入学(学校推薦特別選抜)",
+        "入学者選抜試験日程・募集要項(令和9年(2027年)4月入学)高専等編入学",
+        "要項発表時期 | 発表済み(2026年1月21日:p.6 出願書類【一般選抜】について修正) 募集要項",
+        "募集学科 | 全学科",
+        "出願受付 | 4月21日 ~ 4月28日(必着)",
+        "試験日 | 6月7日",
+        "合格発表 | 6月16日",
+        "入学手続 | 令和9年(2027年)3月中旬",
+        "高専等編入学(一般選抜)",
+        "入学者選抜試験日程・募集要項(令和9年(2027年)4月入学)高専等編入学",
+        "要項発表時期 | 発表済み (2026年1月21日:p.6 出願書類【一般選抜】について修正) (2026年5月22日:p.7 出願書類等一覧8 TOEFL®Testの留意事項を修正) 募集要項",
+        "募集学科 | 全学科",
+        "出願受付 | 6月29日 ~ 7月3日(必着)",
+        "試験日 | 8月18日 ~ 8月19日",
+        "合格発表 | 8月24日",
+        "入学手続 | 令和9年(2027年)3月中旬",
+        "外国人学生編入学、帰国生徒編入学",
+        "入学者選抜試験日程・募集要項(令和9年(2027年)4月入学)外国人学生編入学、帰国生徒編入学",
+        "要項発表時期 | 発表済み (2026年1月21日:p.6 出願書類【一般選抜】について修正) (2026年5月22日:p.7 出願書類等一覧8 TOEFL®Testの留意事項を修正) 募集要項",
+        "募集学科 | 全学科",
+        "出願資格事前確認 | 5月25日~5月29日",
+        "出願受付 | 6月22日 ~ 7月3日(必着)",
+        "試験日 | 8月18日 ~ 8月19日",
+        "合格発表 | 8月24日",
+        "入学手続 | 令和9年(2027年)3月中旬",
+        "出願資格の事前確認について",
+        "外国人学生及び帰国生徒で出願する場合は、出願資格の事前確認を受けてください。",
+        "詳細は、入学試験係へメールでお問い合わせください。",
+        "オンライン出願について",
+        "志願者は、指定のオンライン出願システム「The Admissions Office」(TAOシステム)を使って、出願期間内に出願手続きを行ってください。",
+        "出願手続きの詳細については募集要項とTAOシステムHPを確認し、所定の様式は以下よりダウンロードし、A4サイズで印刷してください。",
+        "(共通)",
+        "調査書(高専等関係書類) PDF Word",
+        "入学検定料納付確認書 PDF Word",
+        "(学校推薦特別選抜)",
+        "推薦書 PDF Word",
+        "志願理由書・活動報告書 PDF Word",
+        "(一般選抜)",
+        "志願理由書・活動報告書 PDF Word",
+        "オンライン出願 Q & A",
+        "Q1 TAOの出願フォームはいつから確認することができますか?",
+        "A1 出願期間の開始以降に確認することができます。出願期間までは募集要項を確認し、アップロードするPDFファイルの準備等を進めておいてください。",
+        "Q2 出願書類をPDFへ変換するやり方が分かりません。",
+        "A2 スマートフォンでスキャンすることで出願書類をPDFデータに変換することができます。もちろん、自宅にあるプリンターでスキャンしてPDFデータに変換していただいても、パソコン等で所定様式のPDFデータに直接入力して作成していただいても構いません。",
+        "<変換例>",
+        "iPhoneの場合",
+        "1メモアプリのアイコンを長押し→2「書類をスキャン」をタップ→3出願書類を撮影→4「保存」を選択→5右上の「...」をタップ→6「コピーを送信」をタップ→7「ファイルに保存」で任意のファイルに保存。",
+        "Androidの場合",
+        "1Googleドライブをタップ→2右下の「+」をタップ→3「スキャン」をタップ→4出願書類を撮影→5「保存」を選択→6保存したデータを選択→7右上の「...」をタップ→8ダウンロードを選択してスマートフォン内のファイルに保存。",
+        "※バージョンによって手順が異なる場合があります。",
+        "※撮影する際は、紙を平らな場所に置いて紙がずれていないか確認のうえ、なるべく明るくして撮影してください。",
+        "※提出いただいたデータにしわやズレ等によって判読ができない箇所や、写真に不鮮明な箇所がある場合には、再提出を求めることがあります。",
+        "Q3 出願後に、アップロードした出願書類に誤りがあることに気がつきました。書類の差替えや再度出願をすることはできますか?",
+        "A3 出願後にTAO上で再度出願をすることはできません。また、一度提出した出願書類の差替え等は、一切認めておりませんので、出願をする際は書類・入力内容に誤りがないことをよく確認のうえ、出願をしてください。",
+        "出願書類の送付について",
+        "郵送による提出が求められている出願書類は市販の封筒に入れ、封筒の表に「編入学出願書類在中」と明記し、出願受付期間に必ず「速達簡易書留郵便」で郵送してください。 なお、持参した場合は受け付けません。",
+        "受験上及び修学上の配慮を必要とする入学志願者との事前相談",
+        "受験上及び修学上の配慮を必要とする入学志願者は、募集要項p.4をよく確認してください。",
+        "受験上の配慮例:座席を前列に指定(難聴のため)、補聴器の使用(難聴のため)、試験時間中の薬の服用(持病のため)、杖・車いすの持参使用(負傷・疾病のため)など",
+        "TOEFL®またはTOEIC®利用について",
+        "編入学試験では、「英語」の筆答試験に替え、TOEFL®またはTOEIC®の受験を条件とし、その成績で評価します。",
+        "対象となる試験",
+        "TOEFL®Test、TOEIC®Listening & Reading Testのいずれかの試験スコアを採用します。",
+        "団体受験用のTOEFL ITP®Test及びTOEIC®IP Testは原則として認めません。",
+        "TOEFL®及びTOEIC®の試験は実施日及び実施会場が限られています。各試験の結果が送られるまでの日数も考慮のうえ、以下の公式サイトを参照して早めに受験してください。",
+        "TOEFL®",
+        "TOEIC®",
+        "スコアシートの提出",
+        "TOEFL®Test | TOEFL®TestはTOEFL iBT®Test(Home Editionを含む)のスコアシート(Institutional Score Report)を送付してください。 スコア送付のための登録コード(DIコード)は「G328」です。 スコア送付後にTest Taker Score Report(PDF版)をTAO 上にアップロードしてください。",
+        "TOEIC®Listening & Reading Test | 日本国内で実施されたTOEIC®Listening&Reading公開テストのスコア提出については、デジタル公式認定証のみ受け付けます。紙媒体のスコアシートは受理できませんので、ご注意ください。",
+        "以上のスコアシートの原本を出願時にTAOシステムでアップロードしてください。",
+        "願書提出後にスコアの追加又は差替えは原則として認めません。",
+        "また、タイプの異なる複数の試験のスコアを提出することもできます。なお、入学試験実施日からさかのぼって過去2年以内に受験したものを有効とします。",
+        "得点の換算",
+        "提出されたTOEFL®またはTOEIC®のスコアを換算して、英語の得点を算出します。",
+        "※TOEFL®, TOEFL iBT®, TOEFL ITP®およびTOEIC®はエデュケーショナルテスティングサービス(ETS®)の登録商標です。",
+        "感染症に関する注意事項",
+        "試験当日に、学校保健安全法施行規則で出席停止が定められている感染症(インフルエンザ、麻しん、新型コロナウイルス感染症等)にかかり治癒していない者は、他の受験者や監督者等への感染のおそれがありますので、受験を認めません。ただし、病状により学校医その他の医師において感染のおそれがないと認められた者は、この限りでありません。",
+        "なお、本学では上記理由による追試験は行いません。",
+        "受験者の皆さんは、試験当日に万全の体調で試験に臨めるよう、感染予防・健康管理に十分ご留意願います。",
+        "過去の試験について",
+        "試験問題",
+        "令和8年度(2026年度)※令和7年(2025年)実施分 (2026/4/2 差替え)",
+        "共通科目(数学):出題意図・試験問題",
+        "専門関連科目(化学・バイオ工学科):出題意図・試験問題",
+        "令和7年度(2025年度)※令和6年(2024年)実施分",
+        "共通科目(数学):出題意図・試験問題",
+        "専門関連科目(化学・バイオ工学科):出題意図・試験問題",
+        "令和6年度(2024年度)※令和5年(2023年)実施分",
+        "当該年度の編入学の過去問題に関しましては、各高専等から公文書(学校⻑名から工学部⻑あて)にて工学部教務課入学試験係にご依頼頂く必要があります。個人からのお問い合わせにはお応えできませんので、ご入用の際は各高専等にお問い合わせください。",
+        "(高専ご担当者様)",
+        "必要となる過去問題の科目名と入試実施年を必ず明記のうえ、ページ下部「お問い合わせ」の宛先へ送付願います。過去にお送りしたことのある過去問題の再請求はできません。",
+        "※ 試験問題を複製,転載,転用することを禁じます。",
+        "実施状況",
+        "【重要】風水害等の災害により被災した東北大学入学志願者等の令和8年度(2026年度)における入学検定料の免除について(工学部)",
+        "東北大学では、令和8年度(2026年度)に日本国内で発生した風水害等の災害及び令和6年能登半島地震による被災者の経済的負担を軽減し、受験生の進学機会の確保を図るために、令和8年度(2026年度)に実施する学部及び大学院入試等において、次のとおり入学検定料免除の特別措置を講じます。",
+        "編入学試験の入学検定料の免除を希望される方は、下記期日までに必ず以下担当にメールで連絡をしてください。",
+        "学校推薦特別選抜 | 該当する方は出願後であっても、至急ご連絡下さい。",
+        "一般選抜 | 2026年6月29日(月)",
+        "詳しくは",
+        "風水害等の災害により被災した東北大学入学志願者等の令和8年度(2026年度)における入学検定料の免除について",
+        "をご確認ください。",
+        "編入学者の既修得単位認定の手続きについて",
+        "専門教育科目については申請に基づき審査のうえ、20単位を上限として本学部において取得したものとみなします。",
+        "専門教育科目の単位認定の申請は4月の編入学後となりますが、希望者は3月上旬に送付する編入学手続きの資料を参照し申請手続きの準備を行ってください。",
+        "なお、本学部に編入学を許可された方は、全学教育の授業科目を履修して単位を修得したものとみなします。",
+        "お問い合わせ",
+        "東北大学工学部教務課入学試験係",
+        "〒980-8579 仙台市青葉区荒巻字青葉6-6-04",
+        "TEL:022-795-3188 FAX:022-795-5824",
+        "メールアドレス:eng-nyus◎grp.tohoku.ac.jp(◎を@に置き換えてください)"
+      ],
+      "url": "https://www.eng.tohoku.ac.jp/admission/ugrad/adm-hen.html"
+    },
+    "tsukuba": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R9_hennyu_20260417_08_sec.pdf": {
+          "dates": [
+            {
+              "end": "2026-06-05",
+              "kind": "apply",
+              "page": 10,
+              "start": "2026-06-01",
+              "text": "出願期間 令和8年6月1日(月)~5日(金)"
+            },
+            {
+              "end": "2026-07-12",
+              "kind": "exam",
+              "page": 2,
+              "start": "2026-07-11",
+              "text": "試験日 令和8年7月11日(土)~12日(日)"
+            },
+            {
+              "end": "2026-07-23",
+              "kind": "result",
+              "page": 2,
+              "start": "2026-07-23",
+              "text": "合格者発表 令和8年7月23日(木)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 6,
+              "text": "3出願資格次のいずれかに該当し,令和6年6月以降にTOEIC又はTOEFLを受験している者とします。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 7,
+              "text": "4以下のいずれかの英語資格試験のスコア票・TOEIC ・TOEFL iBT・TOEFL iBT  Home Edition全員以下のいずれかの英語資格試験のスコア票(原本)を提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 19,
+              "text": "4英語資格試験のスコア票の写しTOEFL iBT,  TOEIC,IELTSのいずれかを受験している者TOEFL iBT,TOEIC,IELTSのいずれかを受験している者はそのスコア票の写し(顔写真付き)を提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 16,
+              "text": "書類等提出対象者摘要7検定料全員(国費外国人留学生を除く。",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "8検定料全員(国費外国人留学生を除く。",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "国費外国人留学生出願時において,国費外国人留学生(日本政府)である場合には,検定料を払い込む必要はありません。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": null,
+          "year": 2027
+        }
+      },
+      "hash": "2f2d96d7b3ea9762295d46b9ed34a8a837a20ff88eabc5b456ffe6ca3cce7dc3",
+      "last_changed": null,
+      "name": "筑波大学 理工学群 工学システム学類 (University of Tsukuba)",
+      "pdf_versions": {},
+      "pdfs": {
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R9_hennyu_20260417_08_sec.pdf": "令和9年度 学群編入学学生募集要項(2026.4.13公表)",
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R9_hennyu_youshiki_igaku_sec.pdf": "出願書類所定様式(医学群医学類)",
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/04/R9_hennyu_youshiki_tisiki_sec.pdf": "出願書類所定様式(情報学群知識情報・図書館学類)",
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/05/R9_hennyu_yoshiki_others0507_sec.pdf": "出願書類所定様式(情報学群知識情報・図書館学類及び医学群医学類、看護学類、医療科学類を除く全学類)",
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/09/R9_hennyu-syakai_sec.pdf": "令和9年度 学群編入学学生募集要項(社会・国際学群 社会学類)(2026.9.1公表)",
+        "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/09/R9_hennyu-syakai_youshiki_sec.pdf": "出願書類所定様式(社会・国際学群 社会学類)"
+      },
+      "text": [
+        "学群編入学試験",
+        "概要",
+        "2年次または3年次への編入学試験です。実施学群等の詳細は募集要項で必ず確認してください。",
+        "学生募集要項",
+        "令和9年度 学群編入学学生募集要項(2026.4.13公表)",
+        "出願書類所定様式(情報学群知識情報・図書館学類及び医学群医学類、看護学類、医療科学類を除く全学類)",
+        "出願書類所定様式(情報学群知識情報・図書館学類)",
+        "出願書類所定様式(医学群医学類)",
+        "履修科目リスト(該当者のみ提出)",
+        "令和9年度 学群編入学学生募集要項(社会・国際学群 社会学類)(2026.9.1公表)",
+        "出願書類所定様式(社会・国際学群 社会学類)",
+        "履修科目リスト(該当者のみ提出)",
+        "日程",
+        "入試名称 | web出願登録期間 | web出願登録後の郵送受付期間 | 試験日程 | 合格発表",
+        "学群編入学試験 4月入学 | web出願は使用していません | 令和8年6月1日(月)~5日(金) | 令和8年7月11日(土)~12日(日) | 令和8年7月23日(木)",
+        "学群編入学試験(社会・国際学群 社会学類) 4月入学 | web出願は使用していません | 令和8年11月2日(月)~9日(月) | 令和8年11月26日(木)~27日(金) | 令和8年12月10日(木)"
+      ],
+      "url": "https://ac.tsukuba.ac.jp/apply/application-guidelines/"
+    },
+    "tuat-eng": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2028_t_hen_youkou.pdf": {
+          "dates": [
+            {
+              "end": "2027-05-13",
+              "kind": "apply",
+              "page": 9,
+              "start": "2027-05-10",
+              "text": "出願期間 2027年5月10日(月)~5月13日(木)"
+            },
+            {
+              "end": "2027-06-18",
+              "kind": "apply",
+              "page": 14,
+              "start": "2027-06-14",
+              "text": "出願期間 2027年6月14日(月)~6月18日(金)"
+            },
+            {
+              "end": "2027-06-07",
+              "kind": "exam",
+              "page": 9,
+              "start": "2027-06-07",
+              "text": "面接試験 6月7日(月)午前9時"
+            },
+            {
+              "end": "2027-06-30",
+              "kind": "exam",
+              "page": 15,
+              "start": "2027-06-30",
+              "text": "面接試験 2027年6月30日(水)"
+            },
+            {
+              "end": "2027-07-01",
+              "kind": "exam",
+              "page": 15,
+              "start": "2027-07-01",
+              "text": "面接試験 2027年7月1日(木)"
+            },
+            {
+              "end": "2027-07-12",
+              "kind": "result",
+              "page": 10,
+              "start": "2027-07-12",
+              "text": "合格者発表 2027年7月12日(月)14:00"
+            }
+          ],
+          "notes": [
+            {
+              "page": 8,
+              "text": "【注】出願時点で,奨学金支給期間の延長申請を予定している,文部科学省国費外国人留学生は,延長が許可されましたら,入学試験係(tel : 042-388-7014)までご連絡ください。",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "【注】外国人留学生の志願者は,志願票の右下欄に記載されている,私費・国費留学の別と国費奨学金支給期間延長申請予定の有無について",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "【注】文部科学省国費外国人留学生の志願者は,調査書に記載されている,国費奨学金支給期間延長申請予定の有無について",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Thu, 10 Dec 2026 06:02:04 GMT",
+          "year": 2028
+        }
+      },
+      "hash": "a6bf142675aebf5956d386a9d3ac010affe07a24b644e7154cdf18f033cbde23",
+      "last_changed": null,
+      "name": "東京農工大学 工学部 (TUAT, Engineering)",
+      "pdf_versions": {
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2027_a_hen_youkou.pdf": "Thu, 10 Dec 2026 06:02:03 GMT",
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2028_t_hen_youkou.pdf": "Thu, 10 Dec 2026 06:02:04 GMT"
+      },
+      "pdfs": {
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2027_a_hen_youkou.pdf": "令和9年度募集要項(PDF:932KB)",
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2028_t_hen_youkou.pdf": "2028年度募集要項(PDF:3.4MB)"
+      },
+      "text": [
+        "選抜の種類と募集要項(募集人員・日程等)",
+        "選抜の種類と要項についての情報がご覧いただけます。",
+        "なお、こちらの学生募集要項のPDFは、参考として公開しているものです。",
+        "本学の受験を希望する方は、必ず希望する「学生募集要項」を入手のうえ、出願手続を行ってください。",
+        "掲載されているPDFを使って出願することはできません。",
+        "入手方法についてはこちら をご覧ください。(別ウインドウで開きます。)",
+        "第3年次編入学",
+        "実施学部 | 選抜の区分 | 募集要項等 (リンク先は全て別ウインドウで開きます)",
+        "農学部 (共同獣医学科を除く全学科) | ・学力検査選抜 | NEW 令和9年度募集要項(PDF:932KB) 過去入試問題等 3年分",
+        "工学部 | ・推薦入試 ・学力検査入試 ・社会人特別入試 | NEW 2028年度募集要項(PDF:3.4MB) 過去入試問題等 3年分(英語除く)"
+      ],
+      "url": "https://www.tuat.ac.jp/admission/nyushi_hennyu/youkou/"
+    },
+    "tut": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_2026.pdf": {
+          "dates": [
+            {
+              "end": "2026-05-07",
+              "kind": "apply",
+              "page": 13,
+              "start": "2026-04-13",
+              "text": "出願登録期間 令和8年4月13日(月)9時00分~令和8年5月7日(木)"
+            },
+            {
+              "end": "2026-05-08",
+              "kind": "apply",
+              "page": 13,
+              "start": "2026-04-20",
+              "text": "願書受付期間 令和8年4月20日(月)~令和8年5月8日(金)"
+            },
+            {
+              "end": "2026-06-27",
+              "kind": "exam",
+              "page": 9,
+              "start": "2026-06-27",
+              "text": "検査の日時 6月27日(土)"
+            },
+            {
+              "end": "2026-06-08",
+              "kind": "result",
+              "page": 7,
+              "start": "2026-06-08",
+              "text": "合格者の発表 令和8年6月8日(月)11時"
+            },
+            {
+              "end": "2026-07-17",
+              "kind": "result",
+              "page": 9,
+              "start": "2026-07-17",
+              "text": "合格者の発表 令和8年7月17日(金)11時"
+            }
+          ],
+          "notes": [
+            {
+              "page": 14,
+              "text": "*2出身学校において,日本政府(文部科学省)国費留学生として奨学金を受給している者についても,検定料は必要です。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Thu, 19 Feb 2026 06:56:09 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "309d231b606852229ccef25379d827d21d5df2466e437443bb6dcfef67b44985",
+      "last_changed": null,
+      "name": "豊橋技術科学大学 工学部 (Toyohashi University of Technology)",
+      "pdf_versions": {
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_ren_2026.pdf": "Thu, 19 Feb 2026 08:55:36 GMT",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sha_2026.pdf": "Mon, 30 Mar 2026 02:37:49 GMT",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sui_2026.pdf": "Mon, 30 Mar 2026 01:52:18 GMT",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_tyousasyo_2026.pdf": "Mon, 30 Mar 2026 02:21:28 GMT",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_2026.pdf": "Thu, 19 Feb 2026 06:56:09 GMT",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_ren_2026.pdf": "Thu, 19 Feb 2026 08:53:25 GMT"
+      },
+      "pdfs": {
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_ren_2026.pdf": "様式PDF",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sha_2026.pdf": "様式(社会人)PDF",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sui_2026.pdf": "様式(推薦)PDF",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_tyousasyo_2026.pdf": "様式(学力)PDF",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_2026.pdf": "学生募集要項【募集終了】 (yoko_b3_2026.pdf)",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_ren_2026.pdf": "学生募集要項【募集終了】 (yoko_b3_ren_2026.pdf)"
+      },
+      "text": [
+        "令和8年度実施分 学生募集要項",
+        "第3年次学生募集要項",
+        "区分 | 募集要項 | 様式 *様式を改変しないこと",
+        "推薦入試 | 学生募集要項【募集終了】 | 様式(推薦)PDF 様式(推薦)WORD *記述票の志望理由欄について所定の枠内に収まらない場合は、適宜、フォントサイズや行間を調整してください。",
+        "学力入試 | 様式(学力)PDF 様式(学力)WORD",
+        "外国人留学生入試 | 様式(外国人留学生)PDF 様式(外国人留学生)WORD",
+        "社会人入試 | 様式(社会人)PDF 様式(社会人)WORD",
+        "先端融合テクノロジー連携教育プログラム",
+        "区分 | 募集要項 | 様式 *様式を改変しないこと",
+        "先端融合テクノロジー連携教育プログラム | 学生募集要項【募集終了】 | 様式PDF 様式WORD"
+      ],
+      "url": "https://www.tut.ac.jp/exam/entrance/collect.html"
+    },
+    "tut-news": {
+      "extraction": "selector",
+      "guidelines": {},
+      "hash": "106a3ff292179e09e9d5bb2b1ca2563570543de221d37af5ffeb370813e31abf",
+      "last_changed": null,
+      "name": "豊橋技術科学大学 最新の入試情報 (Toyohashi University of Technology, news)",
+      "pdf_versions": {},
+      "pdfs": {
+        "https://www.tut.ac.jp/exam/entrance/docs/R09saihen_yokoku.pdf": "【重要】組織再編に伴う入学者選抜の変更等について(予告)"
+      },
+      "text": [
+        "最新の入試情報",
+        "募集要項",
+        "入試に関する情報",
+        "【重要】組織再編に伴う入学者選抜の変更等について(予告)"
+      ],
+      "url": "https://www.tut.ac.jp/exam/entrance/news.html"
+    },
+    "uec": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": {
+          "dates": [
+            {
+              "end": "2025-05-20",
+              "kind": "apply",
+              "page": 1,
+              "start": "2025-05-16",
+              "text": "出願期間 2025年5月16日(金)~5月20日(火)"
+            },
+            {
+              "end": "2025-06-11",
+              "kind": "apply",
+              "page": 1,
+              "start": "2025-06-09",
+              "text": "出願期間 2025年6月9日(月)~6月11日(水)"
+            },
+            {
+              "end": "2025-06-02",
+              "kind": "exam",
+              "page": 1,
+              "start": "2025-06-02",
+              "text": "面接試験 6月2日(月)"
+            },
+            {
+              "end": "2025-06-19",
+              "kind": "exam",
+              "page": 1,
+              "start": "2025-06-19",
+              "text": "学力試験 6月19日(木)"
+            },
+            {
+              "end": "2025-06-06",
+              "kind": "result",
+              "page": 1,
+              "start": "2025-06-06",
+              "text": "合格発表 6月6日(金)"
+            },
+            {
+              "end": "2025-07-04",
+              "kind": "result",
+              "page": 1,
+              "start": "2025-07-04",
+              "text": "合格発表 7月4日(金)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 8,
+              "text": "※日本政府(文部科学省)国費外国人留学生は入学検定料の支払は不要ですが,国費外国人留学生であることを証明する書類を提出してください。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Thu, 01 May 2025 06:11:20 GMT",
+          "year": 2026
+        },
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": {
+          "dates": [
+            {
+              "end": "2026-05-19",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-05-15",
+              "text": "出願期間 2026年5月15日(金)~5月19日(火)"
+            },
+            {
+              "end": "2026-06-17",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-06-15",
+              "text": "出願期間 2026年6月15日(月)~6月17日(水)"
+            },
+            {
+              "end": "2026-06-01",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-06-01",
+              "text": "面接試験 6月1日(月)"
+            },
+            {
+              "end": "2026-06-25",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-06-25",
+              "text": "学力試験 6月25日(木)"
+            },
+            {
+              "end": "2026-06-05",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-06-05",
+              "text": "合格発表 6月5日(金)"
+            },
+            {
+              "end": "2026-07-10",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-07-10",
+              "text": "合格発表 7月10日(金)"
+            }
+          ],
+          "notes": [
+            {
+              "page": 8,
+              "text": "※日本政府(文部科学省)国費外国人留学生は貼付不要ですが,「検定料不徴収の者」のチェックボックスに✓をつけてください。",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "※日本政府(文部科学省)国費外国人留学生は入学検定料の支払は不要ですが,国費外国人留学生であることを証明する書類を提出してください。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Fri, 01 May 2026 06:00:22 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "077fdb8e9a2e8744a6add2af0468ced16778b4f6e23a7a63a6939ac77355beb5",
+      "last_changed": null,
+      "name": "電気通信大学 情報理工学域 (UEC)",
+      "pdf_versions": {
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/01_shigan.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/02_juken.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/03_shashin.pdf": "Thu, 25 Dec 2025 02:53:45 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/04_kentei.pdf": "Thu, 25 Dec 2025 02:53:43 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/05_shibou.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/06_name.pdf": "Thu, 25 Dec 2025 02:53:45 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/07_envelop.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/08_label.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026_suisen.pdf": "Tue, 26 Aug 2025 01:04:30 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ippan.pdf": "Mon, 10 Nov 2025 04:14:28 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ketsuin_hojyu.pdf": "Thu, 25 Dec 2025 02:53:43 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026senbatsu.pdf": "Wed, 16 Jul 2025 08:03:11 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigai.pdf": "Thu, 20 Nov 2025 04:21:02 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigaiteisei.pdf": "Thu, 20 Nov 2025 04:21:03 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026sougou.pdf": "Fri, 03 Oct 2025 03:49:17 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf": "Mon, 09 Nov 2026 02:39:07 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027pr.pdf": "Wed, 15 Jul 2026 00:58:21 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027senbatsu.pdf": "Wed, 15 Jul 2026 00:58:22 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027shihigai.pdf": "Mon, 09 Nov 2026 02:39:07 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf": "Wed, 15 Jul 2026 00:58:23 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf": "Mon, 24 Aug 2026 00:58:40 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/pr.pdf": "Wed, 16 Jul 2025 08:03:19 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/admission/special-transfer/pdf/2027yakan.pdf": "Mon, 24 Aug 2026 01:03:40 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026_yakan.pdf": "Tue, 26 Aug 2025 01:05:22 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": "Thu, 01 May 2025 06:11:20 GMT",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": "Fri, 01 May 2026 06:00:22 GMT"
+      },
+      "pdfs": {
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/01_shigan.pdf": "PDF形式 (01_shigan.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/02_juken.pdf": "PDF形式 (02_juken.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/03_shashin.pdf": "PDF形式 (03_shashin.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/04_kentei.pdf": "PDF形式 (04_kentei.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/05_shibou.pdf": "PDF形式 (05_shibou.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/06_name.pdf": "PDF形式 (06_name.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/07_envelop.pdf": "PDF形式 (07_envelop.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/08_label.pdf": "PDF形式 (08_label.pdf)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026_suisen.pdf": "2026年度 学校推薦型選抜募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ippan.pdf": "2026年度 一般選抜学生募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ketsuin_hojyu.pdf": "2026年度 総合型選抜欠員補充第2次募集 学生募集要項(夜間主コース)",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026senbatsu.pdf": "2026年度 入学者選抜要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigai.pdf": "2026年度 私費外国人留学生選抜募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigaiteisei.pdf": "2026年度 私費外国人留学生選抜募集要項の訂正について",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026sougou.pdf": "2026年度 総合型選抜募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf": "2027年度 一般選抜学生募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027pr.pdf": "2027年度 総合型選抜学生募集要項 I類(情報系)およびII類(融合系)の自己PR動画の提出方法について",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027senbatsu.pdf": "2027年度 入学者選抜要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027shihigai.pdf": "2027年度 私費外国人留学生選抜募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf": "2027年度 総合型選抜学生募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf": "2027年度 学校推薦型選抜学生募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/pr.pdf": "2026年度 総合型選抜募集要項 I類(情報系)およびII類(融合系)の自己PR動画の提出方法について",
+        "https://www.uec.ac.jp/education/undergraduate/admission/special-transfer/pdf/2027yakan.pdf": "2027年度 総合型選抜・特別編入学 学生募集要項(夜間主コース)",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026_yakan.pdf": "2026年度 総合型選抜・特別編入学 学生募集要項(夜間主コース)",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": "2026年度 特別編入学学生募集要項",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": "2027年度 特別編入学学生募集要項"
+      },
+      "text": [
+        "選抜の種類と募集要項",
+        "選抜期日・選抜方法・出願手続・出願書類等を含めた学生募集要項や、大学案内・パンフレット等の配布時期・状況は次のとおりです。",
+        "2027年度(2027年4月入学)募集要項等",
+        "資料名称 | 公開日/公開予定日 | 備考",
+        "2027年度 入学者選抜要項 | 2026年 7月中旬 | データ配布のみ",
+        "2027年度 特別編入学学生募集要項 | 2026年 5月上旬 | 出願には冊子を入手すること",
+        "2027年度 総合型選抜学生募集要項 I類(情報系)およびII類(融合系)の自己PR動画の提出方法について | 2026年 7月中旬 | 出願には冊子を入手すること",
+        "2027年度 学校推薦型選抜学生募集要項 | 2026年 8月下旬 | 出願には冊子を入手すること",
+        "2027年度 総合型選抜・特別編入学 学生募集要項(夜間主コース) | 2026年 8月下旬 | 出願には冊子を入手すること",
+        "2027年度 一般選抜学生募集要項 | 2026年 11月上旬 | データ配布のみ インターネット出願",
+        "2027年度 私費外国人留学生選抜募集要項 | 2026年 11月上旬 | 出願には冊子を入手すること",
+        "大学案内 | 2026年 7月中旬 |",
+        "(参考)2026年度(2026年4月入学)募集要項等",
+        "資料名称 | 公開日/公開予定日 | 備考",
+        "2026年度 入学者選抜要項 | 2025年7月 | データ配布のみ",
+        "2026年度 特別編入学学生募集要項 | 2025年5月 | 出願には冊子を入手すること",
+        "2026年度 総合型選抜募集要項 I類(情報系)およびII類(融合系)の自己PR動画の提出方法について | 2025年7月 | 出願には冊子を入手すること",
+        "2026年度 学校推薦型選抜募集要項 | 2025年8月下旬 | 出願には冊子を入手すること",
+        "2026年度 総合型選抜・特別編入学 学生募集要項(夜間主コース) | 2025年8月下旬 | 出願には冊子を入手すること",
+        "2026年度 一般選抜学生募集要項 | 2025年11月上旬 | データ配布のみ インターネット出願",
+        "2026年度 私費外国人留学生選抜募集要項 2026年度 私費外国人留学生選抜募集要項の訂正について | 2025年11月上旬 | 出願には冊子を入手すること",
+        "2026年度 総合型選抜欠員補充第2次募集 学生募集要項(夜間主コース) | 2025年12月下旬 | データ配布のみ 出願書類(夜間主コース 2026年度 総合型選抜欠員補充第2次募集用)",
+        "大学案内 | 2025年7月中旬 |",
+        "入学者選抜に関する資料",
+        "2025年度入学者選抜におけるCBTシステムの活用について",
+        "「情報」試作問題とCBT解説",
+        "学域・大学院入試におけるTOEIC、TOEFLおよびIELTS(博士後期課程のみ)のスコアシートについて",
+        "出願書類(夜間主コース 2026年度 総合型選抜欠員補充第2次募集用)",
+        "書類名 | ファイル形式",
+        "入学志願票 | PDF形式 | Word形式",
+        "受験票 | PDF形式 | Word形式",
+        "写真票 | PDF形式 | Word形式",
+        "検定料支払(払込)証明書添付用紙 | PDF形式 | Word形式",
+        "志望理由書 | PDF形式 | Word形式",
+        "受験票等送付用封筒 | PDF形式 | Word形式",
+        "あて名票 | PDF形式 | Word形式",
+        "大学あて先ラベル | PDF形式 | Word形式"
+      ],
+      "url": "https://www.uec.ac.jp/education/undergraduate/admission/senbatsu_type.html"
+    },
+    "ynu": {
+      "extraction": "selector",
+      "guidelines": {
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_rikou_hennyu.pdf": {
+          "dates": [
+            {
+              "end": "2025-05-15",
+              "kind": "apply",
+              "page": 3,
+              "start": "2025-05-09",
+              "text": "出願書類受付期間 令和7年(2025年)5月9日(金)~5月15日(木)"
+            },
+            {
+              "end": "2025-07-05",
+              "kind": "exam",
+              "page": 3,
+              "start": "2025-07-05",
+              "text": "選抜期日 令和7年(2025年)7月5日(土)"
+            },
+            {
+              "end": "2025-07-23",
+              "kind": "result",
+              "page": 3,
+              "start": "2025-07-23",
+              "text": "合格発表 令和7年(2025年)7月23日(水)12時"
+            }
+          ],
+          "notes": [
+            {
+              "page": 7,
+              "text": "6  TOEFL iBT又はTOEIC L&Rの成績証明書の原本次のア・イのいずれかを提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 8,
+              "text": "イTOEIC L&Rの成績証明書を提出する場合",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 8,
+              "text": "○令和5年(2023年)7月以降に日本で実施されたTOEIC L&Rの受験結果「QRコード付きデジタル公式認定証」を提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 22,
+              "text": "※1.日本国政府国費外国人留学生については、検定料は不要ですので提出する必要はありません。",
+              "topic": "国費"
+            },
+            {
+              "page": 8,
+              "text": "※該当者のみ提出日本国政府国費外国人留学生のみ、高等専門学校からの支給期間を含む国費外国人留学生証明書を出身学校所定の用紙により提出してください。",
+              "topic": "国費"
+            },
+            {
+              "page": 9,
+              "text": "(2)日本国政府国費外国人留学生の入学検定料について日本国政府国費外国人留学生については、入学検定料は不要です。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Tue, 31 Mar 2026 08:11:25 GMT",
+          "year": 2026
+        },
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": {
+          "dates": [
+            {
+              "end": "2026-05-14",
+              "kind": "apply",
+              "page": 3,
+              "start": "2026-05-08",
+              "text": "出願書類受付期間 令和8年(2026年)5月8日(金)~5月14日(木)"
+            },
+            {
+              "end": "2026-07-04",
+              "kind": "exam",
+              "page": 3,
+              "start": "2026-07-04",
+              "text": "選抜期日 令和8年(2026年)7月4日(土)"
+            },
+            {
+              "end": "2026-07-22",
+              "kind": "result",
+              "page": 3,
+              "start": "2026-07-22",
+              "text": "合格発表 令和8年(2026年)7月22日(水)12時"
+            }
+          ],
+          "notes": [
+            {
+              "page": 8,
+              "text": "6 TOEFL iBT又はTOEIC L&Rの成績証明書の原本次のア・イのいずれかを提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 9,
+              "text": "イTOEIC L&Rの成績証明書を提出する場合",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 9,
+              "text": "○令和6年(2024年)7月以降に日本で実施されたTOEIC L&Rの受験結果「QRコード付きデジタル公式認定証」を提出してください。",
+              "topic": "TOEIC"
+            },
+            {
+              "page": 24,
+              "text": "※1.日本国政府国費外国人留学生については、検定料は不要ですので提出する必要はありません。",
+              "topic": "国費"
+            },
+            {
+              "page": 9,
+              "text": "※該当者のみ提出日本国政府国費外国人留学生のみ、高等専門学校からの支給期間を含む国費外国人留学生証明書を出身学校所定の用紙により提出してください。",
+              "topic": "国費"
+            },
+            {
+              "page": 10,
+              "text": "(2)日本国政府国費外国人留学生の入学検定料について日本国政府国費外国人留学生については、入学検定料は不要です。",
+              "topic": "国費"
+            }
+          ],
+          "reader": 5,
+          "version": "Fri, 03 Apr 2026 06:57:49 GMT",
+          "year": 2027
+        }
+      },
+      "hash": "d2724c98b69f5fbba02eddca97c9b991d4afce747d70f8b79cfe031afd3740cc",
+      "last_changed": null,
+      "name": "横浜国立大学 理工学部 (Yokohama National University, Engineering Science)",
+      "pdf_versions": {
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_keizai_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_rikou_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_toshi_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_hennyu.pdf": "Mon, 24 Aug 2026 02:29:01 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": "Fri, 03 Apr 2026 06:57:49 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_hennyu.pdf": "Fri, 03 Apr 2026 06:55:00 GMT",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2028yokoku.pdf": "Mon, 30 Nov 2026 23:31:16 GMT"
+      },
+      "pdfs": {
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_keizai_hennyu.pdf": "編入学試験 経済学部 学生募集は終了 (2026_keizai_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_rikou_hennyu.pdf": "理工学部 学生募集は終了 (2026_rikou_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_toshi_hennyu.pdf": "都市科学部 学生募集は終了 (2026_toshi_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_hennyu.pdf": "編入学試験 経済学部 学生募集は終了 (2027_keizai_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": "理工学部 学生募集は終了 (2027_rikou_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_hennyu.pdf": "都市科学部 学生募集は終了 (2027_toshi_hennyu.pdf)",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2028yokoku.pdf": "2028年度横浜国立大学入学者選抜の変更について【2026年12月1日更新】"
+      },
+      "text": [
+        "2028年度入学者選抜の変更(予告)",
+        "2028年度横浜国立大学入学者選抜の変更について【2026年12月1日更新】",
+        "2027年度入学者選抜要項",
+        "2027年度募集要項",
+        "編入学試験 | 経済学部 | 学生募集は終了",
+        "理工学部 | 学生募集は終了",
+        "都市科学部 | 学生募集は終了",
+        "(参考)2026年度入学者選抜要項",
+        "(参考)2026年度募集要項",
+        "編入学試験 | 経済学部 | 学生募集は終了",
+        "理工学部 | 学生募集は終了",
+        "都市科学部 | 学生募集は終了"
+      ],
+      "url": "https://www.ynu.ac.jp/exam/faculty/essential/"
+    }
+  },
+  "version": 1
+}
