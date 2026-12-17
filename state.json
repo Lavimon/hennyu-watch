@@ -1,5 +1,21 @@
 {
+  "emailed_until": "2026-12-17T22:21:21+09:00",
   "history": [
+    {
+      "diff": [],
+      "diff_omitted": 0,
+      "keywords": [],
+      "layout_changed": false,
+      "name": "熊本大学 工学部 (Kumamoto University)",
+      "new_pdfs": {},
+      "read": {},
+      "removed_pdfs": {},
+      "replaced_pdfs": {
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)"
+      },
+      "target": "kumamoto-eng",
+      "time": "2026-12-17T22:21:21+09:00"
+    },
     {
       "diff": [],
       "diff_omitted": 0,
@@ -51,13 +67,6 @@
               "page": 4,
               "start": "2026-06-23",
               "text": "合格発表 令和8年6月23日(火)"
-            },
-            {
-              "end": "2026-06-25",
-              "kind": "result",
-              "page": 12,
-              "start": "2026-06-25",
-              "text": "合格者発表 6月25日(木)17時"
             }
           ],
           "notes": [
@@ -87,7 +96,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Thu, 22 Jan 2026 05:51:43 GMT",
           "year": 2027
         }
@@ -164,7 +173,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Thu, 22 Jan 2026 06:18:52 GMT",
           "year": 2027
         }
@@ -248,7 +257,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Wed, 02 Sep 2026 01:54:25 GMT",
           "year": 2027
         },
@@ -301,7 +310,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Wed, 02 Sep 2026 23:40:40 GMT",
           "year": 2027
         }
@@ -475,7 +484,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Mon, 20 Apr 2026 06:25:50 GMT",
           "year": 2027
         }
@@ -645,18 +654,18 @@
               "topic": "TOEIC"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Tue, 31 Mar 2026 08:53:21 GMT",
           "year": 2027
         }
       },
       "hash": "2c840a2a53a5346ccf3629fca5540b3564df52c19a92bf0b4badc3b3f3b9aa0b",
-      "last_changed": "2026-12-17T21:11:34+09:00",
+      "last_changed": "2026-12-17T22:21:21+09:00",
       "name": "熊本大学 工学部 (Kumamoto University)",
       "pdf_versions": {
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 08:55:09 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "Tue, 31 Mar 2026 08:54:49 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 08:54:49 GMT",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 02:16:07 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 08:54:11 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "Tue, 31 Mar 2026 08:54:11 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 08:53:21 GMT",
@@ -688,18 +697,11 @@
         "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_jo.pdf": {
           "dates": [
             {
-              "end": "2026-05-07",
+              "end": "2026-09-11",
               "kind": "apply",
-              "page": 33,
-              "start": "2026-05-07",
-              "text": "出願期間 令和8年5月7日(木)9時"
-            },
-            {
-              "end": "2026-05-19",
-              "kind": "apply",
-              "page": 32,
-              "start": "2026-05-19",
-              "text": "出願期間 5月19日(火)17時"
+              "page": 39,
+              "start": "2026-09-01",
+              "text": "令和8年9月1日(火)から令和8年9月11日(金) 必着"
             },
             {
               "end": "2026-06-20",
@@ -714,13 +716,6 @@
               "page": 6,
               "start": "2026-06-21",
               "text": "試験日 6月21日(日)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-07",
-              "text": "合格発表 令和8年5月7日(木)9時"
             },
             {
               "end": "2026-07-02",
@@ -752,25 +747,18 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Fri, 03 Apr 2026 07:01:47 GMT",
           "year": 2027
         },
         "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_koh.pdf": {
           "dates": [
             {
-              "end": "2026-05-07",
+              "end": "2026-09-11",
               "kind": "apply",
-              "page": 23,
-              "start": "2026-05-07",
-              "text": "出願期間 令和8年5月7日(木)9時"
-            },
-            {
-              "end": "2026-05-19",
-              "kind": "apply",
-              "page": 22,
-              "start": "2026-05-19",
-              "text": "出願期間 5月19日(火)17時"
+              "page": 29,
+              "start": "2026-09-01",
+              "text": "令和8年9月1日(火)から令和8年9月11日(金) 必着"
             },
             {
               "end": "2026-06-20",
@@ -788,20 +776,6 @@
             },
             {
               "end": "2026-07-02",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-02",
-              "text": "試験日 令和8年7月2日(木)10時"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-07",
-              "text": "合格発表 令和8年5月7日(木)9時"
-            },
-            {
-              "end": "2026-07-02",
               "kind": "result",
               "page": 27,
               "start": "2026-07-02",
@@ -815,7 +789,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Fri, 03 Apr 2026 06:55:45 GMT",
           "year": 2027
         }
@@ -1016,7 +990,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Wed, 11 Mar 2026 04:57:03 GMT",
           "year": 2027
         }
@@ -1166,7 +1140,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Mon, 16 Mar 2026 07:28:41 GMT",
           "year": 2027
         }
@@ -1360,7 +1334,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": null,
           "year": 2027
         }
@@ -1511,7 +1485,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Fri, 22 May 2026 07:00:45 GMT",
           "year": 2027
         }
@@ -1685,9 +1659,16 @@
             {
               "end": "2026-06-05",
               "kind": "apply",
-              "page": 10,
+              "page": 2,
               "start": "2026-06-01",
-              "text": "出願期間 令和8年6月1日(月)~5日(金)"
+              "text": "令和8年6月1日(月)~5日(金) 必着"
+            },
+            {
+              "end": "2026-07-30",
+              "kind": "apply",
+              "page": 25,
+              "start": "2026-07-24",
+              "text": "令和8年7月24日(金)~30日(木) 必着"
             },
             {
               "end": "2026-07-12",
@@ -1736,7 +1717,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": null,
           "year": 2027
         }
@@ -1838,7 +1819,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Thu, 10 Dec 2026 06:02:04 GMT",
           "year": 2028
         }
@@ -1916,7 +1897,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Thu, 19 Feb 2026 06:56:09 GMT",
           "year": 2027
         }
@@ -2027,7 +2008,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Thu, 01 May 2025 06:11:20 GMT",
           "year": 2026
         },
@@ -2088,7 +2069,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Fri, 01 May 2026 06:00:22 GMT",
           "year": 2027
         }
@@ -2252,7 +2233,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Tue, 31 Mar 2026 08:11:25 GMT",
           "year": 2026
         },
@@ -2312,7 +2293,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 6,
+          "reader": 7,
           "version": "Fri, 03 Apr 2026 06:57:49 GMT",
           "year": 2027
         }
