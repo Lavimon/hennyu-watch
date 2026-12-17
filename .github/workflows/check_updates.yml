@@ -5,6 +5,11 @@ on:
     # GitHub cron is UTC: this is 09:00, 15:00, 21:00 and 03:00 in Japan.
     - cron: "0 */6 * * *"
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: Send a test email to the owner
+        type: boolean
+        default: false
 
 permissions:
   contents: write # commit state.json
@@ -35,11 +40,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # Emails the subscribers about changes, if the NOTIFY_KEY secret exists.
       - name: Check pages
+        env:
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
         run: python monitor.py
 
-      # The steps below also run when every page failed (exit code 1), so the
-      # published page can say so.
+      # The steps below also run when every page or the email failed, so the
+      # published page is still updated.
       - name: Commit state.json if it changed
         if: ${{ !cancelled() }}
         env:
@@ -82,3 +90,9 @@ jobs:
         id: deploy
         if: ${{ !cancelled() && hashFiles('_site/index.html') != '' }}
         uses: actions/deploy-pages@v5
+
+      - name: Send a test email
+        if: ${{ !cancelled() && inputs.test_email }}
+        env:
+          NOTIFY_KEY: ${{ secrets.NOTIFY_KEY }}
+        run: python monitor.py --test-email

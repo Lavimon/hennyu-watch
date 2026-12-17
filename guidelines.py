@@ -27,8 +27,12 @@ def spaced(words: str) -> str:
     return re.sub(r"(?<=[^\x00-\x7f])(?=[^\x00-\x7f])", r"\\s*", words)
 
 
+# "合格発表を確認する" is a step in a list, not a label.
 ANY_LABEL = re.compile(
-    "|".join(f"(?P<{kind}>{spaced(words)})" for kind, words in [*LABELS.items(), ("other", OTHER)])
+    "|".join(
+        f"(?P<{kind}>{spaced(words)})(?!程?を)"
+        for kind, words in [*LABELS.items(), ("other", OTHER)]
+    )
 )
 
 WEEKDAY = r"(?:\((?:[月火水木金土日](?:曜日?)?)(?:[・,、]?祝日?)?\))?"
@@ -142,8 +146,9 @@ def find_dates(pages: list[str], intake: int) -> list[dict]:
                 if match.start() - position > reach:
                     break  # too far away to belong to the label
                 position = match.end()
-                if re.match(r"\s*(?:以降|以前|現在)", window[match.end() :]):
-                    continue  # "July 2024 or later" is a rule, not an event
+                # "July 2024 or later" and "shown until 25 June" are not events.
+                if re.match(r"\s*(?:以降|以前|現在|まで(?:掲載|公開|閲覧))", window[match.end() :]):
+                    continue
                 parsed = parse_range(match, intake, year_hint)
                 if not parsed:
                     continue
@@ -158,6 +163,22 @@ def find_dates(pages: list[str], intake: int) -> list[dict]:
                     "page": number,
                     "text": f"{re.sub(chr(32), '', label.group())} {match.group()}",
                 }
+        # A period that ends with 必着 is for applications, wherever its label went.
+        tight = page.replace("\n", "")
+        for match in DATE_RANGE.finditer(tight):
+            parsed = parse_range(match, intake, None)
+            if not parsed or not re.match(r"(?:まで)?[\[(【〔]?必着", tight[match.end() :]):
+                continue
+            start, end = parsed[0], parsed[1]
+            if start == end or not earliest <= start <= latest or ("apply", start, end) in found:
+                continue
+            found["apply", start, end] = {
+                "kind": "apply",
+                "start": start.isoformat(),
+                "end": end.isoformat(),
+                "page": number,
+                "text": f"{match.group()} 必着",
+            }
     drop_misread(found, pages)
     result = []
     for kind in LABELS:
@@ -168,9 +189,8 @@ def find_dates(pages: list[str], intake: int) -> list[dict]:
 
 def exam_page(pages: list[str], day: date) -> int | None:
     """The page that names this day right after a word such as 面接."""
-    pattern = (
-        rf"(?:面接|筆記|口述|口頭試問|学力検査|試験)[^。]{{0,30}}?(?<!\d){day.month}月{day.day}日"
-    )
+    words = r"(?:面接|筆記|口述|口頭試問|学力検査|試験)(?:(?!出願|発表)[^。]){0,30}?"
+    pattern = rf"{words}(?<!\d){day.month}月{day.day}日"
     for number, page in enumerate(pages, 1):
         if re.search(pattern, page.replace("\n", "")):
             return number
@@ -201,6 +221,17 @@ def drop_misread(found: dict[tuple, dict], pages: list[str]) -> None:
             for _, s, e in exams
         )
         if part_of_longer or (start != end and ("apply", start, end) in found):
+            del found[key]
+    # Results can't come before applications open, and an exam on a results day is the results.
+    opening = min((k[1] for k in found if k[0] == "apply"), default=None)
+    results = [k for k in found if k[0] == "result"]
+    for key in results:
+        if opening and key[1] <= opening and len(results) > 1:
+            del found[key]
+    result_days = {k[1] for k in found if k[0] == "result"}
+    exams = [k for k in found if k[0] == "exam"]
+    for key in exams:
+        if key[1] == key[2] and key[1] in result_days and len(exams) > 1:
             del found[key]
 
 

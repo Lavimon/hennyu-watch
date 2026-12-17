@@ -22,6 +22,7 @@
     "author": { "en": "Ye Yint Tun", "ja": "イェイィトゥン" },
     "intake_keywords": ["令和10年", "2028年", "令和10(2028)"],
     "intake_ignore_patterns": ["令和10年度に?実施"],
+    "subscribe_url": "https://script.google.com/macros/s/AKfycbyhFCH_79YZljuGHyQYwcukZ9eDcoONOEtaAfVTQoCEKW9BfJthFjcaefQ1h5uKAFs5/exec",
     "stale_after_hours": 14,
     "intake_year": 2028
   },

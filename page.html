@@ -130,6 +130,20 @@ a:hover { text-decoration-thickness: 2px; }
 .options input:focus-visible { outline-color: var(--stamp); }
 .options small { font-size: .8125rem; color: var(--muted); }
 
+/* Email sign-up */
+.subscribe { padding: 1.5rem; background: var(--paper); border: 1px solid var(--rule); }
+.subscribe h2 { margin: 0; }
+.subscribe p { margin-top: .5rem; max-width: 42rem; }
+.subscribe form, #link-button { margin-top: 1rem; }
+.subscribe label { display: block; margin-bottom: .3rem; font-weight: 700; }
+.fields { display: flex; flex-wrap: wrap; gap: .6rem; }
+.subscribe input { flex: 1 1 16rem; max-width: 26rem; min-width: 0; min-height: 2.75rem; padding: .4rem .8rem; font: inherit; font-size: 1rem; color: var(--ink); background: var(--ground); border: 1px solid var(--muted); border-radius: 0; appearance: none; }
+.action { min-height: 2.75rem; padding: .4rem 1.3rem; cursor: pointer; font: inherit; font-weight: 700; color: #fff; background: #215443; border: 0; }
+.action:hover { background: #17402f; }
+.action:disabled { opacity: .6; cursor: default; }
+.message { font-weight: 700; }
+.trap { position: absolute; left: -100vw; }
+
 /* Changes */
 section { margin-top: 2.75rem; }
 section > h2 { font-size: 1.4rem; line-height: 1.3; }
@@ -196,6 +210,20 @@ footer { margin: 2.5rem 0 3rem; color: var(--muted); font-size: .875rem; }
   <div class="slips" id="slips"></div>
 </div></header>
 <main class="wrap">
+  <section class="subscribe" id="subscribe" aria-labelledby="subscribe-title" hidden>
+    <h2 id="subscribe-title"></h2>
+    <p id="subscribe-text"></p>
+    <form id="subscribe-form" novalidate>
+      <label for="email" id="email-label"></label>
+      <div class="fields">
+        <input type="email" id="email" name="email" autocomplete="email" maxlength="254" required>
+        <button class="action" id="subscribe-button"></button>
+      </div>
+      <div class="trap" aria-hidden="true"><input name="website" id="website" tabindex="-1" autocomplete="off"></div>
+    </form>
+    <button type="button" class="action" id="link-button" hidden></button>
+    <p class="message" id="subscribe-message" role="status"></p>
+  </section>
   <section>
     <h2 id="changes-title"></h2>
     <p class="lead" id="changes-lead"></p>
@@ -287,6 +315,27 @@ const TEXT = {
     hidden: (n, fresh) => `Hidden: ${plural(n, "change")} at other universities${fresh ? ` (${fresh} new)` : ""}.`,
     older: (n) => `Show ${plural(n, "older change")}`,
     pdfCount: (n) => plural(n, "PDF"),
+    subscribe: {
+      title: "Get an email when something changes",
+      text: "You'll get one email each time a check finds a change. Your address is used only for this, and every email has an unsubscribe link.",
+      label: "Email address",
+      button: "Subscribe",
+      wait: "Sending…",
+      sent: "Check your inbox and open the link in the email to finish. The link works for 6 hours.",
+      invalid: "Enter a full email address, such as name@example.com.",
+      full: "The list is full right now, so new addresses can't be added.",
+      limit: "Too many people signed up today. Try again tomorrow.",
+      error: "That didn't work. Try again in a minute.",
+      confirmTitle: "Finish subscribing",
+      confirmText: "Press the button to get an email when a page changes.",
+      confirmButton: "Confirm subscription",
+      confirmed: "You're subscribed.",
+      expired: "This link has expired. Enter your address again to get a new one.",
+      stopTitle: "Stop the emails?",
+      stopText: "Your address will be deleted from the list.",
+      stopButton: "Unsubscribe",
+      stopped: "You're unsubscribed, and your address was deleted.",
+    },
     error: (message) => message,
   },
   ja: {
@@ -342,6 +391,27 @@ const TEXT = {
     hidden: (n, fresh) => `選択していない大学の更新が${n}件あります${fresh ? `（うち新着${fresh}件）` : ""}。`,
     older: (n) => `以前の更新${n}件を表示`,
     pdfCount: (n) => `${n}件`,
+    subscribe: {
+      title: "変更があったときにメールを受け取る",
+      text: "確認のたびに、変更があれば1通お送りします。アドレスはこの目的にだけ使用します。どのメールからも配信を停止できます。",
+      label: "メールアドレス",
+      button: "登録する",
+      wait: "送信中…",
+      sent: "確認メールをお送りしました。メール内のリンクを開いて、登録を完了してください。リンクの有効期間は6時間です。",
+      invalid: "name@example.com のように、メールアドレスを正しく入力してください。",
+      full: "登録数が上限に達しているため、現在は新しく登録できません。",
+      limit: "本日の登録受付は上限に達しました。明日もう一度お試しください。",
+      error: "うまくいきませんでした。しばらくしてからもう一度お試しください。",
+      confirmTitle: "登録を完了する",
+      confirmText: "ボタンを押すと、ページに変更があったときにメールが届くようになります。",
+      confirmButton: "登録を確定する",
+      confirmed: "登録が完了しました。",
+      expired: "リンクの有効期間が切れています。もう一度メールアドレスを入力してください。",
+      stopTitle: "メールの配信を停止しますか？",
+      stopText: "登録されているアドレスは削除されます。",
+      stopButton: "配信を停止する",
+      stopped: "配信を停止し、アドレスを削除しました。",
+    },
     /* Messages written by monitor.py. Anything unknown, such as "HTTP 404", stays as it is. */
     error: (message) => [
       [/^the page has almost no text.*/, "ページに文章がほとんどありません（JavaScriptが必要なページの可能性があります）。"],
@@ -419,6 +489,74 @@ function drawPicker(universities, shown) {
   for (const box of list.querySelectorAll("input"))
     box.checked = box.dataset.id ? !all && shown.some((u) => u.id === box.dataset.id) : all;
 }
+/* Email sign-up. A link from an email ends with #confirm=… or #unsubscribe=…, and nothing
+   happens until the button is pressed, because some mail programs open links by themselves. */
+const signup = { mode: "form", token: "", message: "", waiting: false };
+function readLink() {
+  const match = /^#(confirm|unsubscribe)=([0-9a-f]{64})$/.exec(location.hash);
+  if (!match) return;
+  Object.assign(signup, { mode: match[1], token: match[2], message: "" });
+  history.replaceState(null, "", location.pathname + location.search);
+  drawSubscribe();
+  $("subscribe").scrollIntoView({ block: "center" });
+}
+function drawSubscribe() {
+  const words = t.subscribe, { mode, message, waiting } = signup;
+  const [title, text, button] = {
+    form: [words.title, words.text, ""],
+    confirm: [words.confirmTitle, words.confirmText, words.confirmButton],
+    unsubscribe: [words.stopTitle, words.stopText, words.stopButton],
+    done: [words.title, "", ""],
+  }[mode];
+  $("subscribe").hidden = !data.subscribe_url;
+  $("subscribe-title").textContent = title;
+  $("subscribe-text").textContent = text;
+  $("subscribe-text").hidden = !text;
+  $("subscribe-form").hidden = mode !== "form";
+  $("email-label").textContent = words.label;
+  $("subscribe-button").textContent = words.button;
+  $("link-button").textContent = button;
+  $("link-button").hidden = !button;
+  $("subscribe-button").disabled = $("link-button").disabled = waiting;
+  $("subscribe-message").textContent = waiting ? words.wait : words[message] ?? "";
+}
+async function ask(request) {
+  signup.waiting = true;
+  drawSubscribe();
+  let answer;
+  try {
+    // Sent as plain text without cookies: Google's server accepts only that from another site.
+    const response = await fetch(data.subscribe_url, { method: "POST", credentials: "omit", body: JSON.stringify(request) });
+    answer = await response.json();
+  } catch {
+    answer = { ok: false };
+  }
+  signup.waiting = false;
+  return answer.ok ? "ok" : ["invalid", "full", "limit", "expired"].includes(answer.code) ? answer.code : "error";
+}
+$("subscribe-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (signup.waiting) return;
+  const input = $("email");
+  if (!input.value.trim() || !input.checkValidity()) {
+    signup.message = "invalid";
+    drawSubscribe();
+    return input.focus();
+  }
+  const result = await ask({ action: "subscribe", email: input.value.trim(), language, website: $("website").value });
+  signup.message = result === "ok" ? "sent" : result;
+  if (result === "ok") input.value = "";
+  drawSubscribe();
+});
+$("link-button").addEventListener("click", async () => {
+  const { mode, token } = signup;
+  const result = await ask({ action: mode, token });
+  if (result === "ok") Object.assign(signup, { mode: "done", message: mode === "confirm" ? "confirmed" : "stopped" });
+  else Object.assign(signup, { mode: result === "expired" ? "form" : mode, message: result });
+  drawSubscribe();
+});
+addEventListener("hashchange", readLink);
+
 $("language").addEventListener("click", (e) => {
   const choice = e.target.dataset.language;
   if (!choice || choice === language) return;
@@ -561,6 +699,7 @@ function render(data) {
   for (const button of $("language").children) button.setAttribute("aria-pressed", button.dataset.language === language);
   $("changes-title").textContent = t.changes;
   $("docs-title").textContent = t.docs;
+  drawSubscribe();
   const author = local(data.author), year = (data.started_at ?? data.checked_at).slice(0, 4);
   $("footer").replaceChildren(el("p", {}, t.footer), author ? el("p", { className: "author" }, `© ${year} ${author}`) : "");
   const urls = data.target_urls;
@@ -613,6 +752,7 @@ const opened = new Set();
 let data = JSON.parse($("data").textContent);
 rememberNewest(data);
 render(data);
+readLink();
 
 /* Pick up a newer version while the page stays open. */
 async function refresh() {

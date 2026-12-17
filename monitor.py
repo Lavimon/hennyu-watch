@@ -9,7 +9,10 @@ Usage:
 Open _site/index.html to see the result. On GitHub, the workflow publishes _site/
 to GitHub Pages.
 
-Exit codes: 0 = ok, 1 = every page failed, 2 = configuration problem.
+    python monitor.py --test-email  send a test email and stop
+
+Exit codes: 0 = ok, 1 = every page failed, 2 = configuration problem,
+3 = the email about the changes could not be sent.
 """
 
 from __future__ import annotations
@@ -36,6 +39,7 @@ from requests.adapters import HTTPAdapter
 from requests.utils import requote_uri
 from urllib3.util.retry import Retry
 
+import notify
 from guidelines import read_web_page
 
 log = logging.getLogger("monitor")
@@ -52,6 +56,7 @@ DEFAULT_SETTINGS = {
     "retries": 3,
     "delay_between_requests_seconds": 2,
     "ignore_line_patterns": [],
+    "subscribe_url": "",
     "site_name": "",
     "page_title": "Transfer exams",
     "intake_label": "",
@@ -66,7 +71,7 @@ HISTORY_LIMIT = 200  # changes kept for the page
 DIFF_LIMIT = 60  # lines kept per change
 KEEPALIVE_DAYS = 30
 MAX_PDF_BYTES = 40_000_000
-READER_VERSION = 6  # raise this to read every guideline again after improving the reader
+READER_VERSION = 7  # raise this to read every guideline again after improving the reader
 
 
 class ConfigError(Exception):
@@ -700,6 +705,7 @@ def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str
         "title": settings["page_title"],
         "intake": settings["intake_label"],
         "author": settings["author"],
+        "subscribe_url": settings["subscribe_url"],
         "checked_at": now_jst(),
         "started_at": state.get("started_at"),
         "stale_after_hours": settings["stale_after_hours"],
@@ -722,8 +728,26 @@ def write_site(folder: Path, template: Path, data: dict) -> None:
     write_text(folder / "index.html", html.replace("__DATA__", text.replace("<", "\\u003c")))
 
 
+def site_url() -> str | None:
+    """The address of the GitHub Pages site, when running on GitHub."""
+    owner, _, repo = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
+    if not repo:
+        return None
+    host = f"{owner.lower()}.github.io"
+    return f"https://{host}/" if repo.lower() == host else f"https://{host}/{repo}/"
+
+
 def run(args: argparse.Namespace) -> int:
     settings, targets = load_config(args.config)
+    if args.test_email:
+        try:
+            notify.send_test(settings, site_url())
+        except notify.MailError as exc:
+            log.error("the test email could not be sent: %s", exc)
+            return 3
+        log.info("test email sent")
+        return 0
+    run_started = now_jst()
     state = load_state(args.state)
     if args.target:
         unknown = set(args.target) - {t["id"] for t in targets}
@@ -763,11 +787,16 @@ def run(args: argparse.Namespace) -> int:
     if not last or now - datetime.fromisoformat(last) >= timedelta(days=KEEPALIVE_DAYS):
         state["last_heartbeat"] = now.isoformat(timespec="seconds")
 
+    emailed = True
     if not args.dry_run:
+        emailed = notify.send_pending(state, settings, targets, site_url(), run_started)
         save_state(args.state, state)
     write_site(args.site, ROOT / "page.html", page_data(settings, targets, state, errors))
     log.info("page written to %s", args.site / "index.html")
-    return 1 if all(status == "failed" for status in statuses) else 0
+    if all(status == "failed" for status in statuses):
+        return 1
+    # GitHub emails the owner when a run fails, so a broken mail setup gets noticed.
+    return 0 if emailed else 3
 
 
 def main() -> int:
@@ -781,6 +810,7 @@ def main() -> int:
     parser.add_argument("--site", type=Path, default=ROOT / "_site", help="output folder")
     parser.add_argument("--dry-run", action="store_true", help="do not save state.json")
     parser.add_argument("--target", action="append", metavar="ID", help="check only this target")
+    parser.add_argument("--test-email", action="store_true", help="send a test email and stop")
     args = parser.parse_args()
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)-7s %(message)s")

@@ -21,6 +21,8 @@ Changes since your last visit in the same browser are marked **New**. An open pa
 | File | Purpose |
 |---|---|
 | `monitor.py` | The checker |
+| `notify.py` | Writes the email about changes |
+| `apps-script/Code.gs` | Keeps the mailing list and sends the emails, in your Google account |
 | `guidelines.py` | Reads dates and rules from guideline PDFs |
 | `page.html` | Design of the web page |
 | `targets.json` | Pages, selectors, keywords, timeouts |
@@ -70,21 +72,37 @@ Use `--dry-run` for local checks, so that only GitHub Actions writes `state.json
 4. Open **Actions → Check admission pages → Run workflow**.
 5. When it finishes, your page is at `https://YOUR_NAME.github.io/YOUR_REPO/`. The link is also shown on the finished run. Bookmark it, or add it to your phone's home screen.
 
-No secrets are needed.
+No secrets are needed for the page. For emails, see below.
 
 It then runs at 09:00, 15:00, 21:00 and 03:00 Japan time. GitHub often starts scheduled runs late, sometimes by more than an hour.
-
-### Updating from the Discord version
-
-Copy all files over the old ones, keep your `state.json`, and do step 2 above. Then delete the `DISCORD_WEBHOOK_URL` secret and the webhook in Discord.
 
 ### See a change appear
 
 Edit `state.json` on GitHub, delete one line inside a `"pdfs"` block (keep the JSON valid: no comma after the last entry), commit, and run the workflow again. That PDF is listed as new.
 
+## 3. Let people subscribe by email (optional)
+
+The page can show a sign-up form. GitHub Pages can't store addresses, so a small script in your Google account does it: [`apps-script/Code.gs`](apps-script/Code.gs). The addresses are in a private Google Sheet, never in this repository. Subscribers confirm by email first, and every email has an unsubscribe link.
+
+1. Create an empty Google Sheet and name it, for example `Hennyu Watch subscribers`. Don't share it.
+2. In the sheet, open **Extensions → Apps Script**. Replace everything in `Code.gs` with the file from this folder and save. If your page has another address, change `SITE` at the top.
+3. Choose `setup` next to **Run**, and click **Run**. Allow the access it asks for. Google warns that it hasn't verified the app, because you just wrote it: **Advanced → Go to …**. The log then shows `NOTIFY_KEY: …`.
+4. On GitHub, open **Settings → Secrets and variables → Actions → New repository secret**. Name it `NOTIFY_KEY` and paste the key.
+5. In Apps Script, click **Deploy → New deployment**, choose the type **Web app**, set **Execute as** to **Me** and **Who has access** to **Anyone**, and deploy. Copy the address that ends with `/exec`.
+6. In `targets.json`, put that address in `subscribe_url` and push.
+7. Open **Actions → Check admission pages → Run workflow**, tick **Send a test email to the owner**, and run it.
+
+Then subscribe on the page yourself.
+
+- A Gmail account can email 100 recipients a day through a script. The list is therefore limited to 40 people, and 20 confirmation emails a day. Both numbers are at the top of `Code.gs`.
+- If an email can't be sent, the run fails, GitHub tells you, and the same changes are emailed on the next run.
+- To remove someone, delete the row in the sheet. To take the form off the page, empty `subscribe_url`.
+- After you edit `Code.gs`, choose **Deploy → Manage deployments → Edit → New version**. That keeps the address. A new deployment would change it.
+- The key belongs only in the GitHub secret. To replace it, delete `KEY` under **Project Settings → Script properties**, run `setup` again and update the secret.
+
 ## Good to know
 
-- The page does not notify you. You have to open it.
+- An email is sent only when a check finds a change. Nothing arrives when nothing changes.
 - Dates are read automatically and can be wrong or incomplete, above all in tables. Each one links to its page in the PDF. Check it there before you rely on it.
 - A scanned PDF without text can't be read. The card says so.
 - A guideline is downloaded once, and again only if the file changes.
