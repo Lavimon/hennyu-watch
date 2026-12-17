@@ -1,6 +1,6 @@
 # Hennyu Watch（編入ウォッチ）
 
-Checks the transfer-admission (3年次編入学) pages of nine universities, and MEXT's scholarship notices, every 6 hours. It publishes what it finds as a web page on GitHub Pages.
+Checks the transfer-admission (3年次編入学) pages of fifteen universities, and MEXT's scholarship notices, every 6 hours. It publishes what it finds as a web page on GitHub Pages.
 
 The page shows:
 
@@ -90,7 +90,7 @@ Edit `state.json` on GitHub, delete one line inside a `"pdfs"` block (keep the J
 - A guideline is downloaded once, and again only if the file changes.
 - Last year's dates for Osaka and Yokohama are the dates of the PDF files, so the guideline may have come out a little earlier or later. For Tohoku only the latest possible date is known, and for Toyohashi only a range.
 - "Posted for April 2028" means a PDF title or a line of text contains one of the `intake_keywords`, or that the year printed in a guideline PDF is the `intake_year`. The second check is for Tohoku and Science Tokyo, whose titles have no year.
-- Replaced files with an unchanged link are detected for Tohoku, Osaka, TUAT, UEC, Yokohama, Toyohashi and Nagaoka only.
+- Replaced files with an unchanged link are detected for targets with `watch_pdf_files` only.
 - In a public repository, GitHub turns schedules off after 60 days without activity. `state.json` gets a new date every 30 days to prevent that.
 
 ## Edit targets.json
@@ -113,7 +113,9 @@ Edit `state.json` on GitHub, delete one line inside a `"pdfs"` block (keep the J
 - `watch_pdf_files`: also detect files replaced under the same URL (optional). The server must send a `Last-Modified` or `Content-Length` header.
 - `intake_keywords`: extra words that mark a PDF as being for your year (optional). They are looked up in the PDF's URL, for sites whose link text has no year.
 - `guideline`: a regular expression that finds the guideline among the PDFs, in the title or the URL (optional). Matching PDFs are downloaded and read.
-- `last_posted`: when last year's guideline came out (optional). `date` is used for the warning. `text` replaces the standard sentence.
+- `guideline_title`: a name for the guideline when the site's own link says only "PDF" (optional).
+- `last_posted`: when last year's guideline came out (optional). `date` is used for the warning. `text` replaces the standard sentence. `warn_after` is the day to start the warning, for a university that has announced when its guideline will come out.
+- `read_page`: set to `true` for a university that gives the dates on a web page and has no guideline PDF (optional).
 - `part_of`: the `id` of another target, to show both pages on one card (optional).
 - `link_text`: text of the link on the card (optional).
 - `site_name` (under `settings`): the name at the top of the page. Leave it empty to use `page_title` as the heading.

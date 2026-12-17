@@ -1,6 +1,17 @@
 {
   "settings": {
-    "keywords": ["3年次編入学", "編入学", "第3年次", "第3学年", "募集要項", "出願期間", "国費", "令和10年", "2028年", "令和10(2028)"],
+    "keywords": [
+      "3年次編入学",
+      "編入学",
+      "第3年次",
+      "第3学年",
+      "募集要項",
+      "出願期間",
+      "国費",
+      "令和10年",
+      "2028年",
+      "令和10(2028)"
+    ],
     "connect_timeout_seconds": 10,
     "read_timeout_seconds": 30,
     "retries": 3,
@@ -37,9 +48,7 @@
       "url": "https://admissions.isct.ac.jp/ja/013/undergraduate/entrance-examination/se-transfer",
       "selectors": ["main.main .contentArea", "main.main"],
       "notes": "PDFs are served as component_download_file.php?...key=xxxx.pdf, so '.pdf' is in the query string, not the path.",
-      "last_posted": {
-        "date": "2026-04-13"
-      }
+      "last_posted": { "date": "2026-04-13" }
     },
     {
       "id": "science-tokyo-guideline",
@@ -62,9 +71,7 @@
       ],
       "notes": "requested_url returned HTTP 404 on 2026-12-16. This page covers every Tsukuba exam; the selector keeps only the 学群編入学試験 section.",
       "guideline": "学群編入学学生募集要項(?!.*社会学類)",
-      "last_posted": {
-        "date": "2026-04-13"
-      }
+      "last_posted": { "date": "2026-04-13" }
     },
     {
       "id": "osaka-eng",
@@ -169,7 +176,12 @@
       "link_text": { "en": "Open guideline page", "ja": "募集要項のページを開く" },
       "url": "https://www.nagaokaut.ac.jp/admissions/exam/bachelor3/docs/index.html",
       "selectors": [".p-column-body__content .p-page", ".p-column-body__content"],
-      "exclude_selectors": [".p-contact", ".p-icomoon-file-pdf", ".p-icomoon-file-word", ".p-material-symbols-outlined"],
+      "exclude_selectors": [
+        ".p-contact",
+        ".p-icomoon-file-pdf",
+        ".p-icomoon-file-word",
+        ".p-material-symbols-outlined"
+      ],
       "watch_pdf_files": true,
       "notes": "This university calls the exam 第3学年入学.",
       "guideline": "募集要項.*推薦入試",
@@ -183,6 +195,129 @@
       "url": "https://www.nagaokaut.ac.jp/news/admissions/change-bachelor3/",
       "selectors": ["h1.p-page-header__title, .p-news-list__date, .p-news-list__title"],
       "notes": "Notices of changes to future 第3学年 exams. They give the entry year and the year the exam is held (実施), which is why intake_ignore_patterns exists."
+    },
+    {
+      "id": "tcu",
+      "name": "東京都市大学 (Tokyo City University)",
+      "url": "https://www.tcu.ac.jp/entrance/summary/transfer02/",
+      "selectors": ["main .page-title h1, main #contents"],
+      "read_page": true,
+      "last_posted": {
+        "date": "2026-06-05",
+        "text": {
+          "en": "Last year's page was updated for 2027 entry by 5 June 2026.",
+          "ja": "昨年は、2026年6月5日までに2027年度入学向けの内容に更新されました。"
+        }
+      },
+      "notes": "3年次編入学試験（高等専門学校推薦制）. The details are on this web page and not in a PDF, so read_page is used. The exam is 専願 and is held only if there are places left."
+    },
+    {
+      "id": "kit",
+      "name": "京都工芸繊維大学 工芸科学部 (Kyoto Institute of Technology)",
+      "url": "https://www.kit.ac.jp/test_index/school_news/undergraduate/type_3/",
+      "selectors": [".page-template-inner > .template-block", ".template-block"],
+      "watch_pdf_files": true,
+      "guideline": "3hen_yoko",
+      "intake_keywords": ["R10_3hen_yoko"],
+      "last_posted": {
+        "warn_after": "2027-03-10",
+        "text": {
+          "en": "The university says it will post the 2028 guideline around late February 2027.",
+          "ja": "大学は、2027年2月下旬ごろに公開すると予告しています。"
+        }
+      }
+    },
+    {
+      "id": "chiba-eng",
+      "name": "千葉大学 工学部、情報・データサイエンス学部 (Chiba University)",
+      "link_text": { "en": "Open Engineering page", "ja": "工学部のページを開く" },
+      "url": "https://www.f-eng.chiba-u.jp/admission/application.html",
+      "selectors": [
+        "#contents h2, #contents h3#g3, #contents h3#g3 + ul, #contents h3#g3 + ul + ul"
+      ],
+      "watch_pdf_files": true,
+      "guideline": "3年次編入学 ?学生募集要項",
+      "last_posted": {
+        "date": "2026-01-22",
+        "text": { "en": "Last year's guidelines came out in January 2026.", "ja": "昨年の募集要項は、2026年1月に公開されました。" }
+      },
+      "notes": "The page covers every exam; the selector keeps the 3年次編入学 section."
+    },
+    {
+      "id": "chiba-inf",
+      "part_of": "chiba-eng",
+      "name": "千葉大学 情報・データサイエンス学部 (Chiba University, Informatics)",
+      "link_text": { "en": "Open Informatics page", "ja": "情報・データサイエンス学部のページを開く" },
+      "url": "https://informatics.chiba-u.jp/admission/undergraduate.html",
+      "selectors": [
+        "#contents h2, #contents h3#g3, #contents h3#g3 + ul, #contents h3#g3 + ul + ul"
+      ],
+      "watch_pdf_files": true,
+      "guideline": "3年次編入学 ?学生募集要項",
+      "notes": "Both faculties share one card."
+    },
+    {
+      "id": "hiroshima-eng",
+      "name": "広島大学 工学部 (Hiroshima University)",
+      "url": "https://www.hiroshima-u.ac.jp/eng/admission/f_admission/transfer_students",
+      "selectors": [
+        "#centerColumn .block-hu-title-block h1, #centerColumn .block-hu-main-content-block .huUserContents",
+        "#centerColumn"
+      ],
+      "watch_pdf_files": true,
+      "guideline": "第3年次編入学(?:学生)?募集要項",
+      "last_posted": {
+        "warn_after": "2027-05-01",
+        "text": { "en": "Last year's guideline came out in April 2026.", "ja": "昨年の募集要項は、2026年4月に公開されました。" }
+      },
+      "notes": "第二類 has had a second guideline of its own, for the semiconductor program."
+    },
+    {
+      "id": "kumamoto-eng",
+      "name": "熊本大学 工学部 (Kumamoto University)",
+      "url": "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/kougakubu",
+      "selectors": ["#content h2:-soup-contains(\"募集要項\"), #content table.table1"],
+      "watch_pdf_files": true,
+      "guideline": "(?i)kou3hen_?bos[yh]uu",
+      "guideline_title": "工学部第3年次編入学 学生募集要項",
+      "intake_keywords": ["r10kou3henbos"],
+      "last_posted": {
+        "date": "2026-03-31",
+        "text": {
+          "en": "Last year's guideline came out around 31 March 2026.",
+          "ja": "昨年の募集要項は、2026年3月31日ごろに公開されました。"
+        }
+      },
+      "notes": "The selector leaves out the past papers. The page also has the 第2年次 guideline, which is not read."
+    },
+    {
+      "id": "kyutech",
+      "name": "九州工業大学 工学部、情報工学部 (Kyushu Institute of Technology)",
+      "link_text": { "en": "Open guideline page", "ja": "募集要項のページを開く" },
+      "url": "https://www.kyutech.ac.jp/examination/gs-transfer.html",
+      "selectors": ["#main h2.entry__title, #main .entry__body", "#main"],
+      "watch_pdf_files": true,
+      "guideline": "第3年次編入学生選抜 ?学生募集要項",
+      "last_posted": {
+        "date": "2026-04-03",
+        "text": {
+          "en": "Last year's guidelines came out around 3 April 2026.",
+          "ja": "昨年の募集要項は、2026年4月3日ごろに公開されました。"
+        }
+      },
+      "notes": "One guideline per faculty. The guideline for the second round (第2次) is not read."
+    },
+    {
+      "id": "kyutech-changes",
+      "part_of": "kyutech",
+      "name": "九州工業大学 学部入試予告 (Kyushu Institute of Technology, notices)",
+      "link_text": { "en": "Open list of exam changes", "ja": "入試の変更点を開く" },
+      "url": "https://www.kyutech.ac.jp/examination/exam-notice.html",
+      "selectors": [
+        "#main h2.entry__title, #main .entry__body h3:not(:-soup-contains(\"令和10年度\")), #main .entry__body li:-soup-contains(\"編入\")"
+      ],
+      "watch_pdf_files": true,
+      "notes": "Keeps only the notices about 第3年次編入学."
     },
     {
       "id": "mext",

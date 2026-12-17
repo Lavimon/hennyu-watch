@@ -12,7 +12,8 @@ from datetime import date
 
 MAX_PAGES = 60
 LABELS = {
-    "apply": r"出願(?:書類)?(?:受付|提出|登録)?期間|願書受付期間|出願期日|郵送受付期間",
+    "apply": r"出願(?:書類)?(?:受付|提出|登録)?期間|出願書類等?の(?:受付|提出)期間"
+    r"|願書受付期間|出願期日|郵送受付期間",
     "exam": r"試験日程?|試験期日|選抜期日|学力検査日|学力試験|筆記試験日|面接試験|試験実施日"
     r"|(?:試験|検査)の(?:日時|期日)|面接の日時",
     "result": r"合格者?の?発表日?(?!後|前)",
@@ -237,7 +238,22 @@ def read_guideline(content: bytes, title: str = "") -> dict:
     pages = [tidy(text) for text in extract_pages(content)]
     if sum(map(len, pages)) < 100:
         return {"error": "The PDF has no readable text. It may be a scan."}
-    year = intake_year([tidy(title)]) or intake_year(pages)
+    return facts_from(pages, intake_year([tidy(title)]) or intake_year(pages))
+
+
+def read_web_page(lines: list[str]) -> dict:
+    """The same facts from a web page, for a university that has no guideline PDF.
+
+    The page number is 0, because there is none.
+    """
+    pages = [tidy("\n".join(lines))]
+    facts = facts_from(pages, intake_year(pages))
+    for item in facts["dates"] + facts["notes"]:
+        item["page"] = 0
+    return facts
+
+
+def facts_from(pages: list[str], year: int | None) -> dict:
     return {
         "year": year,
         "dates": find_dates(pages, year) if year else [],

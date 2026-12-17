@@ -36,6 +36,8 @@ from requests.adapters import HTTPAdapter
 from requests.utils import requote_uri
 from urllib3.util.retry import Retry
 
+from guidelines import read_web_page
+
 log = logging.getLogger("monitor")
 
 ROOT = Path(__file__).resolve().parent
@@ -64,7 +66,7 @@ HISTORY_LIMIT = 200  # changes kept for the page
 DIFF_LIMIT = 60  # lines kept per change
 KEEPALIVE_DAYS = 30
 MAX_PDF_BYTES = 40_000_000
-READER_VERSION = 5  # raise this to read every guideline again after improving the reader
+READER_VERSION = 6  # raise this to read every guideline again after improving the reader
 
 
 class ConfigError(Exception):
@@ -332,7 +334,12 @@ def take_snapshot(
     lines = extract_lines(elements, patterns)
     if sum(map(len, lines)) < MIN_TEXT_LENGTH:
         raise PageError("the page has almost no text (it may need JavaScript)")
-    snapshot = Snapshot(lines, extract_pdfs(elements, base_url), extraction)
+    pdfs = extract_pdfs(elements, base_url)
+    if target.get("guideline_title"):  # the link itself says only "PDF"
+        for url, title in pdfs.items():
+            if is_guideline(target, url, title):
+                pdfs[url] = target["guideline_title"]
+    snapshot = Snapshot(lines, pdfs, extraction)
 
     if target.get("watch_pdf_files"):
         known = (previous or {}).get("pdf_versions", {})
@@ -577,7 +584,7 @@ def check_target(
 
 def one_page(target: dict, entry: dict, settings: dict) -> dict:
     """What one watched page says about the intake year."""
-    pdfs, read = entry.get("pdfs", {}), entry.get("guidelines", {})
+    pdfs, read = entry.get("pdfs", {}), dict(entry.get("guidelines", {}))
     wanted, year = settings["intake_keywords"], settings["intake_year"]
     ignored = [re.compile(pattern) for pattern in settings["intake_ignore_patterns"]]
 
@@ -602,10 +609,16 @@ def one_page(target: dict, entry: dict, settings: dict) -> dict:
         for line in dict.fromkeys(entry.get("text", []))
         if about_intake(line) and not any(t in line for t in intake_pdfs.values())
     ]
-    # The guideline for the intake year, or else the latest earlier one.
+    # The guidelines for the intake year, or else the latest earlier ones.
     current = [u for u, t in intake_pdfs.items() if is_guideline(target, u, t)]
+    if target.get("read_page"):  # the page itself is the guideline
+        facts = read_web_page(entry.get("text", []))
+        read[target["url"]] = facts
+        if year and facts["year"] == year and facts["dates"]:
+            current, lines = [target["url"]], []
     older = [u for u, f in read.items() if u not in current and f.get("year") and f.get("dates")]
-    shown = current or sorted(older, key=lambda u: -read[u]["year"])[:1]
+    latest = max((read[u]["year"] for u in older), default=None)
+    shown = current or [u for u in older if read[u]["year"] == latest][:3]
     return {
         "pdfs": pdfs,
         "intake_pdfs": intake_pdfs,
@@ -633,9 +646,12 @@ def expected_text(target: dict, posted: bool) -> dict | None:
     last = target.get("last_posted")
     if not last or posted:
         return None
-    then = datetime.fromisoformat(last["date"]).replace(tzinfo=JST)
-    due = then + timedelta(days=365 + 14)
-    return {"date": last["date"], "text": last.get("text"), "late": datetime.now(JST) > due}
+    if "warn_after" in last:  # the university has announced when to expect it
+        due = datetime.fromisoformat(last["warn_after"]).replace(tzinfo=JST)
+    else:
+        then = datetime.fromisoformat(last["date"]).replace(tzinfo=JST)
+        due = then + timedelta(days=365 + 14)
+    return {"date": last.get("date"), "text": last.get("text"), "late": datetime.now(JST) > due}
 
 
 def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str, str]) -> dict:
@@ -650,7 +666,7 @@ def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str
         pages = [one_page(t, e, settings) for t, e in zip(parts, entries, strict=True)]
         failing = next((n for n, e in enumerate(entries) if e.get("failing_since")), None)
         posted = any(page["guideline_posted"] for page in pages)
-        has_guideline = any(t.get("guideline") for t in parts)
+        has_guideline = any(t.get("guideline") or t.get("read_page") for t in parts)
         # A page without guideline PDFs, such as MEXT's list, answers with its text.
         answered = posted or (not has_guideline and any(p["intake_lines"] for p in pages))
         guidelines = [g for page in pages for g in page["guidelines"]]

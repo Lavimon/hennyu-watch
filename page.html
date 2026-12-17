@@ -93,6 +93,7 @@ a:hover { text-decoration-thickness: 2px; }
 .dates dt { color: inherit; opacity: .8; }
 .dates dd { margin: 0; }
 .dates a { white-space: nowrap; }
+.which { margin-top: .8rem; font-size: .875rem; font-weight: 700; line-height: 1.5; }
 .slip .dates li + li { margin-top: .1rem; }
 .dates .fine { margin: 0; white-space: nowrap; }
 
@@ -263,9 +264,11 @@ const TEXT = {
     kinds: { apply: "Apply", exam: "Exam", result: "Results" },
     page: (n) => `page ${n}`,
     datesIn: (year) => `Dates in the ${year} guideline`,
+    datesOn: (year) => `Dates for ${year} entry`,
+    pageOut: (intake) => `Exam details for ${intake} are out`,
     noDates: "No dates could be read from this PDF. Open it to find them.",
     rules: "TOEIC and 国費 rules",
-    readByMachine: "Read automatically. Check the PDF page before you rely on a date.",
+    readByMachine: "Read automatically. Check the original before you rely on a date.",
     open: "Open admissions page",
     fresh: "New",
     redesigned: "The page was redesigned, so more of it is watched now. Some of these items may be old. Update its selector in targets.json.",
@@ -316,9 +319,11 @@ const TEXT = {
     kinds: { apply: "出願", exam: "試験", result: "合格発表" },
     page: (n) => `${n}ページ`,
     datesIn: (year) => `${year}年度募集要項の日程`,
+    datesOn: (year) => `${year}年度入学の日程`,
+    pageOut: (intake) => `${intake}入学の試験情報が公開されています`,
     noDates: "このPDFからは日程を読み取れませんでした。PDFを開いて確認してください。",
     rules: "TOEIC・国費に関する記載",
-    readByMachine: "自動で読み取った日程です。必ずPDFの該当ページで確認してください。",
+    readByMachine: "自動で読み取った日程です。必ず元の資料で確認してください。",
     open: "入試ページを開く",
     fresh: "新着",
     redesigned: "ページの構成が変わったため、確認する範囲を広げています。以前からあった内容も含まれている可能性があります。targets.jsonのselectorsを更新してください。",
@@ -448,9 +453,9 @@ function dateTable(url, dates) {
     const list = dates.filter((d) => d.kind === kind);
     if (!list.length) return [];
     return [el("dt", {}, label), el("dd", {}, el("ul", {}, ...list.map((d) => {
-      const a = link(`${url}#page=${d.page}`, span(d));
+      const a = link(d.page ? `${url}#page=${d.page}` : url, span(d));
       a.title = d.text;
-      return el("li", {}, a, el("span", { className: "fine" }, ` ${t.page(d.page)}`));
+      return el("li", {}, a, d.page ? el("span", { className: "fine" }, ` ${t.page(d.page)}`) : null);
     })))];
   }));
 }
@@ -460,8 +465,12 @@ function section(key, title, ...content) {
   details.dataset.key = key;
   return details;
 }
-function guidelineFacts(g) {
-  const out = [];
+/* The title is needed only when a university has several guidelines, such as one per faculty. */
+function guidelineTitle(g, all) {
+  return all.length > 1 && g.title ? [el("p", { className: "which", lang: "ja" }, g.title)] : [];
+}
+function guidelineFacts(g, all) {
+  const out = guidelineTitle(g, all);
   if (g.dates.length) out.push(dateTable(g.url, g.dates));
   else out.push(el("p", { className: "fine" }, g.error ? t.error(g.error) : t.noDates));
   if (g.notes.length) out.push(section(`rules ${g.url}`, t.rules,
@@ -472,7 +481,7 @@ function guidelineFacts(g) {
 function slip(u, intake) {
   const [name, english] = splitName(u.name);
   const body = el("div", { className: "body" });
-  const pdfs = Object.entries(u.intake_pdfs), found = pdfs.length || u.intake_lines.length;
+  const pdfs = Object.entries(u.intake_pdfs), found = pdfs.length || u.intake_lines.length || u.guideline_posted;
   let kind = found ? "posted" : "waiting";
 
   if (u.failing_since) {
@@ -482,19 +491,21 @@ function slip(u, intake) {
     if (u.error) body.append(el("p", { className: "fine" }, t.error(u.error)));
   }
   if (found) {
-    body.append(el("p", {}, el("strong", {}, (u.guideline_posted ? t.guidelineOut : pdfs.length || !u.has_guideline ? t.notice : t.mention)(intake))));
+    body.append(el("p", {}, el("strong", {}, (u.guideline_posted ? (pdfs.length ? t.guidelineOut : t.pageOut) : pdfs.length || !u.has_guideline ? t.notice : t.mention)(intake))));
     if (pdfs.length) body.append(pdfList(u.intake_pdfs));
     for (const line of u.intake_lines) body.append(el("p", { className: "fine", lang: "ja" }, line));
   } else if (u.readable) {
     body.append(el("p", {}, (u.failing_since ? t.nothingThen : t.nothing)(intake)));
   }
   if (u.guideline_posted) {
-    for (const g of u.guidelines) body.append(...guidelineFacts(g));
+    for (const g of u.guidelines) body.append(...guidelineFacts(g, u.guidelines));
     if (u.guidelines.some((g) => g.dates.length)) body.append(el("p", { className: "fine" }, t.readByMachine));
   } else {
     if (found && u.has_guideline) body.append(el("p", {}, t.notOut));
     if (u.expected) body.append(el("p", { className: u.expected.late ? "late" : "fine" }, local(u.expected.text) || t.lastYear(plainDay(u.expected.date)), u.expected.late ? t.gap + t.late : ""));
-    for (const g of u.guidelines.filter((x) => x.dates.length)) body.append(section(`dates ${g.url}`, t.datesIn(g.year), dateTable(g.url, g.dates)));
+    const older = u.guidelines.filter((g) => g.dates.length);
+    if (older.length) body.append(section(`dates ${u.id}`, (older[0].dates[0].page ? t.datesIn : t.datesOn)(older[0].year),
+      ...older.flatMap((g) => [...guidelineTitle(g, older), dateTable(g.url, g.dates)])));
   }
   const card = el("article", { className: `slip ${kind}` },
     el("h2", {}, name), english && language === "en" ? el("p", { className: "en" }, english) : null, body,
