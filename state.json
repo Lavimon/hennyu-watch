@@ -1,6 +1,24 @@
 {
-  "emailed_until": "2026-12-21T12:23:29+09:00",
+  "emailed_until": "2026-12-21T22:56:11+09:00",
   "history": [
+    {
+      "diff": [],
+      "diff_omitted": 0,
+      "keywords": [],
+      "layout_changed": false,
+      "name": "熊本大学 工学部 (Kumamoto University)",
+      "new_pdfs": {},
+      "read": {},
+      "removed_pdfs": {},
+      "replaced_pdfs": {
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
+      },
+      "target": "kumamoto-eng",
+      "time": "2026-12-21T22:56:11+09:00"
+    },
     {
       "diff": [],
       "diff_omitted": 0,
@@ -1218,17 +1236,17 @@
         }
       },
       "hash": "2c840a2a53a5346ccf3629fca5540b3564df52c19a92bf0b4badc3b3f3b9aa0b",
-      "last_changed": "2026-12-21T12:23:29+09:00",
+      "last_changed": "2026-12-21T22:56:11+09:00",
       "name": "熊本大学 工学部 (Kumamoto University)",
       "pdf_versions": {
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 08:55:09 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "Tue, 31 Mar 2026 02:17:23 GMT",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "Tue, 31 Mar 2026 08:54:49 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 02:16:07 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 02:14:33 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "Tue, 31 Mar 2026 08:54:11 GMT",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 08:54:11 GMT",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "Tue, 31 Mar 2026 02:13:55 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 02:11:30 GMT",
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_kinyuujyounotyuui.pdf": "Tue, 31 Mar 2026 08:53:21 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "Tue, 31 Mar 2026 08:53:21 GMT"
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "Tue, 31 Mar 2026 05:20:45 GMT"
       },
       "pdfs": {
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jikosinkokusyo.pdf)",
