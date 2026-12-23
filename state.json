@@ -1,819 +1,6 @@
 {
-  "emailed_until": "2026-12-23T13:15:02+09:00",
-  "history": [
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-23T13:15:02+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-22T22:17:12+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-22T14:25:04+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-22T08:58:31+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-21T22:56:11+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-21T12:23:29+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jinbututyousyo_tyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-21T05:59:12+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-21T01:37:01+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-20T20:28:17+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9jinbutsutyousyo_kinyujyounotyuui.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-20T12:02:20+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jikosinkokusyo.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-20T05:47:07+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-20T01:21:46+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-19T20:19:14+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-19T12:21:03+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (r9ippan_jikosinkokusyo.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-19T06:30:12+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-19T02:13:03+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-18T20:52:51+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [
-        "3年次編入学",
-        "編入学",
-        "第3年次",
-        "募集要項"
-      ],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": {
-          "dates": [
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-04-17",
-              "text": "出願登録期間 令和8年4月17日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-05-07",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-04-24",
-              "text": "出願期間 令和8年4月24日(金)から5月7日(木)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 13,
-              "start": "2026-06-02",
-              "text": "出願登録期間 令和8年6月2日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-06-16",
-              "kind": "apply",
-              "page": 2,
-              "start": "2026-06-09",
-              "text": "出願期間 令和8年6月9日(火)から6月16日(火)"
-            },
-            {
-              "end": "2026-05-16",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-05-16",
-              "text": "試験日 令和8年5月16日(土)"
-            },
-            {
-              "end": "2026-07-11",
-              "kind": "exam",
-              "page": 2,
-              "start": "2026-07-11",
-              "text": "試験日 令和8年7月11日(土)"
-            },
-            {
-              "end": "2026-05-29",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-05-29",
-              "text": "合格者発表 令和8年5月29日(金)11時(予定)"
-            },
-            {
-              "end": "2026-07-27",
-              "kind": "result",
-              "page": 2,
-              "start": "2026-07-27",
-              "text": "合格者発表 令和8年7月27日(月)11時(予定)"
-            }
-          ],
-          "year": 2027
-        }
-      },
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "工学部第3年次編入学 学生募集要項",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-18T12:27:03+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "志望理由書"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-18T06:41:14+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-17T22:21:21+09:00"
-    },
-    {
-      "diff": [],
-      "diff_omitted": 0,
-      "keywords": [],
-      "layout_changed": false,
-      "name": "熊本大学 工学部 (Kumamoto University)",
-      "new_pdfs": {},
-      "read": {},
-      "removed_pdfs": {},
-      "replaced_pdfs": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "・デジタルパンフレット版 ・PDF版 (R9kou2henbosyuuyoukou.pdf)"
-      },
-      "target": "kumamoto-eng",
-      "time": "2026-12-17T21:11:34+09:00"
-    }
-  ],
+  "emailed_until": "2026-12-16T23:21:10+09:00",
+  "history": [],
   "last_heartbeat": "2026-12-16T14:22:24+00:00",
   "started_at": "2026-12-16T23:21:10+09:00",
   "targets": {
@@ -878,8 +65,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Thu, 22 Jan 2026 05:51:43 GMT",
+          "reader": 8,
+          "version": "size:933270",
           "year": 2027
         }
       },
@@ -887,7 +74,7 @@
       "last_changed": null,
       "name": "千葉大学 工学部、情報・データサイエンス学部 (Chiba University)",
       "pdf_versions": {
-        "https://www.f-eng.chiba-u.jp/admission/files/r9/r9_g3_guide.pdf": "Thu, 22 Jan 2026 05:51:43 GMT"
+        "https://www.f-eng.chiba-u.jp/admission/files/r9/r9_g3_guide.pdf": "size:933270"
       },
       "pdfs": {
         "https://www.f-eng.chiba-u.jp/admission/files/r9/r9_g3_guide.pdf": "令和9年度 千葉大学工学部 3年次編入学学生募集要項"
@@ -955,8 +142,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Thu, 22 Jan 2026 06:18:52 GMT",
+          "reader": 8,
+          "version": "size:740197",
           "year": 2027
         }
       },
@@ -964,7 +151,7 @@
       "last_changed": null,
       "name": "千葉大学 情報・データサイエンス学部 (Chiba University, Informatics)",
       "pdf_versions": {
-        "https://informatics.chiba-u.jp/admission/files/r9_g3_guide.pdf": "Thu, 22 Jan 2026 06:18:52 GMT"
+        "https://informatics.chiba-u.jp/admission/files/r9_g3_guide.pdf": "size:740197"
       },
       "pdfs": {
         "https://informatics.chiba-u.jp/admission/files/r9_g3_guide.pdf": "令和9年度千葉大学情報・データサイエンス学部 3年次編入学 学生募集要項(PDF)"
@@ -1039,8 +226,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Wed, 02 Sep 2026 01:54:25 GMT",
+          "reader": 8,
+          "version": "size:570536",
           "year": 2027
         },
         "https://www.hiroshima-u.ac.jp/system/files/300024/%EF%BC%90%EF%BC%8ER%EF%BC%99%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf": {
@@ -1092,8 +279,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Wed, 02 Sep 2026 23:40:40 GMT",
+          "reader": 8,
+          "version": "size:509185",
           "year": 2027
         }
       },
@@ -1101,24 +288,24 @@
       "last_changed": null,
       "name": "広島大学 工学部 (Hiroshima University)",
       "pdf_versions": {
-        "https://www.hiroshima-u.ac.jp/system/files/263223/%E7%AC%AC%E4%B8%80%E9%A1%9E%E3%80%80%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%95%8F%E9%A1%8C%EF%BC%89.pdf": "Tue, 17 Jun 2025 04:52:09 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/272933/%E7%AC%AC%E4%B8%80%E9%A1%9E%E3%80%80%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3%E5%8F%8A%E3%81%B3%E8%A7%A3%E7%AD%94%E4%BE%8B%EF%BC%89.pdf": "Mon, 20 Oct 2025 04:41:18 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/293502/%E7%AC%AC%E4%B8%80%E9%A1%9E%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%95%8F%E9%A1%8C%EF%BC%89.pdf": "Mon, 15 Jun 2026 04:58:16 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/293503/%E7%AC%AC%E4%B8%80%E9%A1%9E%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%87%BA%E9%A1%8C%E6%84%8F%E5%9B%B3%E8%A7%A3%E7%AD%94%E4%BE%8B%EF%BC%89.pdf": "Mon, 15 Jun 2026 04:58:16 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299778/02-%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%AC%AC%E4%BA%8C%E9%A1%9E_%E4%BB%A4%E5%92%8C9%E5%B9%B4%E5%BA%A6%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E8%A9%A6%E9%A8%93%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E4%BA%88%E5%91%8A%EF%BC%89.pdf": "Wed, 02 Sep 2026 01:31:23 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299779/02-%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%AC%AC%E4%BA%8C%E9%A1%9E_%E4%BB%A4%E5%92%8C10%E5%B9%B4%E5%BA%A6%E4%BB%A5%E9%99%8D%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E8%A9%A6%E9%A8%93%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E4%BA%88%E5%91%8A%EF%BC%89.pdf": "Wed, 02 Sep 2026 01:31:24 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299845/%EF%BC%91%EF%BC%8ER%EF%BC%99%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E5%8D%8A%E5%B0%8E%E4%BD%93P%EF%BC%89.pdf": "Wed, 02 Sep 2026 01:54:25 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299846/%EF%BC%92%EF%BC%8E%E6%A7%98%E5%BC%8F1.pdf": "Wed, 02 Sep 2026 01:54:26 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299849/%EF%BC%93%EF%BC%8E%E6%A7%98%E5%BC%8F2.pdf": "Wed, 02 Sep 2026 01:54:26 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299850/%EF%BC%94%EF%BC%8E%E6%A7%98%E5%BC%8F3.pdf": "Wed, 02 Sep 2026 01:54:26 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299872/%EF%BC%95%EF%BC%8E%E5%9B%BD%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%E5%8F%8A%E3%81%B3%E5%A5%A8%E5%AD%A6%E9%87%91%E6%94%AF%E7%B5%A6%E5%BB%B6%E9%95%B7%E4%BA%88%E5%AE%9A%E8%A8%BC%E6%98%8E%E6%9B%B8.pdf": "Wed, 02 Sep 2026 01:54:26 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299878/%EF%BC%96%EF%BC%8E%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E9%96%8B%E7%A4%BA.pdf": "Wed, 02 Sep 2026 01:54:27 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299920/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%B8%80%E9%A1%9E%EF%BC%89.pdf": "Wed, 02 Sep 2026 02:54:02 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299921/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%BA%8C%E9%A1%9E-%E9%9B%BB%E6%B0%97%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89.pdf": "Wed, 02 Sep 2026 02:54:03 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299922/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%BA%8C%E9%A1%9E-%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89.pdf": "Wed, 02 Sep 2026 02:54:03 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299923/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%B8%89%E9%A1%9E%EF%BC%89.pdf": "Wed, 02 Sep 2026 02:54:03 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/299924/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E5%9B%9B%E9%A1%9E%EF%BC%89.pdf": "Wed, 02 Sep 2026 02:54:04 GMT",
-        "https://www.hiroshima-u.ac.jp/system/files/300024/%EF%BC%90%EF%BC%8ER%EF%BC%99%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf": "Wed, 02 Sep 2026 23:40:40 GMT"
+        "https://www.hiroshima-u.ac.jp/system/files/263223/%E7%AC%AC%E4%B8%80%E9%A1%9E%E3%80%80%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%95%8F%E9%A1%8C%EF%BC%89.pdf": "size:104912",
+        "https://www.hiroshima-u.ac.jp/system/files/272933/%E7%AC%AC%E4%B8%80%E9%A1%9E%E3%80%80%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%87%BA%E9%A1%8C%E3%81%AE%E6%84%8F%E5%9B%B3%E5%8F%8A%E3%81%B3%E8%A7%A3%E7%AD%94%E4%BE%8B%EF%BC%89.pdf": "size:386117",
+        "https://www.hiroshima-u.ac.jp/system/files/293502/%E7%AC%AC%E4%B8%80%E9%A1%9E%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%95%8F%E9%A1%8C%EF%BC%89.pdf": "size:104712",
+        "https://www.hiroshima-u.ac.jp/system/files/293503/%E7%AC%AC%E4%B8%80%E9%A1%9E%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%87%BA%E9%A1%8C%E6%84%8F%E5%9B%B3%E8%A7%A3%E7%AD%94%E4%BE%8B%EF%BC%89.pdf": "size:62422",
+        "https://www.hiroshima-u.ac.jp/system/files/299778/02-%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%AC%AC%E4%BA%8C%E9%A1%9E_%E4%BB%A4%E5%92%8C9%E5%B9%B4%E5%BA%A6%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E8%A9%A6%E9%A8%93%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E4%BA%88%E5%91%8A%EF%BC%89.pdf": "size:210139",
+        "https://www.hiroshima-u.ac.jp/system/files/299779/02-%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%AC%AC%E4%BA%8C%E9%A1%9E_%E4%BB%A4%E5%92%8C10%E5%B9%B4%E5%BA%A6%E4%BB%A5%E9%99%8D%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E8%A9%A6%E9%A8%93%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%A4%89%E6%9B%B4%E7%82%B9%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%88%E4%BA%88%E5%91%8A%EF%BC%89.pdf": "size:212559",
+        "https://www.hiroshima-u.ac.jp/system/files/299845/%EF%BC%91%EF%BC%8ER%EF%BC%99%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%EF%BC%88%E5%8D%8A%E5%B0%8E%E4%BD%93P%EF%BC%89.pdf": "size:570536",
+        "https://www.hiroshima-u.ac.jp/system/files/299846/%EF%BC%92%EF%BC%8E%E6%A7%98%E5%BC%8F1.pdf": "size:133530",
+        "https://www.hiroshima-u.ac.jp/system/files/299849/%EF%BC%93%EF%BC%8E%E6%A7%98%E5%BC%8F2.pdf": "size:189366",
+        "https://www.hiroshima-u.ac.jp/system/files/299850/%EF%BC%94%EF%BC%8E%E6%A7%98%E5%BC%8F3.pdf": "size:187511",
+        "https://www.hiroshima-u.ac.jp/system/files/299872/%EF%BC%95%EF%BC%8E%E5%9B%BD%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%E5%8F%8A%E3%81%B3%E5%A5%A8%E5%AD%A6%E9%87%91%E6%94%AF%E7%B5%A6%E5%BB%B6%E9%95%B7%E4%BA%88%E5%AE%9A%E8%A8%BC%E6%98%8E%E6%9B%B8.pdf": "size:147955",
+        "https://www.hiroshima-u.ac.jp/system/files/299878/%EF%BC%96%EF%BC%8E%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E3%81%AE%E9%96%8B%E7%A4%BA.pdf": "size:297214",
+        "https://www.hiroshima-u.ac.jp/system/files/299920/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%B8%80%E9%A1%9E%EF%BC%89.pdf": "size:115563",
+        "https://www.hiroshima-u.ac.jp/system/files/299921/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%BA%8C%E9%A1%9E-%E9%9B%BB%E6%B0%97%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89.pdf": "size:211839",
+        "https://www.hiroshima-u.ac.jp/system/files/299922/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%BA%8C%E9%A1%9E-%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%EF%BC%89.pdf": "size:216055",
+        "https://www.hiroshima-u.ac.jp/system/files/299923/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E4%B8%89%E9%A1%9E%EF%BC%89.pdf": "size:194651",
+        "https://www.hiroshima-u.ac.jp/system/files/299924/%E3%82%A2%E3%83%89%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%EF%BC%88%E7%AC%AC%E5%9B%9B%E9%A1%9E%EF%BC%89.pdf": "size:114442",
+        "https://www.hiroshima-u.ac.jp/system/files/300024/%EF%BC%90%EF%BC%8ER%EF%BC%99%E7%B7%A8%E5%85%A5%E5%AD%A6%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf": "size:509185"
       },
       "pdfs": {
         "https://www.hiroshima-u.ac.jp/system/files/263223/%E7%AC%AC%E4%B8%80%E9%A1%9E%E3%80%80%E7%AD%86%E8%A8%98%E8%A9%A6%E9%A8%93%EF%BC%88%E5%95%8F%E9%A1%8C%EF%BC%89.pdf": "第一類 筆記試験(問題)(102.45 KB)",
@@ -1266,8 +453,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Mon, 20 Apr 2026 06:25:50 GMT",
+          "reader": 8,
+          "version": "size:2624038",
           "year": 2027
         }
       },
@@ -1275,15 +462,15 @@
       "last_changed": null,
       "name": "京都工芸繊維大学 工芸科学部 (Kyoto Institute of Technology)",
       "pdf_versions": {
-        "https://ac.web.kit.ac.jp/02/nyushi/gakubu/R10_3hen_toeic.pdf": "Mon, 02 Nov 2026 02:06:54 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_heigan_label.pdf": "Wed, 29 Apr 2026 23:57:38 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_ippan_gansho.pdf": "Tue, 28 Apr 2026 04:35:07 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_ippan_label.pdf": "Tue, 28 Apr 2026 04:37:12 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_rirekisho.pdf": "Thu, 16 Feb 2023 04:35:54 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisen_gansho.pdf": "Tue, 28 Apr 2026 04:36:15 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisen_label.pdf": "Tue, 28 Apr 2026 04:41:43 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisensho.pdf": "Thu, 18 Feb 2021 10:20:52 GMT",
-        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_3hen_yoko.pdf": "Mon, 20 Apr 2026 06:25:50 GMT"
+        "https://ac.web.kit.ac.jp/02/nyushi/gakubu/R10_3hen_toeic.pdf": "size:147359",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_heigan_label.pdf": "size:164079",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_ippan_gansho.pdf": "size:245873",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_ippan_label.pdf": "size:160572",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_rirekisho.pdf": "size:258180",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisen_gansho.pdf": "size:288079",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisen_label.pdf": "size:177755",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/3hen_suisensho.pdf": "size:66844",
+        "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_3hen_yoko.pdf": "size:2624038"
       },
       "pdfs": {
         "https://ac.web.kit.ac.jp/02/nyushi/gakubu/R10_3hen_toeic.pdf": "【重要】令和10年度(令和9年度実施)3年次編入学試験(一般)で評価の対象とするTOEICスコアについて",
@@ -1436,8 +623,8 @@
               "topic": "TOEIC"
             }
           ],
-          "reader": 7,
-          "version": "Tue, 31 Mar 2026 02:11:30 GMT",
+          "reader": 8,
+          "version": "size:3679491",
           "year": 2027
         }
       },
@@ -1445,14 +632,14 @@
       "last_changed": "2026-12-23T13:15:02+09:00",
       "name": "熊本大学 工学部 (Kumamoto University)",
       "pdf_versions": {
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 08:55:09 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "Tue, 31 Mar 2026 02:17:23 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 08:54:49 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "Tue, 31 Mar 2026 02:14:33 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "Tue, 31 Mar 2026 02:13:55 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "Tue, 31 Mar 2026 02:11:30 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_kinyuujyounotyuui.pdf": "Tue, 31 Mar 2026 08:53:21 GMT",
-        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "Tue, 31 Mar 2026 08:53:21 GMT"
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "size:165222",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jinbututyousyo_tyuui.pdf": "size:165827",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2henbosyuuyoukou.pdf": "size:3521953",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9ippan_jikosinkokusyo.pdf": "size:180643",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9jinbutsutyousyo_kinyujyounotyuui.pdf": "size:212204",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9kou3henbosyuuyoukou.pdf": "size:3679491",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_kinyuujyounotyuui.pdf": "size:153735",
+        "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/r9suisen_sibouriyuusyo1.pdf": "size:120472"
       },
       "pdfs": {
         "https://www.kumamoto-u.ac.jp/nyuushi/sonota/hennyu/file/R9kou2hen_jikosinkokusyo.pdf": "・人物調書 (記入・作成上の注意 ) ・ 自己申告書(PDF) ・ 自己申告書(Word) (R9kou2hen_jikosinkokusyo.pdf)",
@@ -1479,11 +666,18 @@
         "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_jo.pdf": {
           "dates": [
             {
-              "end": "2026-09-11",
+              "end": "2026-05-07",
               "kind": "apply",
-              "page": 39,
-              "start": "2026-09-01",
-              "text": "令和8年9月1日(火)から令和8年9月11日(金) 必着"
+              "page": 33,
+              "start": "2026-05-07",
+              "text": "出願期間 令和8年5月7日(木)9時"
+            },
+            {
+              "end": "2026-05-19",
+              "kind": "apply",
+              "page": 32,
+              "start": "2026-05-19",
+              "text": "出願期間 5月19日(火)17時"
             },
             {
               "end": "2026-06-20",
@@ -1529,18 +723,25 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Fri, 03 Apr 2026 07:01:47 GMT",
+          "reader": 8,
+          "version": "size:3111092",
           "year": 2027
         },
         "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_koh.pdf": {
           "dates": [
             {
-              "end": "2026-09-11",
+              "end": "2026-05-07",
               "kind": "apply",
-              "page": 29,
-              "start": "2026-09-01",
-              "text": "令和8年9月1日(火)から令和8年9月11日(金) 必着"
+              "page": 23,
+              "start": "2026-05-07",
+              "text": "出願期間 令和8年5月7日(木)9時"
+            },
+            {
+              "end": "2026-05-19",
+              "kind": "apply",
+              "page": 22,
+              "start": "2026-05-19",
+              "text": "出願期間 5月19日(火)17時"
             },
             {
               "end": "2026-06-20",
@@ -1571,8 +772,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Fri, 03 Apr 2026 06:55:45 GMT",
+          "reader": 8,
+          "version": "size:2611085",
           "year": 2027
         }
       },
@@ -1580,12 +781,12 @@
       "last_changed": null,
       "name": "九州工業大学 工学部、情報工学部 (Kyushu Institute of Technology)",
       "pdf_versions": {
-        "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_jo.pdf": "Fri, 03 Apr 2026 07:01:47 GMT",
-        "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_koh.pdf": "Fri, 03 Apr 2026 06:55:45 GMT",
-        "https://www.kyutech.ac.jp/archives/015/202604/R9suisensyo_tyui.pdf": "Fri, 03 Apr 2026 07:01:47 GMT",
-        "https://www.kyutech.ac.jp/archives/015/202607/R9hennyu2_koh.pdf": "Wed, 29 Jul 2026 06:59:06 GMT",
-        "https://www.kyutech.ac.jp/archives/015/202607/r9_atenahyo.pdf": "Wed, 29 Jul 2026 06:58:29 GMT",
-        "https://www.kyutech.ac.jp/archives/033/202309/20230925_teishutsushorui.pdf": "Mon, 25 Sep 2023 13:06:46 GMT"
+        "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_jo.pdf": "size:3111092",
+        "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_koh.pdf": "size:2611085",
+        "https://www.kyutech.ac.jp/archives/015/202604/R9suisensyo_tyui.pdf": "size:198392",
+        "https://www.kyutech.ac.jp/archives/015/202607/R9hennyu2_koh.pdf": "size:1862461",
+        "https://www.kyutech.ac.jp/archives/015/202607/r9_atenahyo.pdf": "size:195313",
+        "https://www.kyutech.ac.jp/archives/033/202309/20230925_teishutsushorui.pdf": "size:225984"
       },
       "pdfs": {
         "https://www.kyutech.ac.jp/archives/015/202604/R9hennyu_jo.pdf": "令和9年度第3年次編入学生選抜学生募集要項(情報工学部)",
@@ -1668,7 +869,7 @@
       "last_changed": null,
       "name": "九州工業大学 学部入試予告 (Kyushu Institute of Technology, notices)",
       "pdf_versions": {
-        "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "Thu, 29 Oct 2026 09:32:31 GMT"
+        "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "size:1207443"
       },
       "pdfs": {
         "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "2026.10.29 令和10年度学部第3年次編入学生選抜に関する予告(令和8年10月29日更新)"
@@ -1772,8 +973,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Wed, 11 Mar 2026 04:57:03 GMT",
+          "reader": 8,
+          "version": "size:6965440",
           "year": 2027
         }
       },
@@ -1781,19 +982,19 @@
       "last_changed": null,
       "name": "長岡技術科学大学 工学部 (Nagaoka University of Technology)",
       "pdf_versions": {
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/1.b3_vos_r9.pdf": "Wed, 11 Mar 2026 04:58:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/10.r9b3_tyousyo_form.pdf": "Wed, 11 Mar 2026 05:03:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/2.r9b3_suisen_okurijyo.pdf": "Wed, 11 Mar 2026 05:00:04 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153233.pdf": "Fri, 28 Mar 2025 06:33:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153433.pdf": "Fri, 28 Mar 2025 06:35:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153619.pdf": "Fri, 28 Mar 2025 06:37:04 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153855.pdf": "Fri, 28 Mar 2025 06:39:04 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260311135655.pdf": "Wed, 11 Mar 2026 04:57:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102122.pdf": "Mon, 16 Mar 2026 01:22:04 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102211.pdf": "Mon, 16 Mar 2026 01:23:04 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/4.r9b3_suisen_tyousasyo.pdf": "Wed, 11 Mar 2026 05:01:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/6.r9b3_suisen_form1.pdf": "Wed, 11 Mar 2026 05:01:03 GMT",
-        "https://www.nagaokaut.ac.jp/admissions/exam/assets/8.r9b3_suisen_form2.pdf": "Wed, 11 Mar 2026 05:02:03 GMT"
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/1.b3_vos_r9.pdf": "size:1163142",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/10.r9b3_tyousyo_form.pdf": "size:102420",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/2.r9b3_suisen_okurijyo.pdf": "size:95075",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153233.pdf": "size:6216",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153433.pdf": "size:87549",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153619.pdf": "size:165155",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20250328153855.pdf": "size:99583",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260311135655.pdf": "size:6965440",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102122.pdf": "size:1394796",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/20260316102211.pdf": "size:156073",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/4.r9b3_suisen_tyousasyo.pdf": "size:496805",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/6.r9b3_suisen_form1.pdf": "size:548606",
+        "https://www.nagaokaut.ac.jp/admissions/exam/assets/8.r9b3_suisen_form2.pdf": "size:152544"
       },
       "pdfs": {
         "https://www.nagaokaut.ac.jp/admissions/exam/assets/1.b3_vos_r9.pdf": "特待生制度",
@@ -1922,8 +1123,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Mon, 16 Mar 2026 07:28:41 GMT",
+          "reader": 8,
+          "version": "size:1545904",
           "year": 2027
         }
       },
@@ -1931,10 +1132,10 @@
       "last_changed": null,
       "name": "大阪大学 工学部 (Osaka University, Engineering)",
       "pdf_versions": {
-        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/g_admissions/kenteiryo_menjo_202204.pdf": "Tue, 05 Apr 2022 05:17:24 GMT",
-        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/20261126_R11-hennyu-gaku-henkou2nenmae.pdf": "Thu, 26 Nov 2026 07:55:28 GMT",
-        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/R10-hennyu-gaku-henkou2nenmae.pdf": "Mon, 05 Jan 2026 03:52:09 GMT",
-        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/b9dda4fbf7f4a5dfe65e0ca38e7baff2.pdf": "Mon, 16 Mar 2026 07:28:41 GMT"
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/g_admissions/kenteiryo_menjo_202204.pdf": "size:92973",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/20261126_R11-hennyu-gaku-henkou2nenmae.pdf": "size:585401",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/R10-hennyu-gaku-henkou2nenmae.pdf": "size:107706",
+        "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/gakubu_admissions/b9dda4fbf7f4a5dfe65e0ca38e7baff2.pdf": "size:1545904"
       },
       "pdfs": {
         "https://www.eng.osaka-u.ac.jp/wp-content/uploads/pdf/entrance/g_admissions/kenteiryo_menjo_202204.pdf": "被災された方の学部編入試験検定料の免除について",
@@ -2116,7 +1317,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
+          "reader": 8,
           "version": null,
           "year": 2027
         }
@@ -2267,8 +1468,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Fri, 22 May 2026 07:00:45 GMT",
+          "reader": 8,
+          "version": "size:581168",
           "year": 2027
         }
       },
@@ -2276,16 +1477,16 @@
       "last_changed": null,
       "name": "東北大学 工学部 (Tohoku University, Engineering)",
       "pdf_versions": {
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2025.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2026.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2025.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2026.pdf": "Tue, 14 Apr 2026 23:50:33 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen1.pdf": "Fri, 22 May 2026 07:00:45 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex2.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex3.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex4.pdf": "Tue, 14 Apr 2026 23:50:34 GMT",
-        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex5.pdf": "Tue, 14 Apr 2026 23:50:34 GMT"
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2025.pdf": "size:719709",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2026.pdf": "size:528383",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2025.pdf": "size:267048",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Mathematics2026.pdf": "size:290292",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen1.pdf": "size:581168",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex.pdf": "size:290048",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex2.pdf": "size:121115",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex3.pdf": "size:108807",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex4.pdf": "size:453910",
+        "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/hen_ex5.pdf": "size:181004"
       },
       "pdfs": {
         "https://www.eng.tohoku.ac.jp/media/files/pdf/admission/ugrad/Past_exam_Chemistry2025.pdf": "専門関連科目(化学・バイオ工学科):出題意図・試験問題 (Past_exam_Chemistry2025.pdf)",
@@ -2441,16 +1642,9 @@
             {
               "end": "2026-06-05",
               "kind": "apply",
-              "page": 2,
+              "page": 10,
               "start": "2026-06-01",
-              "text": "令和8年6月1日(月)~5日(金) 必着"
-            },
-            {
-              "end": "2026-07-30",
-              "kind": "apply",
-              "page": 25,
-              "start": "2026-07-24",
-              "text": "令和8年7月24日(金)~30日(木) 必着"
+              "text": "出願期間 令和8年6月1日(月)~5日(金)"
             },
             {
               "end": "2026-07-12",
@@ -2499,7 +1693,7 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
+          "reader": 8,
           "version": null,
           "year": 2027
         }
@@ -2601,8 +1795,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Thu, 10 Dec 2026 06:02:04 GMT",
+          "reader": 8,
+          "version": "size:3441889",
           "year": 2028
         }
       },
@@ -2610,8 +1804,8 @@
       "last_changed": null,
       "name": "東京農工大学 工学部 (TUAT, Engineering)",
       "pdf_versions": {
-        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2027_a_hen_youkou.pdf": "Thu, 10 Dec 2026 06:02:03 GMT",
-        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2028_t_hen_youkou.pdf": "Thu, 10 Dec 2026 06:02:04 GMT"
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2027_a_hen_youkou.pdf": "size:1002230",
+        "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2028_t_hen_youkou.pdf": "size:3441889"
       },
       "pdfs": {
         "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_hennyu/youkou/2027_a_hen_youkou.pdf": "令和9年度募集要項(PDF:932KB)",
@@ -2679,8 +1873,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Thu, 19 Feb 2026 06:56:09 GMT",
+          "reader": 8,
+          "version": "size:15750205",
           "year": 2027
         }
       },
@@ -2688,12 +1882,12 @@
       "last_changed": null,
       "name": "豊橋技術科学大学 工学部 (Toyohashi University of Technology)",
       "pdf_versions": {
-        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_ren_2026.pdf": "Thu, 19 Feb 2026 08:55:36 GMT",
-        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sha_2026.pdf": "Mon, 30 Mar 2026 02:37:49 GMT",
-        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sui_2026.pdf": "Mon, 30 Mar 2026 01:52:18 GMT",
-        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_tyousasyo_2026.pdf": "Mon, 30 Mar 2026 02:21:28 GMT",
-        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_2026.pdf": "Thu, 19 Feb 2026 06:56:09 GMT",
-        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_ren_2026.pdf": "Thu, 19 Feb 2026 08:53:25 GMT"
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_ren_2026.pdf": "size:282510",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sha_2026.pdf": "size:241922",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_sui_2026.pdf": "size:249074",
+        "https://www.tut.ac.jp/exam/entrance/docs/form_b3_tyousasyo_2026.pdf": "size:102174",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_2026.pdf": "size:15750205",
+        "https://www.tut.ac.jp/exam/entrance/docs/yoko_b3_ren_2026.pdf": "size:1756731"
       },
       "pdfs": {
         "https://www.tut.ac.jp/exam/entrance/docs/form_b3_ren_2026.pdf": "様式PDF",
@@ -2790,8 +1984,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Thu, 01 May 2025 06:11:20 GMT",
+          "reader": 8,
+          "version": "size:1381471",
           "year": 2026
         },
         "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": {
@@ -2851,8 +2045,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Fri, 01 May 2026 06:00:22 GMT",
+          "reader": 8,
+          "version": "size:1275568",
           "year": 2027
         }
       },
@@ -2860,32 +2054,32 @@
       "last_changed": null,
       "name": "電気通信大学 情報理工学域 (UEC)",
       "pdf_versions": {
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/01_shigan.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/02_juken.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/03_shashin.pdf": "Thu, 25 Dec 2025 02:53:45 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/04_kentei.pdf": "Thu, 25 Dec 2025 02:53:43 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/05_shibou.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/06_name.pdf": "Thu, 25 Dec 2025 02:53:45 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/07_envelop.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/08_label.pdf": "Thu, 25 Dec 2025 02:53:44 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026_suisen.pdf": "Tue, 26 Aug 2025 01:04:30 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ippan.pdf": "Mon, 10 Nov 2025 04:14:28 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ketsuin_hojyu.pdf": "Thu, 25 Dec 2025 02:53:43 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026senbatsu.pdf": "Wed, 16 Jul 2025 08:03:11 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigai.pdf": "Thu, 20 Nov 2025 04:21:02 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigaiteisei.pdf": "Thu, 20 Nov 2025 04:21:03 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026sougou.pdf": "Fri, 03 Oct 2025 03:49:17 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf": "Mon, 09 Nov 2026 02:39:07 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027pr.pdf": "Wed, 15 Jul 2026 00:58:21 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027senbatsu.pdf": "Wed, 15 Jul 2026 00:58:22 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027shihigai.pdf": "Mon, 09 Nov 2026 02:39:07 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf": "Wed, 15 Jul 2026 00:58:23 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf": "Mon, 24 Aug 2026 00:58:40 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/pr.pdf": "Wed, 16 Jul 2025 08:03:19 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/admission/special-transfer/pdf/2027yakan.pdf": "Mon, 24 Aug 2026 01:03:40 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026_yakan.pdf": "Tue, 26 Aug 2025 01:05:22 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": "Thu, 01 May 2025 06:11:20 GMT",
-        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": "Fri, 01 May 2026 06:00:22 GMT"
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/01_shigan.pdf": "size:76429",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/02_juken.pdf": "size:51921",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/03_shashin.pdf": "size:33764",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/04_kentei.pdf": "size:268702",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/05_shibou.pdf": "size:33229",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/06_name.pdf": "size:55051",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/07_envelop.pdf": "size:47070",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/08_label.pdf": "size:61259",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026_suisen.pdf": "size:1111060",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ippan.pdf": "size:1511615",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026ketsuin_hojyu.pdf": "size:564549",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026senbatsu.pdf": "size:923846",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigai.pdf": "size:4933227",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026shihigaiteisei.pdf": "size:64265",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2026sougou.pdf": "size:667511",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027ippan.pdf": "size:1737066",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027pr.pdf": "size:87479",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027senbatsu.pdf": "size:386735",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027shihigai.pdf": "size:4592921",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027sougou.pdf": "size:4712040",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf": "size:1443521",
+        "https://www.uec.ac.jp/education/undergraduate/admission/pdf/pr.pdf": "size:169217",
+        "https://www.uec.ac.jp/education/undergraduate/admission/special-transfer/pdf/2027yakan.pdf": "size:1491447",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026_yakan.pdf": "size:1525309",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": "size:1381471",
+        "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": "size:1275568"
       },
       "pdfs": {
         "https://www.uec.ac.jp/education/undergraduate/admission/pdf/01_shigan.pdf": "PDF形式 (01_shigan.pdf)",
@@ -3015,8 +2209,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Tue, 31 Mar 2026 08:11:25 GMT",
+          "reader": 8,
+          "version": "size:3041206",
           "year": 2026
         },
         "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": {
@@ -3075,8 +2269,8 @@
               "topic": "国費"
             }
           ],
-          "reader": 7,
-          "version": "Fri, 03 Apr 2026 06:57:49 GMT",
+          "reader": 8,
+          "version": "size:3151074",
           "year": 2027
         }
       },
@@ -3084,13 +2278,13 @@
       "last_changed": null,
       "name": "横浜国立大学 理工学部 (Yokohama National University, Engineering Science)",
       "pdf_versions": {
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_keizai_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_rikou_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_toshi_hennyu.pdf": "Tue, 31 Mar 2026 08:11:25 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_hennyu.pdf": "Mon, 24 Aug 2026 02:29:01 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": "Fri, 03 Apr 2026 06:57:49 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_hennyu.pdf": "Fri, 03 Apr 2026 06:55:00 GMT",
-        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2028yokoku.pdf": "Mon, 30 Nov 2026 23:31:16 GMT"
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_keizai_hennyu.pdf": "size:3209563",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_rikou_hennyu.pdf": "size:3041206",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_toshi_hennyu.pdf": "size:3786398",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_keizai_hennyu.pdf": "size:3739349",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_rikou_hennyu.pdf": "size:3151074",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2027_toshi_hennyu.pdf": "size:3004063",
+        "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2028yokoku.pdf": "size:10150968"
       },
       "pdfs": {
         "https://www.ynu.ac.jp/exam/faculty/essential/pdf/2026_keizai_hennyu.pdf": "編入学試験 経済学部 学生募集は終了 (2026_keizai_hennyu.pdf)",
