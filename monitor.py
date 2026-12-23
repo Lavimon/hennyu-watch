@@ -71,7 +71,7 @@ HISTORY_LIMIT = 200  # changes kept for the page
 DIFF_LIMIT = 60  # lines kept per change
 KEEPALIVE_DAYS = 30
 MAX_PDF_BYTES = 40_000_000
-READER_VERSION = 7  # raise this to read every guideline again after improving the reader
+READER_VERSION = 8  # raise this to read every guideline again after improving the reader
 
 
 class ConfigError(Exception):
@@ -291,20 +291,30 @@ def extract_pdfs(elements: list[Tag], base_url: str) -> dict[str, str]:
 def read_pdf_versions(
     session: requests.Session, urls: list[str], known: dict[str, str], settings: dict
 ) -> dict[str, str]:
-    """Cheap fingerprints of PDFs, to notice a file replaced under the same URL."""
+    """Cheap fingerprints of PDFs, to notice a file replaced under the same URL.
+
+    The size comes first. Some sites run on several servers that give the same file
+    different dates, which would look like a new file again and again.
+    """
     versions = {url: known[url] for url in urls if url in known}
     for url in urls:
         try:
-            response = session.head(url, timeout=timeouts(settings), allow_redirects=True)
+            response = session.head(
+                url,
+                timeout=timeouts(settings),
+                allow_redirects=True,
+                headers={"Accept-Encoding": "identity"},  # the size of the file itself
+            )
         except requests.RequestException as exc:
             # Keep what we knew, and don't wait for a timeout on every other file.
             log.warning("PDF check stopped early: %s", type(exc).__name__)
             break
         if response.status_code == 200:
             headers = response.headers
-            version = headers.get("Last-Modified") or headers.get("Content-Length")
-            if version:
-                versions[url] = version
+            if headers.get("Content-Length"):
+                versions[url] = f"size:{headers['Content-Length']}"
+            elif headers.get("Last-Modified"):
+                versions[url] = f"modified:{headers['Last-Modified']}"
         time.sleep(0.2)
     return versions
 
@@ -430,6 +440,11 @@ def matching(text: str, keywords: list[str]) -> list[str]:
     return [k for k in keywords if re.sub(r"\s", "", normalize(k)) in haystack]
 
 
+def is_replaced(old: str | None, new: str) -> bool:
+    """Two fingerprints show a change only if they are of the same kind."""
+    return bool(old) and old != new and old.split(":")[0] == new.split(":")[0]
+
+
 def compare(old: dict, new: Snapshot, keywords: list[str]) -> Changes:
     diff: list[str] = []
     if old["hash"] != new.hash:
@@ -442,7 +457,7 @@ def compare(old: dict, new: Snapshot, keywords: list[str]) -> Changes:
     replaced = {
         u: new.pdfs[u]
         for u, version in new.pdf_versions.items()
-        if u in old_pdfs and old_versions.get(u) not in (None, version)
+        if u in old_pdfs and is_replaced(old_versions.get(u), version)
     }
 
     changed_text = " ".join([*diff, *new_pdfs.values(), *replaced.values()])
@@ -492,6 +507,12 @@ def load_state(path: Path) -> dict:
     if state.get("version") != STATE_VERSION or not isinstance(state.get("targets"), dict):
         raise ConfigError(f"{path.name} has an unexpected format; restore it from git history")
     state.setdefault("history", [])
+    # Before December 2026 a file's date alone counted as a change, which gave false alarms.
+    versions = [v for t in state["targets"].values() for v in t.get("pdf_versions", {}).values()]
+    if any(not v.startswith(("size:", "modified:")) for v in versions):
+        state["history"] = [
+            c for c in state["history"] if c["new_pdfs"] or c["removed_pdfs"] or c["diff"]
+        ]
     return state
 
 
@@ -542,6 +563,7 @@ def check_target(
     except PageError as exc:
         failed = {**entry, "name": target["name"], "url": target["url"]}
         failed.setdefault("failing_since", now_jst())
+        failed["failures"] = min(entry.get("failures", 0) + 1, 2)  # "once" or "more than once"
         return "failed", str(exc), failed, None
 
     current = {
@@ -583,6 +605,14 @@ def check_target(
             if (url in changes.new_pdfs or url in changes.replaced_pdfs) and facts.get("dates")
         },
     }
+    if target.get("read_page"):  # the dates on the page count, not those in the PDFs
+        before, after = read_web_page(previous["text"]), read_web_page(snapshot.lines)
+        new_dates = after["dates"] and (after["year"], after["dates"]) != (
+            before["year"],
+            before["dates"],
+        )
+        read = {"dates": after["dates"], "year": after["year"]}
+        change["read"] = {target["url"]: read} if new_dates else {}
     detail = f"{len(changes.new_pdfs)} new PDFs, {len(changes.diff)} diff lines"
     return "changed", detail, current, change
 
@@ -618,9 +648,15 @@ def one_page(target: dict, entry: dict, settings: dict) -> dict:
     current = [u for u, t in intake_pdfs.items() if is_guideline(target, u, t)]
     if target.get("read_page"):  # the page itself is the guideline
         facts = read_web_page(entry.get("text", []))
-        read[target["url"]] = facts
-        if year and facts["year"] == year and facts["dates"]:
-            current, lines = [target["url"]], []
+        # Rules about TOEIC and 国費 may be only in the PDFs, so they are taken from there.
+        for url, pdf in read.items():
+            if facts["year"] and pdf.get("year") == facts["year"]:
+                facts["notes"] += [{**note, "url": url} for note in pdf.get("notes", [])]
+        facts["notes"] = list({note["text"]: note for note in facts["notes"]}.values())[:6]
+        read = {target["url"]: facts}
+        posted = year and facts["year"] == year and facts["dates"]
+        current = [target["url"]] if posted else []
+        lines = [] if posted else lines
     older = [u for u, f in read.items() if u not in current and f.get("year") and f.get("dates")]
     latest = max((read[u]["year"] for u in older), default=None)
     shown = current or [u for u in older if read[u]["year"] == latest][:3]
@@ -659,6 +695,13 @@ def expected_text(target: dict, posted: bool) -> dict | None:
     return {"date": last.get("date"), "text": last.get("text"), "late": datetime.now(JST) > due}
 
 
+def in_trouble(entry: dict) -> bool:
+    """One missed check is normal, so the page mentions a failure from the second check on."""
+    if "hash" not in entry:  # never read so far
+        return bool(entry.get("failing_since"))
+    return entry.get("failures", 0) > 1
+
+
 def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str, str]) -> dict:
     """Everything the status page shows."""
     universities = []
@@ -669,7 +712,7 @@ def page_data(settings: dict, targets: list[dict], state: dict, errors: dict[str
         parts = [target] + [t for t in targets if t.get("part_of") == target["id"]]
         entries = [state["targets"].get(t["id"], {}) for t in parts]
         pages = [one_page(t, e, settings) for t, e in zip(parts, entries, strict=True)]
-        failing = next((n for n, e in enumerate(entries) if e.get("failing_since")), None)
+        failing = next((n for n, e in enumerate(entries) if in_trouble(e)), None)
         posted = any(page["guideline_posted"] for page in pages)
         has_guideline = any(t.get("guideline") or t.get("read_page") for t in parts)
         # A page without guideline PDFs, such as MEXT's list, answers with its text.
@@ -762,22 +805,26 @@ def run(args: argparse.Namespace) -> int:
     state.setdefault("started_at", now_jst())
 
     session = build_session(settings)
-    statuses: list[str] = []
-    errors: dict[str, str] = {}
-    for index, target in enumerate(selected):
-        if index:
-            time.sleep(settings["delay_between_requests_seconds"])
-        target_id = target["id"]
-        status, detail, entry, change = check_target(
-            session, target, settings, entries.get(target_id, {})
-        )
-        log.info("%-14s %-9s %s", target_id, status, detail)
-        statuses.append(status)
-        entries[target_id] = entry
-        if status == "failed":
-            errors[target_id] = detail
-        if change:
-            state["history"].insert(0, change)
+    results = {}
+    before = {t["id"]: entries.get(t["id"], {}) for t in selected}
+    # Pages that failed get a second try at the end: most outages last only a minute or two.
+    for attempt in ("first", "second"):
+        for target in selected:
+            target_id = target["id"]
+            if attempt == "second" and results[target_id][0] != "failed":
+                continue
+            if results:
+                time.sleep(settings["delay_between_requests_seconds"])
+            result = check_target(session, target, settings, before[target_id])
+            results[target_id] = result
+            log.info("%-14s %-9s %s", target_id, *result[:2])
+            entries[target_id] = result[2]
+            if result[3]:
+                state["history"].insert(0, result[3])
+        if all(result[0] == "failed" for result in results.values()):
+            break  # the connection itself is down
+    statuses = [result[0] for result in results.values()]
+    errors = {k: result[1] for k, result in results.items() if result[0] == "failed"}
     del state["history"][HISTORY_LIMIT:]
 
     # GitHub disables schedules in public repositories after 60 days without

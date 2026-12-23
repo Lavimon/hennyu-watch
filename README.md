@@ -10,7 +10,7 @@ The page shows:
 - MEXT's notice about extending the scholarship (高等専門学校留学生)
 - every change since monitoring started: new PDFs, replaced PDFs and edited text
 - all PDFs currently on each admissions page
-- a warning if a university page can't be read, or if the checks themselves stop
+- a warning if a university page can't be read in two checks in a row, or if the checks themselves stop
 
 The dropdown at the top selects which universities are shown. Tick one to see only that one, and tick others to add them. **All universities** shows everything again. Your choice filters the cards, the changes and the PDFs, and is remembered in that browser. The monitor still checks every page.
 
@@ -128,12 +128,12 @@ Then subscribe on the page yourself.
 - `selectors`: CSS selectors, tried in order. The first one that matches is watched. If none matches, the script finds the main content itself and leaves out menus, headers and footers.
 - `exclude_selectors`: parts to leave out (optional).
 - `ignore_line_patterns`: regular expressions for lines that change all the time, such as counters (optional).
-- `watch_pdf_files`: also detect files replaced under the same URL (optional). The server must send a `Last-Modified` or `Content-Length` header.
+- `watch_pdf_files`: also detect files replaced under the same URL (optional). The size of the file is compared, or its date if the server gives no size.
 - `intake_keywords`: extra words that mark a PDF as being for your year (optional). They are looked up in the PDF's URL, for sites whose link text has no year.
 - `guideline`: a regular expression that finds the guideline among the PDFs, in the title or the URL (optional). Matching PDFs are downloaded and read.
 - `guideline_title`: a name for the guideline when the site's own link says only "PDF" (optional).
 - `last_posted`: when last year's guideline came out (optional). `date` is used for the warning. `text` replaces the standard sentence. `warn_after` is the day to start the warning, for a university that has announced when its guideline will come out.
-- `read_page`: set to `true` for a university that gives the dates on a web page and has no guideline PDF (optional).
+- `read_page`: set to `true` to take the dates from the web page and not from a PDF (optional).
 - `part_of`: the `id` of another target, to show both pages on one card (optional).
 - `link_text`: text of the link on the card (optional).
 - `site_name` (under `settings`): the name at the top of the page. Leave it empty to use `page_title` as the heading.

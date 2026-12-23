@@ -612,7 +612,7 @@ function guidelineFacts(g, all) {
   if (g.dates.length) out.push(dateTable(g.url, g.dates));
   else out.push(el("p", { className: "fine" }, g.error ? t.error(g.error) : t.noDates));
   if (g.notes.length) out.push(section(`rules ${g.url}`, t.rules,
-    ...g.notes.map((n) => el("p", { className: "fine" }, link(`${g.url}#page=${n.page}`, t.page(n.page)), " ", el("span", { lang: "ja" }, n.text)))));
+    ...g.notes.map((n) => el("p", { className: "fine" }, n.page ? link(`${n.url ?? g.url}#page=${n.page}`, t.page(n.page)) : "", " ", el("span", { lang: "ja" }, n.text)))));
   return out;
 }
 

@@ -163,28 +163,39 @@ def find_dates(pages: list[str], intake: int) -> list[dict]:
                     "page": number,
                     "text": f"{re.sub(chr(32), '', label.group())} {match.group()}",
                 }
-        # A period that ends with 必着 is for applications, wherever its label went.
-        tight = page.replace("\n", "")
-        for match in DATE_RANGE.finditer(tight):
-            parsed = parse_range(match, intake, None)
-            if not parsed or not re.match(r"(?:まで)?[\[(【〔]?必着", tight[match.end() :]):
-                continue
-            start, end = parsed[0], parsed[1]
-            if start == end or not earliest <= start <= latest or ("apply", start, end) in found:
-                continue
-            found["apply", start, end] = {
-                "kind": "apply",
-                "start": start.isoformat(),
-                "end": end.isoformat(),
-                "page": number,
-                "text": f"{match.group()} 必着",
-            }
+    add_unlabeled_periods(found, pages, intake)
     drop_misread(found, pages)
     result = []
     for kind in LABELS:
         dates = [d for d in found.values() if d["kind"] == kind]
         result += sorted(dates, key=lambda d: d["start"])[:6]
     return result
+
+
+def add_unlabeled_periods(found: dict[tuple, dict], pages: list[str], intake: int) -> None:
+    """A period that ends with 必着 is for applications, wherever its label went.
+
+    Only before the first exam, because later ones are for 入学手続.
+    """
+    exams = [key[1] for key in found if key[0] == "exam"]
+    if not exams:
+        return
+    for number, page in enumerate(pages, 1):
+        tight = page.replace("\n", "")
+        for match in DATE_RANGE.finditer(tight):
+            parsed = parse_range(match, intake, None)
+            if not parsed or not re.match(r"(?:まで)?[\[(【〔]?必着", tight[match.end() :]):
+                continue
+            start, end = parsed[0], parsed[1]
+            early = date(intake - 1, 1, 1) <= start < end < min(exams)
+            if early and ("apply", start, end) not in found:
+                found["apply", start, end] = {
+                    "kind": "apply",
+                    "start": start.isoformat(),
+                    "end": end.isoformat(),
+                    "page": number,
+                    "text": f"{match.group()} 必着",
+                }
 
 
 def exam_page(pages: list[str], day: date) -> int | None:

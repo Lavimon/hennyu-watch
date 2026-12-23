@@ -299,6 +299,7 @@
       "selectors": ["#main h2.entry__title, #main .entry__body", "#main"],
       "watch_pdf_files": true,
       "guideline": "第3年次編入学生選抜 ?学生募集要項",
+      "read_page": true,
       "last_posted": {
         "date": "2026-04-03",
         "text": {
@@ -306,7 +307,7 @@
           "ja": "昨年の募集要項は、2026年4月3日ごろに公開されました。"
         }
       },
-      "notes": "One guideline per faculty. The guideline for the second round (第2次) is not read."
+      "notes": "One guideline per faculty. The dates come from the page, where they are easier to read than in the PDFs. The guideline for the second round (第2次) is not read."
     },
     {
       "id": "kyutech-changes",
