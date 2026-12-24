@@ -1,6 +1,28 @@
 {
-  "emailed_until": "2026-12-24T13:21:01+09:00",
+  "emailed_until": "2026-12-24T22:03:29+09:00",
   "history": [
+    {
+      "diff": [],
+      "diff_omitted": 0,
+      "keywords": [
+        "3年次編入学",
+        "編入学",
+        "第3年次",
+        "令和10年"
+      ],
+      "layout_changed": false,
+      "name": "九州工業大学 学部入試予告 (Kyushu Institute of Technology, notices)",
+      "new_pdfs": {
+        "https://www.kyutech.ac.jp/archives/033/202612/yokoku_r10hennyu261224.pdf": "2026.10.29 令和10年度学部第3年次編入学生選抜に関する予告(令和8年10月29日更新)"
+      },
+      "read": {},
+      "removed_pdfs": {
+        "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "2026.10.29 令和10年度学部第3年次編入学生選抜に関する予告(令和8年10月29日更新)"
+      },
+      "replaced_pdfs": {},
+      "target": "kyutech-changes",
+      "time": "2026-12-24T22:03:29+09:00"
+    },
     {
       "diff": [
         "-2027年度 入学者選抜要項 | 2026年 7月中旬 | データ配布のみ",
@@ -916,13 +938,13 @@
       "extraction": "selector",
       "guidelines": {},
       "hash": "a246d30fb529468434976d0b3eef3a94e30586924dc3aec8d5367d4483c0f6a6",
-      "last_changed": null,
+      "last_changed": "2026-12-24T22:03:29+09:00",
       "name": "九州工業大学 学部入試予告 (Kyushu Institute of Technology, notices)",
       "pdf_versions": {
-        "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "size:1207443"
+        "https://www.kyutech.ac.jp/archives/033/202612/yokoku_r10hennyu261224.pdf": "size:1298270"
       },
       "pdfs": {
-        "https://www.kyutech.ac.jp/archives/033/202610/yokoku_r10hennyu261029.pdf": "2026.10.29 令和10年度学部第3年次編入学生選抜に関する予告(令和8年10月29日更新)"
+        "https://www.kyutech.ac.jp/archives/033/202612/yokoku_r10hennyu261224.pdf": "2026.10.29 令和10年度学部第3年次編入学生選抜に関する予告(令和8年10月29日更新)"
       },
       "text": [
         "学部入試予告",
@@ -2127,6 +2149,7 @@
         "https://www.uec.ac.jp/education/undergraduate/admission/pdf/2027suisen.pdf": "size:1443521",
         "https://www.uec.ac.jp/education/undergraduate/admission/pdf/pr.pdf": "size:169217",
         "https://www.uec.ac.jp/education/undergraduate/admission/special-transfer/pdf/2027yakan.pdf": "size:1491447",
+        "https://www.uec.ac.jp/education/undergraduate/evening/pdf/2027yakan_2jiboshu.pdf": "size:699583",
         "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026_yakan.pdf": "size:1525309",
         "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2026hennyu.pdf": "size:1381471",
         "https://www.uec.ac.jp/education/undergraduate/special-transfer/pdf/2027hennyu.pdf": "size:1275568"
