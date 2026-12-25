@@ -1,6 +1,74 @@
 {
-  "emailed_until": "2026-12-24T22:03:29+09:00",
+  "emailed_until": "2026-12-25T21:53:57+09:00",
   "history": [
+    {
+      "diff": [],
+      "diff_omitted": 0,
+      "keywords": [
+        "編入学",
+        "募集要項"
+      ],
+      "layout_changed": false,
+      "name": "東京科学大学 学士課程編入学 募集要項 (Institute of Science Tokyo, guideline)",
+      "new_pdfs": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=db1c49295ebba756b3e1f7c7a15aedb1.pdf&fileName=r09-guideline-hennyu": "学士課程編入学募集要項"
+      },
+      "read": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=db1c49295ebba756b3e1f7c7a15aedb1.pdf&fileName=r09-guideline-hennyu": {
+          "dates": [
+            {
+              "end": "2026-05-29",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-05-27",
+              "text": "出願期間 2026年5月27日(水)~5月29日(金)"
+            },
+            {
+              "end": "2026-07-10",
+              "kind": "apply",
+              "page": 1,
+              "start": "2026-07-08",
+              "text": "出願期間 2026年7月8日(水)~10日(金)"
+            },
+            {
+              "end": "2026-06-24",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-06-24",
+              "text": "試験期日 6月24日(水)"
+            },
+            {
+              "end": "2026-08-27",
+              "kind": "exam",
+              "page": 1,
+              "start": "2026-08-26",
+              "text": "試験期日 8月26日(水)・27日(木)"
+            },
+            {
+              "end": "2026-07-07",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-07-07",
+              "text": "合格者発表日 7月7日(火)"
+            },
+            {
+              "end": "2026-09-08",
+              "kind": "result",
+              "page": 1,
+              "start": "2026-09-08",
+              "text": "合格者発表日 9月8日(火)"
+            }
+          ],
+          "year": 2027
+        }
+      },
+      "removed_pdfs": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=7ec5496a08d55ea92abb5483936811a2.pdf&fileName=r09-guideline-hennyu": "学士課程編入学募集要項"
+      },
+      "replaced_pdfs": {},
+      "target": "science-tokyo-guideline",
+      "time": "2026-12-25T21:53:57+09:00"
+    },
     {
       "diff": [],
       "diff_omitted": 0,
@@ -1322,7 +1390,7 @@
     "science-tokyo-guideline": {
       "extraction": "selector",
       "guidelines": {
-        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=7ec5496a08d55ea92abb5483936811a2.pdf&fileName=r09-guideline-hennyu": {
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=db1c49295ebba756b3e1f7c7a15aedb1.pdf&fileName=r09-guideline-hennyu": {
           "dates": [
             {
               "end": "2026-05-29",
@@ -1395,11 +1463,11 @@
         }
       },
       "hash": "dc3b8db5c6bb6b4e936ec20860dc2ba43315b26cef30cc6fe8744840d29c44a5",
-      "last_changed": null,
+      "last_changed": "2026-12-25T21:53:57+09:00",
       "name": "東京科学大学 学士課程編入学 募集要項 (Institute of Science Tokyo, guideline)",
       "pdf_versions": {},
       "pdfs": {
-        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=7ec5496a08d55ea92abb5483936811a2.pdf&fileName=r09-guideline-hennyu": "学士課程編入学募集要項"
+        "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=3088&contentsId=&contentsDataId=&prevId=&key=db1c49295ebba756b3e1f7c7a15aedb1.pdf&fileName=r09-guideline-hennyu": "学士課程編入学募集要項"
       },
       "text": [
         "学士課程編入学募集要項 | 2026年4月13日公開"
