@@ -522,8 +522,6 @@
     },
     "kit": {
       "extraction": "selector",
-      "failing_since": "2026-12-27T12:44:17+09:00",
-      "failures": 1,
       "guidelines": {
         "https://ac.web.kit.ac.jp/02/nyushi/yoko/gakubu/R09_3hen_yoko.pdf": {
           "dates": [
